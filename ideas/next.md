@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-28
+# Ideas for today — 2026-11-29
 
 Written automatically by the analytics dashboard. Verdict: На YouTube за неделю 16 Shorts и 3 long, вместе 1 674 просмотра (медиана Shorts 75,5, long 11). В Instagram за период 460 031 просмотр и рост подписчиков с 8 288 до 10 404.
 
