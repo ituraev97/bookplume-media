@@ -83,6 +83,10 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Acronyms: letters with hyphens when spelled (`F-B-I`), as a word only if people say it as a word (NASA).
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
+## Last video — measured automatically (2026-11-29)
+"Your Brain Has a Part Named After a Seahorse: Can You Find It?": FIX in the next episode:
+- served at 1080p max (1055 kbit/s) — upload the 1440p master (deliver.py)
+
 ## This channel
 - VARIETY FIX (audit 2026-11-28): all 37 images in recent longs are Gray's Anatomy 1918 plates, 5–7 plates for 22–27 questions (one plate = 8 questions) → max 4 questions per plate, no figure used in the last 3 long videos, ≥ 30% non-Gray visuals (own SVG / templates/r3d models). The seahorse/hippocampus video (A6npycSe7yU) put its title topic at question 17 of 22 (~5:00) and not on the thumbnail → the structure named in the title comes first (≤ 60 s) and is on the thumbnail. All 4 long thumbnails = the same sunburst + red circle + "0/N?" sticker (Quiz.tsx) → rotate layouts, explainers get their own. Music: templates/long/audio_example.py and quiz/audio_quiz.py use fixed BPM/chords → tools/cinema library per episode. YouTube Shorts: 13 of 13 = the same "Can you name all N…?" template (YouTube median 66 views vs Instagram 1,815) → the mnemonic template stays mandatory on INSTAGRAM only; on YouTube max 1 of 3 daily slots per template and vary the title opener.
 - The orange quiz thumbnail system works — keep it but rotate 2–3 layouts. Shorts = 81% of views; mnemonic Shorts win, plain 'name all 5' quizzes stall.
