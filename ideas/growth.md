@@ -70,6 +70,9 @@ The latest long video of 8 channels was downloaded from YouTube and measured wit
 - PROMISE: the person/object/event named in the title or shown on the thumbnail is ON SCREEN and named within the first 30 s; backstory ≤ 60 s before the promised thing. If the footage for a promised moment does not exist (e.g. "gunfire"), change the title — do not promise it.
 - A remake of an old episode gets a new title, thumbnail and opening, and the old video must be hidden before the remake is scheduled.
 
+## Token economy (owner 2026-11-29: "the Ultra plan doesn't last even a week")
+Background subagents are the most expensive thing: one agent costs 150–650k tokens — dozens of normal messages at once. In every run of this channel: do the work yourself inline, without subagents; spawn one only for a genuinely big independent job, and for routine work (uploads, checks, file edits, simple lookups) use a cheaper model (`model: "sonnet"` or `"haiku"`). Never run agents in parallel for something one agent or a script can do. Reuse scripts in tools/ instead of re-deriving code; keep tool output small (tail/grep), view few images, no browser automation unless the owner asked.
+
 ## YouTube publishing = UPLOAD RELAY, not Metricool (owner 2026-11-29: "maximum quality for every video")
 Every YouTube video of this channel — long AND Shorts — is uploaded through the YouTube Data API by the owner's server, in the ORIGINAL file quality (1440p master, no re-encode for Metricool's size limit), with the video language, thumbnail, captions and publish time set at upload. Metricool is now ONLY for TikTok / Instagram / Facebook / Threads / Pinterest posts; never create a YouTube post in Metricool (that would publish the video twice).
 How (stdlib client, Drive creds = Projects doc `claude/google-drive-oauth.md` → /tmp/drive_creds.json):
