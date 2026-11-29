@@ -155,3 +155,6 @@
 2026-11-28 | 1784 Franklin/Lavoisier commission on Mesmer's animal magnetism: blindfolded woman collapsed when told she was magnetized, no reaction behind paper partition (Public Domain Review 2018)
 2026-11-28 | Dec 23 1954 Brigham Boston: Ronald Herrick kidney to twin Richard, fingerprints checked, critics called healthy-donor surgery unethical, Richard lived 8 more years, Murray Nobel 1990 (Harvard Gazette 2011; Harvard Magazine 2026)
 2026-11-28 | vagus = Latin "wandering", cranial nerve X, brainstem to digestive tract, ~75% of parasympathetic fibers (Cleveland Clinic; Des Moines University)
+2026-11-29 | Robert Liston Dec 1846 ether, leg amputation in under ~3 min ("fastest knife in the West End"), quote "Yankee dodge beats mesmerism hollow" reportedly/possibly apocryphal (Hektoen International 2019; Museum of Health Care Kingston)
+2026-11-29 | Edwin Smith papyrus ~1700 BC, 48 cases, oldest written mention of "brain", meninges, convolutions like corrugations of molten copper (UW Chudler; BrainFacts 2025)
+2026-11-29 | Landsteiner 1901 ABO: serum of one person + cells of another clump, groups A, B, C (later O), Nobel 1930 (Rockefeller Univ.)
