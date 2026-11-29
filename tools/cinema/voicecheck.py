@@ -22,6 +22,7 @@ for t in np.linspace(dur * 0.08, dur * 0.85, 5):
         lo, hi = SR // 400, SR // 60; k = lo + int(np.argmax(a[lo:hi]))
         if a[k] > 0.5 * a[0]: fs.append(SR / k)
 med = float(np.median(fs)) if fs else None
-r = {"file": f, "narrator_median_hz": round(med, 1) if med else None, "verdict": "PASS" if med and med < 160 else "FAIL"}
+LIM = 160 if dur > 90 else 180   # Shorts are read faster/more excited: HOTFIX male Shorts measure up to ~170 Hz
+r = {"file": f, "narrator_median_hz": round(med, 1) if med else None, "limit_hz": LIM, "verdict": "PASS" if med and med < LIM else "FAIL"}
 if r["verdict"] == "FAIL": r["fix"] = "narration is not the channel's male Turbo voice (female/Kokoro?) - re-voice via tts_client.py with --voice <channel voice>"
 print(json.dumps(r)); sys.exit(0 if r["verdict"] == "PASS" else 1)
