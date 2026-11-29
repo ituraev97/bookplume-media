@@ -32,6 +32,9 @@ meta.json (only "channel" and "title" are required):
     "type": "long"                       # "long" | "short" (informational; a Short is just a vertical <= 3 min video)
   }
 The video is always uploaded as private + publishAt (YouTube publishes it itself at that time).
+QA GATE: the relay first runs qa_gate.py on the video (run `python3 tools/cinema/qa_gate.py final.mp4` YOURSELF before
+requesting and fix every FAIL). On FAIL the video is uploaded PRIVATE WITHOUT publishAt: done_ has "held": true and
+"qa": {"verdict", "fails", "warns"}; it never goes public until a human releases it. WARN uploads normally.
 
 done_RUN.json (printed by wait/status):
   {"ok": true, "run": "...", "videoId": "...", "url": "https://youtu.be/...", "publishAt": "...Z", "channel": "...",
@@ -223,6 +226,8 @@ def main():
         if done:
             d = json.loads(dr.get(done)); d["state"] = "ready" if d.get("ok") else "failed"
             print(json.dumps(d, ensure_ascii=False, indent=1))
+            if d.get("held"):
+                print("HELD by the QA gate (private, not scheduled): " + "; ".join((d.get("qa") or {}).get("fails", [])), file=sys.stderr)
             sys.exit(0 if d.get("ok") else 1)
         if a.cmd == "status":
             print(json.dumps({"state": "pending" if dr.find(parent, f"req_{a.run}.json") else "missing"})); return
