@@ -1,0 +1,33 @@
+import { Ep } from "./epTypes";
+const sc = 1.914, ox = 0, oy = 0;
+export const EP: Ep = {
+  slug: "spine",
+  nameAll: "NAME ALL 5",
+  topicCaps: "SPINE REGIONS",
+  pill: "vertebral column · mnemonic",
+  headerSub: "spine regions mnemonic",
+  cardTitle: "SPINE · 5 REGIONS",
+  chapter3: "5 Regions",
+  mnemonic: "Breakfast at seven, lunch at twelve, dinner at five",
+  mnemLines: [[0, 1, 2], [3, 4, 5], [6, 7, 8]],
+  mw: [2.17, 2.58, 2.67, 3.23, 3.5, 3.58, 4.04, 4.44, 4.52],
+  mnemCode: "7 · 12 · 5 · 5 · 4",
+  ids: [
+    { id: "CE", letter: "C", color: "#2F6B8F", name: "Cervical", sub: "7 bones · neck", tf: 5.25, mt: 2.17, shapes: [{ cx: 232, cy: 215, rx: 105, ry: 195, rot: 6 }], badge: [60, 215] },
+    { id: "TH", letter: "T", color: "#C9483C", name: "Thoracic", sub: "12 bones · chest", tf: 7.51, mt: 3.23, shapes: [{ cx: 310, cy: 740, rx: 140, ry: 360, rot: -2 }], badge: [90, 740] },
+    { id: "LU", letter: "L", color: "#D9772B", name: "Lumbar", sub: "5 bones · lower back", tf: 10.56, mt: 4.04, shapes: [{ cx: 255, cy: 1270, rx: 120, ry: 190 }], badge: [60, 1300] },
+    { id: "SA", letter: "S", color: "#B03A78", name: "Sacrum", sub: "5 fused bones", tf: 12.66, mt: 4.5, shapes: [{ cx: 320, cy: 1535, rx: 105, ry: 105, rot: 20 }], badge: [445, 1430] },
+    { id: "CO", letter: "C", color: "#7B4A9A", name: "Coccyx", sub: "tailbone · 3–5 fused", tf: 15.09, mt: 4.75, shapes: [{ cx: 345, cy: 1655, rx: 65, ry: 42, rot: 30 }], badge: [430, 1600] },
+  ].map((x) => ({ ...x, shapes: x.shapes.map((s) => ({ cx: (s.cx - ox) * sc, cy: (s.cy - oy) * sc, rx: s.rx * sc, ry: s.ry * sc, rot: (s as any).rot ?? 0 })), badge: [(x.badge[0] - ox) * sc, (x.badge[1] - oy) * sc] as [number, number] })),
+  plate: "plates/plateB.png", plateW: 938, plateH: 3254, layout: "side", hookW: 190, sideW: 240, rowH: 168, chipS: 104,
+  sc, ox, oy, stroke: 30, badgeR: 70,
+  qBefore: "Which region has the biggest movable", qKey: "VERTEBRAE", qAfter: "?",
+  ansId: "LU", ansText: "LUMBAR", ansSub1: "5 bones in the lower back", ansSub2: "they carry the most weight",
+  keyWords: "five spine regions mnemonic cervical thoracic lumbar sacrum coccyx vertebrae save",
+  tHold: 18.07, tAns: 23.47, tSave: 24.4, tEnd: 26.6, endClean: 28.05, endTrial: 29.8,
+  cd: [[21.57, 3], [22.22, 2], [22.85, 1]],
+  tStart3: 4.84, tChap2: 2.09,
+  stickerAt: 12.0, stickerText: "10 more like this in the free PDF",
+  coverRing: { cx: 232, cy: 150, rx: 95, ry: 120 },
+  coverWords: "SPINE REGIONS?", coverSub: "NAME ALL 5",
+};

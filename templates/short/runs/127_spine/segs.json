@@ -1,0 +1,67 @@
+[
+ {
+  "text": "Can you name all five regions of the spine?",
+  "s": 0,
+  "e": 2.0285
+ },
+ {
+  "text": "Breakfast at seven. Lunch at twelve. Dinner at five.",
+  "s": 2.1785,
+  "e": 4.946416666666667
+ },
+ {
+  "text": "C. Cervical. Seven bones in the neck.",
+  "s": 5.246416666666667,
+  "e": 7.385625
+ },
+ {
+  "text": "T. Thoracic. Twelve, one for each pair of ribs.",
+  "s": 7.505625,
+  "e": 10.44125
+ },
+ {
+  "text": "L. Lumbar. Five in the lower back.",
+  "s": 10.56125,
+  "e": 12.535041666666666
+ },
+ {
+  "text": "S. Sacrum. Five fused into one bone.",
+  "s": 12.655041666666666,
+  "e": 14.968374999999998
+ },
+ {
+  "text": "C. Coccyx. The tailbone, a few fused bones.",
+  "s": 15.088374999999997,
+  "e": 17.77425
+ },
+ {
+  "text": "Quick test. Which region has the biggest movable vertebrae?",
+  "s": 18.07425,
+  "e": 21.315708333333333
+ },
+ {
+  "text": "Three.",
+  "s": 21.565708333333333,
+  "e": 22.0215
+ },
+ {
+  "text": "Two.",
+  "s": 22.2215,
+  "e": 22.65375
+ },
+ {
+  "text": "One.",
+  "s": 22.853749999999998,
+  "e": 23.2415
+ },
+ {
+  "text": "Lumbar.",
+  "s": 23.5415,
+  "e": 24.100625
+ },
+ {
+  "text": "Save this for your next anatomy exam.",
+  "s": 24.400625,
+  "e": 26.297125
+ }
+]
