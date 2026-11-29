@@ -5,7 +5,7 @@ usage:
   sound_design.py --voice narration.wav --events events.json --library LIB_DIR --out OUT_DIR
                   [--ambience amb_desert] [--music music_tension] [--seed 7] [--beat-align]
                   [--used-music used_music.json --episode ID]     # never the same track as the last 4 episodes
-                  [--music-under 17] [--music-open 9]             # dB under the voice: while it speaks / in the gaps
+                  [--music-under 20] [--music-open 14]             # dB under the voice: while it speaks / in the gaps
 
 events.json — the "event log" the pipeline writes while building the edit (times in seconds of the final video):
   {"duration": 812.4, "events": [
@@ -38,8 +38,8 @@ p.add_argument("--seed", type=int, default=None, help="default: derived from the
 p.add_argument("--beat-align", action="store_true", help="start the first track where its accents best hit reveals/chapters")
 p.add_argument("--used-music", default=None, help="json ledger of tracks used per episode (kept next to the channel repo)")
 p.add_argument("--episode", default=None)
-p.add_argument("--music-under", type=float, default=17.0); p.add_argument("--music-open", type=float, default=9.0)
-p.add_argument("--amb-under", type=float, default=26.0)
+p.add_argument("--music-under", type=float, default=20.0); p.add_argument("--music-open", type=float, default=14.0)  # 2026-11-29 mixcheck: voice >= 12 dB over the bed
+p.add_argument("--amb-under", type=float, default=30.0)
 A = p.parse_args()
 os.makedirs(os.path.join(A.out, "stems"), exist_ok=True)
 LIB = json.load(open(os.path.join(A.library, "library.json")))

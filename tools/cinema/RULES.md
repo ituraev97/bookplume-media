@@ -58,8 +58,15 @@ Shortcut: `python3 finalize.py final.mp4 --episode ID --events events.json` runs
 Fix fails, re-render once.
 
 ## 8. Levels (sound_design.py does this — do not override)
-Everything is measured against the voice: music −17 dB while the voice speaks / −9 dB in the gaps (the duck is held through 0.8 s pauses so the bed does not pump), ambience −26 dB, whoosh/small hits ~−9…−11 dB under the voice peaks, the reveal impact at the voice peak level. Library files are level-matched on load. The bed is a chain of different tracks (3 s crossfades); `--used-music used_music.json --episode ID` keeps the last 4 episodes' tracks out. `sound_qa.json` reports `music_under_voice_db` (must be ≥ 13) and the tracks used.
+Everything is measured against the voice: music −20 dB while the voice speaks / −14 dB in the gaps (2026-11-29: was −17/−9, mixcheck failed — voice must stay ≥ 12 dB over the background everywhere, Shorts included) (the duck is held through 0.8 s pauses so the bed does not pump), ambience −30 dB, whoosh/small hits ~−9…−11 dB under the voice peaks, the reveal impact at the voice peak level. Library files are level-matched on load. The bed is a chain of different tracks (3 s crossfades); `--used-music used_music.json --episode ID` keeps the last 4 episodes' tracks out. `sound_qa.json` reports `music_under_voice_db` (must be ≥ 13) and the tracks used.
 Voice chain: high-pass 70–80 Hz, a little presence (+2 dB at 3.5 kHz), compression ≤ 2:1. No per-line `loudnorm`, no second `loudnorm` on the final mix.
 
 ## 4. Review loop (cheap, every video)
 Before publishing: contact sheet of 12 frames across the video → check (1) no frame is a static still with no motion, (2) the hero element is the brightest/most saturated thing, (3) text readable on a phone, (4) `sound_qa.json` clean. Fix the two worst things, re-render once. Don't polish backgrounds while the hero is weak.
+
+## 10. Shorts layout (owner 2026-11-29 "fix the Shorts" — qa_gate picture ≥ 55 %, mixcheck ≥ 12 dB)
+- Use `vertical.py` (`window()` / `full()`): picture window 1080×1180 at y=380 (61 % of the frame), the 16:9 source centre-cropped to FILL it (cover) with a slow push-in; hook/title in the band above (≤ 380 px), captions in the band below (centre y≈1740) or over the lower picture on a dark gradient. Vertical/portrait sources fill the whole 1080×1920 frame.
+- Never again: a 16:9 band in the middle of a blurred/dark copy, a static graphics/data card as the main picture, a second caption line over source footage that already has burned-in captions.
+- Graphics-led Shorts (numbers, documents) still need real moving picture in the window: put the number/document in the hook band or as a short (≤ 3 s) insert, footage behind.
+- Music bed of a Short: ≥ 15 dB under the voice while it speaks, ≥ 10 dB in the gaps (sound_design.py defaults now 20/14, ambience 30). Original footage sound (nat) only under the voice at ≤ −18 dB, never dynaudnorm-boosted.
+- Check: `python3 qa_gate.py short.mp4 --type short` must PASS (picture + mix) before upload.
