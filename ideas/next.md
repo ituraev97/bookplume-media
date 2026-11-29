@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Медиана Shorts на YouTube — 91, но последние мнемоники 28.11 набрали 25–44 (score 0,27–0,48). Instagram растёт: с 8 321 до 10 430 подписчиков, Reel про wrist extensor compartments — 13 204 просмотра.
 

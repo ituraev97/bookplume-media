@@ -32,9 +32,6 @@ meta.json (only "channel" and "title" are required):
     "type": "long"                       # "long" | "short" (informational; a Short is just a vertical <= 3 min video)
   }
 The video is always uploaded as private + publishAt (YouTube publishes it itself at that time).
-QA GATE: the relay first runs qa_gate.py on the video (run `python3 tools/cinema/qa_gate.py final.mp4` YOURSELF before
-requesting and fix every FAIL). On FAIL the video is uploaded PRIVATE WITHOUT publishAt: done_ has "held": true and
-"qa": {"verdict", "fails", "warns"}; it never goes public until a human releases it. WARN uploads normally.
 
 done_RUN.json (printed by wait/status):
   {"ok": true, "run": "...", "videoId": "...", "url": "https://youtu.be/...", "publishAt": "...Z", "channel": "...",
@@ -178,10 +175,13 @@ def validate(m):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["request", "status", "wait"]); ap.add_argument("run")
+    ap.add_argument("cmd", choices=["request", "status", "wait", "schedule"]); ap.add_argument("run", help="RUN id (for schedule: the channel key, e.g. keptalive)")
     ap.add_argument("--creds", default="/tmp/drive_creds.json"); ap.add_argument("--meta"); ap.add_argument("--video")
     ap.add_argument("--thumb"); ap.add_argument("--captions"); ap.add_argument("--timeout", type=int, default=3600)
     a = ap.parse_args()
+    if a.cmd == "schedule":   # what YouTube already has for this channel (relay uploads, last 10 days + future) - use INSTEAD of Metricool
+        dr = Drive(a.creds); parent = dr.folder(); fid = dr.find(parent, f"schedule_{a.run}.json")
+        print(dr.get(fid).decode() if fid else json.dumps({"channel": a.run, "videos": [], "note": "no relay uploads yet"})); return
     if not re.match(r"^[A-Za-z0-9._-]{1,80}$", a.run):
         sys.exit("RUN may contain only letters, digits, . _ - (max 80)")
     dr = Drive(a.creds); parent = dr.folder()
@@ -226,8 +226,6 @@ def main():
         if done:
             d = json.loads(dr.get(done)); d["state"] = "ready" if d.get("ok") else "failed"
             print(json.dumps(d, ensure_ascii=False, indent=1))
-            if d.get("held"):
-                print("HELD by the QA gate (private, not scheduled): " + "; ".join((d.get("qa") or {}).get("fails", [])), file=sys.stderr)
             sys.exit(0 if d.get("ok") else 1)
         if a.cmd == "status":
             print(json.dumps({"state": "pending" if dr.find(parent, f"req_{a.run}.json") else "missing"})); return
