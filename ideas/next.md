@@ -1,45 +1,45 @@
 # Ideas for today — 2026-11-29
 
-Written automatically by the analytics dashboard. Verdict: На YouTube за неделю 16 Shorts и 3 long, вместе 1 674 просмотра (медиана Shorts 75,5, long 11). В Instagram за период 460 031 просмотр и рост подписчиков с 8 288 до 10 404.
+Written automatically by the analytics dashboard. Verdict: Медиана Shorts на YouTube — 91, но последние мнемоники 28.11 набрали 25–44 (score 0,27–0,48). Instagram растёт: с 8 321 до 10 430 подписчиков, Reel про wrist extensor compartments — 13 204 просмотра.
 
 ## 20261128-bookplume-1 · P1 · short
 **Can You Name All 6 Wrist Extensor Compartments? Count the Tendons #shorts**
 
-Why: Тот же сюжет в Instagram — 12 818, лучший пост бренда за период. На YouTube его ещё не было.
+Why: На Instagram этот ролик — топ месяца: 13 204 просмотра (Metricool), на YouTube его ещё нет. Наши поисковые запросы: «forearm anatomy» (6), «hand muscles anatomy» (8).
 Evidence: —
 
-## 20261128-bookplume-2 · P1 · short
+## 20261129-bookplume-2 · P1 · short
 **Can You Name Both Chest Muscles? Pec Major vs Pec Minor Mnemonic #shorts**
 
-Why: Брейкаут Med Simplified Hub zPXSlcHJfcE «Did You Know These 2 Chest Muscles?» — 1 166 за 18 ч (outlier 63).
+Why: Прорыв конкурента ≤72 ч: Med Simplified Hub zPXSlcHJfcE «Did You Know These 2 Chest Muscles?» — outlier 41, 1 361 просмотр за 33 ч.
 Evidence: https://youtu.be/zPXSlcHJfcE
 
-## 20261128-bookplume-2 · P2 · short
-**Can You Name All 4 Rotator Cuff Muscles? SITS Mnemonic #shorts**
+## 20261129-bookplume-3 · P2 · short
+**Can You Name All 4 Cervical Plexus Skin Branches? Anatomy Mnemonic #shorts**
 
-Why: Аббревиатура из 4 букв, как у лучших w0CpG1rpFek (DATE, 227) и 1Kg2ETS5BcQ (COAT, 137).
-Evidence: https://youtu.be/w0CpG1rpFek, https://youtu.be/1Kg2ETS5BcQ
+Why: Это главный поисковый запрос, который приводит к нам зрителей: «cervical plexus anatomy» (16) + «cervical plexus» (14), а видео на эту тему у нас нет.
+Evidence: —
 
-## 20261128-bookplume-4 · P2 · short
-**Can You Name All 12 Cranial Nerves? The Mnemonic Med Students Swear By #shorts**
+## 20261129-bookplume-4 · P2 · short
+**Can You Name All 9 Circle of Willis Arteries? Anatomy Mnemonic #shorts**
 
-Why: Самый частый экзаменационный список. Короткие мнемоники-«назови все N» дают 137–227 при медиане 75,5.
-Evidence: https://youtu.be/w0CpG1rpFek, https://youtu.be/MeOTe8-GjtY
+Why: Поисковые запросы, которые приводят к нам: «circle of willis anatomy» (9) и «circle of willis diagram easy» (5). Лучший формат — мнемоники по структурам головы (cavernous sinus 1Kg2ETS5BcQ — 143, score 1,57).
+Evidence: https://youtu.be/1Kg2ETS5BcQ
 
-## 20261128-bookplume-5 · P3 · long
-**Anatomy Mnemonics Quiz: Can You Name All 8 Carpal Bones, 4 Rotator Cuff Muscles and More?**
+## 20261129-bookplume-5 · P3 · long
+**What Happens to Your Body in the First 24 Hours After Death**
 
-Why: Брейкаут GH Quiz g9mxCyPBXp0 «Human Body Quiz» — outlier 103 за 7 ч: квиз по телу востребован. Наши long-квизы по одному органу дают 4–7, поэтому лучше собрать сборник проверенных мнемоник.
-Evidence: https://youtu.be/g9mxCyPBXp0, https://youtu.be/MeOTe8-GjtY
+Why: По чередованию сейчас очередь WHAT HAPPENS: прошлый long A6npycSe7yU был QUIZ. Лучший long канала — тоже WHAT HAPPENS (kKxA_EJWe28, score 1,27). Свежая новость Britannica (≤3 дня): «What Happens to Our Bodies After We Die?».
+Evidence: https://youtu.be/kKxA_EJWe28
 
 ## What works on this channel now
-- Короткая мнемоника в заголовке: w0CpG1rpFek «…DATE Mnemonic» — 227 (score 3.0), MeOTe8-GjtY «Wrist Bones» — 170, 1Kg2ETS5BcQ «COAT» — 137. Знакомая структура и аббревиатура до 4 букв
-- Instagram-рилс о сухожилиях-разгибателях запястья — 12 818, лучший пост бренда. На YouTube его ещё нет
-- Квиз «5/5» в Shorts: zFUvWkOJDoQ Pelvis — 164 (но сейчас по FORMAT RESTORE Shorts — только мнемоники)
+- w0CpG1rpFek «Can You Name the 7 Posterior Mediastinum Structures? DATE Mnemonic» — 227 просмотров, score 2,49, hot 2,49.
+- upj9kBcx-Ok (Orbital Fissure, LFTS + SANI) — 152, score 1,67; 1Kg2ETS5BcQ (Cavernous Sinus, COAT) — 143, score 1,57.
+- Паттерн: короткая мнемоника-аббревиатура в заголовке (DATE, COAT, VAN) и экзаменационная структура. Instagram с той же мнемоникой даёт в десятки раз больше охвата (13 204 у wrist extensors).
 
 ## What does not work
-- Длинная фраза-мнемоника в заголовке: poLwCn1q0Ro «Do Princesses Sew Sweet Superhero…» — 85, FdahDivGQcI «A PALM Seed Makes…» — 31, JTBPq2V5IS4 — 19
-- Long-квизы и «что происходит»: cAy5BYTCCB4 Heart Quiz — 4, A6npycSe7yU — 7, kKxA_EJWe28 — 14. Медиана long — 11
+- Слишком узкие структуры: wpnV9-B5KD8 (Middle Cranial Fossa) — 25, Nr2BDPaFcrY (Piriformis) — 31, IrwSKR_RyEk (Spermatic Cord) — 44. Их никто не ищет.
+- Long почти без просмотров: A6npycSe7yU — 7, cAy5BYTCCB4 — 4. Long-часы за год — 15,2.
 
 ## Fix
-Сократить заголовки poLwCn1q0Ro и FdahDivGQcI до схемы «Can You Name All N … ? + аббревиатура» и больше не ставить в заголовок длинные фразы-мнемоники.
+Не брать сверхузкие структуры (middle cranial fossa, spermatic cord, piriformis — 25–44 просмотра). Брать структуры из поисковых запросов канала.
