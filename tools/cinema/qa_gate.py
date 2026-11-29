@@ -17,7 +17,8 @@ Checks (FAIL = must be fixed before the video may go public; WARN = look at it):
   mix       mixcheck.py: voice >= 12 dB over the music/ambience in the pauses.
   stills    black or frozen picture > 2 s anywhere (packet sizes over the whole file + decoded confirmation;
             the last 20 s of a long video = end screen are exempt). first 3 s: not black, not static.
-  variety   same dHash method as variety_check.py: repeat_share <= 0.15, top_visual <= 0.12.
+  variety   same dHash method as variety_check.py: repeat_share <= 0.15, top_visual <= 0.12 (Shorts: top_visual counts
+            only the picture coming back in other shots - one 5-s shot of a 30-s Short is not a repeat).
   picture   vertical only: share of the frame that is real moving picture (not blurred / flat fill, not static
             title area). A picture bounded by full-width hard edges that persist through the video (the
             "16:9 band in the middle of a 9:16 frame" layout) counts only inside its band. FAIL < 0.55.
@@ -87,13 +88,21 @@ def is_black(fr):
 
 
 # ---------------------------------------------------------------- decode pass (one ffmpeg)
-def decode(f, dur, vertical, keymode, key_t, tmp, sheet_path):
+def decode(f, dur, vertical, mode, key_t, tmp, sheet_path):
+    """mode: "2fps" (Shorts: full decode, 2 fps), "keyframes" (long, GOP <= 2.5 s: keyframes only),
+    "bidir" (long with sparse keyframes: B-frames + loop filter skipped, 1 fps). Long 1440p never gets a full decode."""
+    keymode = mode == "keyframes"
     AW, AH = (270, 480) if vertical else (192, 108)
     SW, SH = (180, 320) if vertical else (320, 180)
     if keymode:
         n_est = len(key_t)
         pre = ["-skip_frame", "nokey"]
         head = "[0:v]split=3[a][b][c]"
+        hb = "[b]scale=68:64,format=gray[h]"
+    elif mode == "bidir":
+        n_est = int(dur)
+        pre = ["-skip_frame", "bidir", "-skip_loop_filter", "all"]
+        head = "[0:v]fps=1,split=3[a][b][c]"
         hb = "[b]scale=68:64,format=gray[h]"
     else:
         n_est = int(dur * 2)
@@ -115,6 +124,8 @@ def decode(f, dur, vertical, keymode, key_t, tmp, sheet_path):
     if keymode:
         tg = key_t[: len(G)] if len(key_t) >= len(G) else np.linspace(0, dur, len(G), endpoint=False)
         th = tg[: len(Hh)]
+    elif mode == "bidir":
+        tg = np.arange(len(G)) * 1.0; th = np.arange(len(Hh)) * 1.0
     else:
         tg = np.arange(len(G)) / 2.0; th = np.arange(len(Hh)) * 1.0
     return G, tg, Hh, th
@@ -326,7 +337,7 @@ def c_opening(f, vertical, R):
     return c
 
 
-def c_variety(Hh, th, R):
+def c_variety(Hh, th, R, typ="long"):
     """variety_check.py method on the sampled frames (1/s for Shorts, keyframes for long videos)."""
     N = len(Hh)
     if N < 6:
@@ -352,12 +363,40 @@ def c_variety(Hh, th, R):
     if not len(vi):
         return {"skipped": "no valid frames"}
     tot = wts[vi].sum()
-    best = max(float(wts[vi][ham(hs[i], hs[vi]) <= TH].sum()) for i in vi[:: max(1, len(vi) // 400)])
-    c = {"samples": int(N), "repeat_share": round(float(wts[rep].sum() / tot), 3), "top_visual": round(best / tot, 3)}
-    if c["repeat_share"] > LIM["repeat"]:
+    if typ == "short":
+        # a 30-s Short is a few shots: one 5-s shot is already 17 %. Count only the picture coming BACK in other shots.
+        best = max(float(wts[i] + wts[vi][(ham(hs[i], hs[vi]) <= TH) & (np.abs(shot[vi] - shot[i]) > 1)].sum()) for i in vi)
+    else:
+        best = max(float(wts[vi][ham(hs[i], hs[vi]) <= TH].sum()) for i in vi[:: max(1, len(vi) // 400)])
+    step = float(np.median(np.diff(th))) if N > 1 else 1.0
+    raw_rep = float(wts[rep].sum() / tot)
+    # sampling every ~2 s (keyframes) finds ~86 % (83-92 %) of the repeats the 1-fps variety_check.py finds (measured on
+    # HOTFIX, SWORN, COLD WARRANT, MEGA PLANS masters 2026-11-29) -> scale back so the 0.15 limit means the same thing;
+    # because the estimate is +-0.01, 0.15-0.16 is only a WARN in this mode
+    corr = 0.86 if step > 1.5 else 1.0
+    c = {"samples": int(N), "sample_step_s": round(step, 2), "repeat_share": round(min(1.0, raw_rep / corr), 3),
+         "repeat_share_sampled": round(raw_rep, 3), "top_visual": round(best / tot, 3)}
+    tol = 0.01 if corr < 1 else 0.0
+    if c["repeat_share"] > LIM["repeat"] + tol:
         R.fail("variety", f"repeated shots: {c['repeat_share'] * 100:.0f}% of the runtime re-shows a clip/still/page already used (max 15%)")
+    elif c["repeat_share"] > LIM["repeat"]:
+        R.warn("variety", f"repeated shots ~{c['repeat_share'] * 100:.1f}% (limit 15%, estimate from keyframes): run variety_check.py for the exact number")
     if c["top_visual"] > LIM["top"]:
         R.fail("variety", f"one picture fills {c['top_visual'] * 100:.0f}% of the runtime (max 12%)")
+    return c
+
+
+def c_variety_pre(vj, R):
+    """reuse a fresh full 1-fps variety_check.py result (HOTFIX night.sh runs it on the master just before the gate)."""
+    d = json.load(open(vj))
+    c = {"source": "variety_check.py (1 fps, full video)", "repeat_share": d.get("repeat_share"), "top_visual": d.get("top_visual"),
+         "cross_share": d.get("cross_share")}
+    if (c["repeat_share"] or 0) > LIM["repeat"]:
+        R.fail("variety", f"repeated shots: {c['repeat_share'] * 100:.0f}% of the runtime re-shows a clip/still/page already used (max 15%)")
+    if (c["top_visual"] or 0) > LIM["top"]:
+        R.fail("variety", f"one picture fills {c['top_visual'] * 100:.0f}% of the runtime (max 12%)")
+    if c["cross_share"] is not None and c["cross_share"] > 0.10:
+        R.fail("variety", f"{c['cross_share'] * 100:.0f}% of the pictures were already used in the previous episodes (max 10%)")
     return c
 
 
@@ -546,16 +585,21 @@ def main():
             except Exception as e:
                 R.warn("stills", f"packet scan failed ({e})")
             key_t = pk[0][pk[2]] if len(pk[0]) else np.array([])
-            keymode = dur > 200 and len(key_t) >= 20
+            gop = float(np.median(np.diff(key_t))) if len(key_t) > 2 else 99
+            mode = "2fps" if dur <= 200 else "keyframes" if (gop <= 2.5 and len(key_t) >= 20) else "bidir"
             G, tg, Hh, th = np.zeros((0, 1, 1)), np.array([]), np.zeros((0, 64, 68)), np.array([])
             try:
-                G, tg, Hh, th = decode(f, dur, vertical, keymode, key_t, tmp, sheet)
-                checks["decode"] = {"mode": "keyframes" if keymode else "2 fps", "frames": int(len(G))}
+                G, tg, Hh, th = decode(f, dur, vertical, mode, key_t, tmp, sheet)
+                checks["decode"] = {"mode": mode, "frames": int(len(G)), "gop_s": round(gop, 2)}
             except Exception as e:
                 R.warn("decode", f"sampling the picture failed ({str(e)[:160]})")
             guard("stills", c_stills, f, dur, typ, pk, G, tg, vertical, R)
             guard("opening", c_opening, f, vertical, R)
-            guard("variety", c_variety, Hh, th, R)
+            vj = f + ".variety.json"
+            if os.path.exists(vj) and os.path.getmtime(vj) >= os.path.getmtime(f):
+                guard("variety", c_variety_pre, vj, R)
+            else:
+                guard("variety", c_variety, Hh, th, R, typ)
             if vertical and len(G):
                 guard("picture", c_picture, G, R)
                 guard("text", c_text, G, R)
