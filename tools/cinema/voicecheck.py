@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Narrator voice gate (owner 2026-11-29: "why is there a female voice on REEL 41?").
 Every channel's voice is a MALE Chatterbox Turbo voice (relay --voice <channel voice>). This measures the narrator's
-median pitch at 5 points of the finished video. Male Turbo narration measures ~95-165 Hz; anything >= 175 Hz means the
-video was voiced with something else (Kokoro / a female voice) -> FAIL, re-voice through the TTS relay before upload.
+median pitch at 5 points of the finished video. Male Turbo narration on our channels measures ~105-145 Hz; anything >= 160 Hz
+means the video was voiced with something else (Kokoro / a female voice / a too-high reference) -> FAIL, re-voice through
+the TTS relay before upload. (Threshold lowered 175 -> 160 Hz on 2026-11-29 after the owner heard SWORN's ~135 Hz voice as female.)
 Usage: python3 voicecheck.py final.mp4   (prints one JSON line, exit 1 on FAIL; needs ffmpeg + numpy)"""
 import json, subprocess, sys
 import numpy as np
@@ -21,6 +22,6 @@ for t in np.linspace(dur * 0.08, dur * 0.85, 5):
         lo, hi = SR // 400, SR // 60; k = lo + int(np.argmax(a[lo:hi]))
         if a[k] > 0.5 * a[0]: fs.append(SR / k)
 med = float(np.median(fs)) if fs else None
-r = {"file": f, "narrator_median_hz": round(med, 1) if med else None, "verdict": "PASS" if med and med < 175 else "FAIL"}
+r = {"file": f, "narrator_median_hz": round(med, 1) if med else None, "verdict": "PASS" if med and med < 160 else "FAIL"}
 if r["verdict"] == "FAIL": r["fix"] = "narration is not the channel's male Turbo voice (female/Kokoro?) - re-voice via tts_client.py with --voice <channel voice>"
 print(json.dumps(r)); sys.exit(0 if r["verdict"] == "PASS" else 1)
