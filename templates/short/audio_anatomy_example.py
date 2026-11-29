@@ -256,7 +256,7 @@ place(sfx, S["ding"], 35.0, -8)
 meter = pyln.Meter(SR)
 vl = meter.integrated_loudness(voice)
 ml = meter.integrated_loudness(music)
-music *= db((vl - 16.5) - ml)
+music *= db((vl - 19) - ml)  # 2026-11-29 mixcheck: bed >= 19 dB under the voice in gaps, ~24 dB while it speaks (was 16.5)
 
 # sidechain ducking: extra -5 dB when voice is active
 venv = np.abs(voice)
@@ -267,7 +267,7 @@ music *= duck
 
 # sfx level: below voice
 sl = meter.integrated_loudness(sfx)
-sfx *= db((vl - 9) - sl)
+sfx *= db((vl - 12) - sl)  # 2026-11-29: was -9, hits raised the pause floor
 
 mix = voice + music + sfx
 mix = np.stack([mix, mix], 1)
