@@ -1,2 +1,3 @@
 templates/tools/cache/
 templates/cache/
+__pycache__/
