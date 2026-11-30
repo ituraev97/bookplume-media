@@ -1,3 +1,6 @@
+# 3D SHORTS SWITCH (owner 2026-11-30) — BEATS EVERYTHING BELOW
+> From 2026-12-01 ALL Book Plume short videos (Instagram Reels/Trial Reels, TikTok videos, Facebook Reels, YouTube Shorts; slots 17:00 / 22:00 / 01:00 Tashkent) are produced and published by the SERVER 3D pipeline (/opt/bp3d on the Oracle server, cron 07:00, RUNBOOK /opt/bp3d/RUNBOOK.md). Cloud runs must NOT produce, render or schedule any short video any more. Carousels, pins, Threads posts, stories and long videos stay as before.
+
 # FORMAT RESTORE 2026-11-24 (owner) — THIS SECTION BEATS EVERYTHING BELOW
 
 > - **YOUTUBE VIA UPLOAD RELAY (owner 2026-11-29) — overrides every "schedule the YouTube post in Metricool" step below:** every YouTube video of this channel (long and Shorts) is published with `python3 tools/cinema/upload_client.py request <RUN> --creds /tmp/drive_creds.json --meta meta.json --video <full-quality master> --thumb <thumb> [--captions en.srt]` then `... wait <RUN>` (meta.json `"channel": "bookplume"`, title, description, tags, publishAt UTC, type long|short, optional playlist/comment — full spec in `ideas/growth.md` → "YouTube publishing"). Do NOT create YouTube posts in Metricool any more (double publication). Metricool stays for TikTok / Instagram / other networks only. Put the returned videoId and step results in the run report.
