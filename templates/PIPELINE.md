@@ -263,40 +263,24 @@ Check: ebur128 ≈ -14 LUFS, `python3 tools/still_check.py final.mp4` (no runs o
 - Pinterest pinTitle ≤ 90 characters (hard limit 100). YouTube title ≤ 95 (hard 100). TikTok title ≤ 90. Pinterest description ≤ 480.
 - Assert len() of every title in your script before posting; shorten by dropping the " | ..." tail first.
 
-## Performance rules (weekly producer review, last update 2026-11-23 — the weekly producer task updates this section: rules only, numbers go to reviews/)
-Numbers behind these rules: reviews/YYYY-MM-DD.md (latest reviews/2026-11-23.md).
+## Performance rules (weekly producer review, last update 2026-11-30 — the weekly producer task updates this section: rules only, numbers go to reviews/)
+Numbers behind these rules: reviews/YYYY-MM-DD.md (latest reviews/2026-11-30.md). The FORMAT RESTORE block at the top of this file (owner 2026-11-24: every short slot = MNEMONIC "Can you name all N …") beats every rule below; rules for retired formats are marked "dormant".
 
-- SHORTS LENGTH: follow the format specs (BEAT 20–30 s, JOURNEY ≤ 45 s, SHEET QUIZ ≤ 45 s, MNEMONIC ≤ 35 s); YouTube Shorts 20–40 s (owner rule 2026-11-23).
-  The old 15–18 s TikTok cut is retired (owner 2026-11-18: the same final file goes everywhere).
-- FIRST SECOND: huge on-screen challenge (≤ 7 words) + the plate/model already visible, no logo intro; spoken line 1 = the challenge or a hard number.
-- NEW 2026-11-23 — SAVE FRAME IN EVERY FORMAT: the last 1.5–2 s before the end card = ONE complete labelled picture of the whole answer + on-screen "SAVE THIS"
-  (JOURNEY: the full path with every stop numbered and named; BEAT: all items labelled at once on the model; SHEET QUIZ: the plate with all 5 answers;
-  MNEMONIC: the full map, as now). Evidence: after the switch to the 3D formats IG saves fell 2,541 → 459 (−82%) and shares 1,122 → 178; this week MNEMONIC/list
-  reels had a median of 21 saves (wrist bones 51, hyoid 97) vs 6 for JOURNEY and BEAT, which end on a moving model with no "screenshot" frame.
-  (Successor of the 2026-11-16 ONE-PICTURE ANSWER rule, which still holds: Circle of Willis 11.8k, carpal tunnel 10.7k, 9 regions 9.5k were all one-picture sets.)
-- NEW 2026-11-23 — SHEET QUIZ = FAMOUS REGION + SCORE: SHEET QUIZ is the best new format (IG median 2,020 vs 1,382–1,495 for the 3D formats, avg watch 10.2 s,
-  most comments; TikTok best of the week brain quiz 505, pelvis 337). Pick big, famous, high-search regions first (brain, heart, pelvis, skull, spine, femur,
-  kidney, lung, scapula) before small structures; caption/TikTok text ends "Comment your score 👇"; cover = the plate with 5 numbered red pins + "0/5?" sticker.
-  On YouTube the "5/5" title alone is banned (owner rule 2026-11-23: 6 views) — YouTube title = number + stakes, e.g. "5 Pelvis Parts Every Nursing Student
-  Must Know (Quiz)", or a "Why…?" paradox; never a fake stat ("only 1 in 5 get this").
-- NEW 2026-11-23 — THREADS HISTORY FORMULA: line 1 = "In <year>, <a person> <did something shocking/absurd>." + the twist + an argument question
-  ("Who deserves the credit?", "Genius or reckless?"). Evidence: Threads 21.4k views (+769%); top 3 all this formula — Lister carbolic acid 2,073, Fauchard
-  tooth worms 1,812, Lind scurvy trial 1,737; slot medians 04:00 840, 22:00 543, 07:00 fact 406, 18:00 myth 370, 01:00 328. Myths/facts stay (owner rule), but give
-  them the same "year/person" opening when the fact has one.
-- TOPIC TYPE (holds, 4th week): BRANCHES / CONTENTS / MUSCLE-GROUP lists with 4–9 items + one diagram still win the MNEMONIC slot (wrist bones 2,414 / 51 saves;
-  hyoid 8 muscles 3,333 / 97 saves); JOURNEY topics: an everyday thing you swallow (water, poop, coffee, sugar, pill) — "Why is poop brown?" beat the rest (2,470, 27 shares).
-- WHAT HAPPENS TITLES + TOPICS (holds): time unit + everyday/extreme moment ("Every Second You Hold Your Breath", "Stay Awake 24 Hours (Hour by Hour)"); thumbnail sticker =
-  the time stamp. WHAT HAPPENS long keeps viewers longer than QUIZ long (80 s vs 55 s avg) but both are still at 5–14 views — judge thumbnails in YouTube Studio
-  Test & Compare, not in Metricool. Physiology only — no advice, no diagnosis, no "you could die" bait (BRIEF_RU).
-- YOUTUBE SEARCH ≈ 10% of channel views: long-video titles = the phrase a student types ("Heart Anatomy Quiz", "Skull Anatomy Quiz") at the start of the title.
-- UTM CHECK (keep): assert "utm_source=" AND "utm_campaign=" in every pinLink and YouTube description link before createScheduledPost. ShopifyQL now has
-  utm_source/utm_campaign: this week Pinterest utm 1 session → 1 order, ig 12 sessions → 0 carts.
-- LENGTH CHECK (keep, it failed once this week): assert len(pinTitle) <= 90 in code — the 20 Nov 02:17 aortic-arch pin (~100 chars) was rejected with 400.
+- SHORTS LENGTH: MNEMONIC 25–40 s; YouTube Shorts 20–40 s (owner rule 2026-11-23). Same final file on every platform (owner 2026-11-18). (JOURNEY ≤ 45 s / SHEET QUIZ ≤ 45 s / BEAT 20–30 s are dormant.)
+- FIRST SECOND: huge on-screen challenge (≤ 7 words) + the plate already visible, no logo intro; spoken line 1 = the challenge or a hard number.
+- SAVE FRAME (holds): the last 1.5–2 s before the end card = ONE complete labelled picture of the whole answer + on-screen "SAVE THIS". Evidence: week of 23–29 Nov, with the mnemonic format back, IG saves 1,042 (+115% vs 485) and shares 368 (+94%); median saves per mnemonic reel 34.
+- NEW 2026-11-30 — MNEMONIC TOPIC PICKER: first choice = lists of 5–10 items in the HEAD/NECK (branches, openings, contents: cavernous sinus 3,269, ophthalmic artery 2,463, internal carotid 2,387, middle cranial fossa 2,226 — IG median 2,387, n=5) or a HAND/FOREARM list that can be counted on your own fingers (wrist extensor compartments 13,553 views / 501 saves / 173 shares with the hook "Count the tendons: 2-2-1-2-1-1"). Put a counting/number pattern in line 1 when the topic has one (2-2-1-2-1-1, 3 + 4, 5 + 5). Avoid obscure compound-name lists with N ≤ 5 or very long item names (structures below the piriformis 579, epidermis layers 847). N ≥ 7 beat N ≤ 6 on TikTok (median 428 vs 350, n=14).
+- NEW 2026-11-30 — THREADS: NO CTA LINE IN THE MAIN POST. The six Threads posts that ended with "Free PDF in the first reply 👇" (28 Nov 18:04 → 29 Nov 22:11 Tashkent) got 9–63 views (one: no data) while the 28 posts before them had median 954 (min 313). If an offer is needed, put it ONLY in the first reply, never in the main post. Re-check on the next review: if the next 6 posts without the line recover to ≥ 300, the line was the cause; if not, it is Metricool data lag/throttling.
+- THREADS HISTORY FORMULA (holds): line 1 = "In <year>, <person> <did something shocking/absurd>." + the twist + an argument question. 21 history posts = 66% of weekly Threads views (20.5k of 31.1k); top 3: Hanaoka 1804 anesthesia 3,656, Kolff artificial kidney 2,043, Wagner-Jauregg malaria 2,004. Myth / fact posts keep the owner mix (3 history, 1 myth, 1 fact a day) and the "year/person" opening when the fact has one; hot takes with a number + "Did you grow up believing…?" reach 1.3–1.4k.
+- TOPIC TYPE JOURNEY (dormant under FORMAT RESTORE, keep for the day the owner re-enables it): everyday thing you swallow; the 24 Nov alcohol JOURNEY held viewers 22.8 s (mnemonic reels 4.8 s) for the same ~2,000 views but only 9 saves.
+- WHAT HAPPENS TITLES + TOPICS (holds): time unit + everyday/extreme moment ("Every Second You Hold Your Breath", "Stay Awake 24 Hours (Hour by Hour)"); thumbnail sticker = the time stamp. WHAT HAPPENS long keeps viewers longer than QUIZ long on most videos but both are at 4–16 views — judge thumbnails in YouTube Studio Test & Compare, not in Metricool. Physiology only — no advice, no diagnosis, no "you could die" bait (BRIEF_RU).
+- YOUTUBE SEARCH ≈ 12% of channel views (3,214 of 26.7k, +29% week on week): long-video titles = the phrase a student types ("Heart Anatomy Quiz", "Skull Anatomy Quiz") at the start of the title.
+- YOUTUBE SHORTS dead-hook check (rule from 2026-11-23) is firing: 5 of 6 mnemonic Shorts have an average view duration of 3–5 s; only the posterior-mediastinum Short held 14 s (168 views, the best). Keep the 2-per-day cap and the ≥ 7/10 scorecard; do NOT give a mnemonic Short a "Hook" score above 2 unless the first second carries a number pattern or a famous name.
+- UTM CHECK (keep): assert "utm_source=" AND "utm_campaign=" in every pinLink and YouTube description link before createScheduledPost.
+- LENGTH CHECK (keep): assert len(pinTitle) <= 90 in code before createScheduledPost (a ~100-char pin title was rejected with 400 on 20 Nov).
 - TOPIC DUPLICATES: read topics.md + pins/pins_log.md + last 30 days of posts; reject any structure already used. Always a new topic.
-- Instagram CAROUSEL = QUIZ CAROUSEL (owner rule). 7 quiz carousels: median 925 views, falling daily (1,877 → 675) — judged at n = 13: weaker than the old
-  cheat-sheet carousels (median 3,165) → see owner recommendation in reviews/2026-11-23.md; until the owner decides, slide 1 must show the whole plate with numbered pins
-  and "0/5?" (as the best carousel, 16 Nov 1,877).
-- Retired 2026-11-23 (formats retired by the owner on 2026-11-18): the 1-question "Name this in 3 seconds" hook test and the RAPID-QUIZ TikTok cut test.
+- Instagram CAROUSEL = CHEAT-SHEET carousel again (owner restore 24 Nov). Restored carousels: median 1,227 (n=4; saves 12–44) vs 1,020 for the quiz carousels they replaced (saves 1–3), but still below the 16–18 Nov cheat sheets (median 2,007): keep slide 1 = the whole mnemonic with all items visible.
+- Dormant / retired: SHEET QUIZ, BEAT 3D, JOURNEY 3D, quiz carousel, "Name this in 3 seconds", RAPID-QUIZ cut (all by the owner's 18 and 24 Nov decisions).
 
 - OWNER DECISIONS 2026-11-14 (approved "да"; still in force — the producer may not change them; verbatim original in RUNBOOK_NOTES.md):
   • When a long QUIZ on the same region exists (topics.md "long" lines), the Short's last line + end card say "Full quiz on our channel" (YouTube text also names it).
@@ -307,24 +291,24 @@ Numbers behind these rules: reviews/YYYY-MM-DD.md (latest reviews/2026-11-23.md)
   • SHOPIFY CHECK: Shopify data is only valid when get-shop-info shows 0g1dsy-3h.myshopify.com (Book Plume). The connector is shared with another store
     (Scroll & Hearth, 4ta1h0-d3); if it shows any other domain, skip Shopify numbers and say so — never call switch-shop.
 
-### Topic ideas next week (none is in topics.md yet; each ends on a SAVE FRAME)
-Shorts:
-1. SHEET QUIZ — femur 5/5 (head, neck, greater trochanter, lesser trochanter, linea aspera)
-2. SHEET QUIZ — kidney section 5/5 (cortex, renal pyramid, minor calyx, renal pelvis, ureter)
-3. SHEET QUIZ — scapula 5/5 (acromion, coracoid process, glenoid cavity, spine, inferior angle)
-4. JOURNEY — where does the air you breathe go (nose → pharynx → larynx → trachea → bronchi → alveoli → blood → heart)
-5. JOURNEY — where does the protein you eat go (stomach pepsin + acid → pancreatic enzymes → small intestine amino acids → liver via portal vein → muscles; urea → kidneys)
-6. JOURNEY — what happens to alcohol after you drink it (some absorbed in the stomach → small intestine → liver breaks it down → brain → a little leaves via lungs/kidneys; physiology only)
-7. BEAT — your biggest internal organs ranked by weight (liver, brain, lungs, heart, kidneys, spleen, pancreas — numbers from a textbook)
-8. BEAT — find your pulse in 7 places, head to foot (carotid, brachial, radial, femoral, popliteal, posterior tibial, dorsalis pedis)
-9. MNEMONIC — lateral cord of the brachial plexus (lateral pectoral, lateral root of median, musculocutaneous) — completes the cord series
-10. MNEMONIC — intercostal space VAN (vein, artery, nerve under each rib, top → bottom; one cross-section diagram)
+### Topic ideas next week (none is in topics.md yet; every Short = MNEMONIC "Can you name all N …", ends on a SAVE FRAME)
+Shorts (head/neck lists first, then hand/limb counts):
+1. Facial artery branches (ascending palatine, tonsillar, submental, glandular, inferior + superior labial, lateral nasal, angular)
+2. Maxillary artery — 3 parts, branches by part (mnemonic from Kenhub/Radiopaedia, verify each name)
+3. Pterygopalatine fossa — 5 openings and what passes through each
+4. Pharyngeal arches 1–6 — nerve and muscles of each arch (counting hook 5 + 1)
+5. Inguinal canal — 2 rings, 4 walls, contents
+6. Quadrangular space, triangular space, triangular interval — 3 spaces, what runs through each
+7. Porta hepatis / portal triad — bile duct, hepatic artery, portal vein + nerves and lymphatics
+8. Lateral ankle ligaments (ATFL, CFL, PTFL) + 4 parts of the deltoid ligament = 7 ligaments
+9. Unhappy triad + the 4 main knee ligaments — 7 structures on one diagram
+10. Pericardium — 3 layers of the sac + 3 layers of the heart wall = 6 layers
 Long QUIZ:
-11. "Heart Anatomy Quiz: Can You Name All 25?" — chambers, valves, great vessels, coronary branches, conduction (SA/AV node)
-12. "Brain Anatomy Quiz: Can You Name All 25?" — lobes, gyri/sulci, cerebellum, brainstem parts, corpus callosum, thalamus, ventricles
+11. "Cranial Nerves Quiz: Can You Name All 12?" — names, foramina, functions, 4 memory tricks
+12. "Hand and Wrist Bones Quiz: Can You Name All 27?" — carpals, metacarpals, phalanges, 4 levels (our hand/forearm Shorts are the top performers)
 Long WHAT HAPPENS:
-13. "What Happens to Your Body When You Stay Awake 24 Hours (Hour by Hour)" — circadian clock (SCN), adenosine, cortisol/melatonin, prefrontal cortex, microsleeps
-14. "What Happens in Your Body When You Sneeze (Second by Second)" — trigeminal irritation, sneeze center in the medulla, deep breath, glottis closes, soft palate, ~sneeze airflow facts from a source
+13. "What Happens in Your Body When You Sneeze (Second by Second)" — trigeminal irritation, sneeze centre in the medulla, deep breath, glottis closes, soft palate, airflow facts from a source
+14. "What Happens to Your Body When You Stay Awake 24 Hours (Hour by Hour)" — circadian clock (SCN), adenosine, cortisol/melatonin, prefrontal cortex, microsleeps
 
 ### Changelog
 Append producer-review changelog lines to RUNBOOK_NOTES.md (history up to 2026-11-23 is there).
