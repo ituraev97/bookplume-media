@@ -305,7 +305,7 @@ Shorts (head/neck lists first, then hand/limb counts):
 10. Pericardium — 3 layers of the sac + 3 layers of the heart wall = 6 layers
 Long QUIZ:
 11. "Cranial Nerves Quiz: Can You Name All 12?" — names, foramina, functions, 4 memory tricks
-12. "Hand and Wrist Bones Quiz: Can You Name All 27?" — carpals, metacarpals, phalanges, 4 levels (our hand/forearm Shorts are the top performers)
+12. "Pelvis and Hip Bones Quiz: Can You Name All 25?" — ilium, ischium, pubis, sacrum, landmarks, femoral head, obturator foramen, 4 levels (pelvis quiz Shorts and the pelvis plates already exist)
 Long WHAT HAPPENS:
 13. "What Happens in Your Body When You Sneeze (Second by Second)" — trigeminal irritation, sneeze centre in the medulla, deep breath, glottis closes, soft palate, airflow facts from a source
 14. "What Happens to Your Body When You Stay Awake 24 Hours (Hour by Hour)" — circadian clock (SCN), adenosine, cortisol/melatonin, prefrontal cortex, microsleeps
