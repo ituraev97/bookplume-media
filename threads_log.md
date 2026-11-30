@@ -158,3 +158,8 @@
 2026-11-29 | Robert Liston Dec 1846 ether, leg amputation in under ~3 min ("fastest knife in the West End"), quote "Yankee dodge beats mesmerism hollow" reportedly/possibly apocryphal (Hektoen International 2019; Museum of Health Care Kingston)
 2026-11-29 | Edwin Smith papyrus ~1700 BC, 48 cases, oldest written mention of "brain", meninges, convolutions like corrugations of molten copper (UW Chudler; BrainFacts 2025)
 2026-11-29 | Landsteiner 1901 ABO: serum of one person + cells of another clump, groups A, B, C (later O), Nobel 1930 (Rockefeller Univ.)
+2026-11-30 | hot water doesn't wash hands better: 21 volunteers, 60/79/100°F same bacteria removal (Schaffner, Rutgers, J Food Prot 2017)
+2026-11-30 | Pasteur/Meister 1885: 9-yr-old, vaccine tested only on dogs/rabbits, colleagues incl. Roux refused, Dr. Grancher gave daily doses over 10 days, survived (Institut Pasteur 2023)
+2026-11-30 | Barnard Dec 3 1967 Cape Town: grocer Louis Washkansky 54, 9 hours/team of 30, lived 18 days, died of pneumonia Dec 21 (PBS NewsHour, Markel 2013)
+2026-11-30 | Ibn al-Nafis 13th c. pulmonary transit, no septal pores vs Galen, manuscript found Berlin 1924 by Altatawi, credit to Servetus/Colombo/Cesalpino debated (Hektoen International 2017)
+2026-11-30 | gut surface area ~30-40 m2 not tennis court (Helander & Fändriks, Scand J Gastroenterol 2014; ScienceNordic)
