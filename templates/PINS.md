@@ -53,3 +53,4 @@ Run notes go to RUNBOOK_NOTES.md (append there, never here).
    mediaAltText: one plain sentence describing the pin.
 7. Append the 3 topics with date to `pins/pins_log.md`, commit + push.
 8. Report: the 3 titles and times. If anything failed, say what.
+- 2026-11-30 note (owner rules of 11-21 unchanged): 2 educational + 1 product daily, titles <=90 asserted, one pin per topic; Shopify connector again bound to Scroll & Hearth and bookplume.com/cdn.shopify.com blocked -> product slot skipped and reported (no switch-shop); slot full -> next free day (this run: educational 12-03 02:17/06:17); source line must stay short (<~55 chars) or it overflows the card.

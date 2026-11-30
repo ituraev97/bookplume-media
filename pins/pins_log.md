@@ -99,3 +99,6 @@
 - 2026-11-29: CHEAT SHEET pericardium layers fibrous / serous parietal / serous visceral (epicardium), 15–50 mL serous fluid (Kenhub, Pericardium) — sched 12-02 02:17
 - 2026-11-29: STUDY CHART 4 main knee ligaments ACL/PCL (inside capsule, outside synovial cavity; ACL anterior intercondylar area limits hyperextension; PCL posterior intercondylar area limits hyperflexion), MCL femur→medial tibia, LCL femur→fibular head (Kenhub, Knee joint) — sched 12-02 06:17
 - 2026-11-29: PRODUCT pin NOT made — Shopify connector bound to wrong store (Scroll & Hearth), bookplume.com + cdn.shopify.com blocked; all eligible hero products inside 14-day window or without obtainable images
+- 2026-11-30: CHEAT SHEET hip bone = ilium/ischium/pubis fuse in late teens, meet at acetabulum, iliac crest, sit bone, pubic symphysis (OpenStax A&P 2e 8.3) — sched 12-03 02:17
+- 2026-11-30: STUDY CHART path of urine kidney>ureter>bladder>urethra, ureter ~30 cm, detrusor, urethra ~4 cm female / ~20 cm male (Lumen Learning, Gross Anatomy of Urine Transport) — sched 12-03 06:17
+- 2026-11-30: PRODUCT pin NOT made — Shopify connector bound to wrong store (Scroll & Hearth), bookplume.com + cdn.shopify.com blocked, no product images obtainable
