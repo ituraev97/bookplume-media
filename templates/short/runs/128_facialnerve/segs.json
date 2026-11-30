@@ -1,0 +1,77 @@
+[
+ {
+  "text": "Can you name all five branches of the facial nerve?",
+  "s": 0,
+  "e": 2.4439583333333332
+ },
+ {
+  "text": "To Zanzibar By Motor Car.",
+  "s": 2.593958333333333,
+  "e": 4.072583333333333
+ },
+ {
+  "text": "One letter for each branch.",
+  "s": 4.372583333333333,
+  "e": 5.7156666666666665
+ },
+ {
+  "text": "T. Temporal. Raises your eyebrows.",
+  "s": 5.9656666666666665,
+  "e": 8.086625
+ },
+ {
+  "text": "Z. Zygomatic. Closes your eyes.",
+  "s": 8.206624999999999,
+  "e": 10.138416666666666
+ },
+ {
+  "text": "B. Buccal. Works your cheek.",
+  "s": 10.258416666666665,
+  "e": 11.569291666666665
+ },
+ {
+  "text": "M. Marginal mandibular. Moves your lower lip.",
+  "s": 11.689291666666664,
+  "e": 14.215958333333331
+ },
+ {
+  "text": "C. Cervical. Goes down your neck.",
+  "s": 14.33595833333333,
+  "e": 16.04970833333333
+ },
+ {
+  "text": "All five fan out across your face.",
+  "s": 16.24970833333333,
+  "e": 18.065125
+ },
+ {
+  "text": "Quick test. Which branch goes down your neck?",
+  "s": 18.365125,
+  "e": 20.524416666666667
+ },
+ {
+  "text": "Three.",
+  "s": 20.774416666666667,
+  "e": 21.230208333333334
+ },
+ {
+  "text": "Two.",
+  "s": 21.430208333333333,
+  "e": 21.862458333333333
+ },
+ {
+  "text": "One.",
+  "s": 22.062458333333332,
+  "e": 22.450208333333332
+ },
+ {
+  "text": "Cervical.",
+  "s": 22.750208333333333,
+  "e": 23.357416666666666
+ },
+ {
+  "text": "Save this for your next anatomy exam.",
+  "s": 23.657416666666666,
+  "e": 25.553916666666666
+ }
+]

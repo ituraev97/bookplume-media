@@ -1,0 +1,1 @@
+Diaphragm apertures mnemonic I 8 10 Eggs At 12: https://radiopaedia.org/articles/diaphragmatic-apertures-mnemonic ; contents per opening: https://radiopaedia.org/articles/5765 ; Gray 1918 text 'Openings in the Diaphragm'. Plate Gray 1918 Fig. 391. Fact-check by separate agent 2026-11-30: all lines OK (aortic 'hole' = hiatus behind the diaphragm, standard simplification).
