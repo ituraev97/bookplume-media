@@ -1,0 +1,32 @@
+{
+ "hand.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n224",
+  "content": "FIG. 220: Bones of the left hand, dorsal surface (coloured)",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)"
+ },
+ "iso228.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n227",
+  "content": "FIG. 228: The left hamate bone (crop, coloured)",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)"
+ },
+ "handc.png": {
+  "source_page": "derived from hand.png",
+  "content": "crop of FIG. 220 (carpus)",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)"
+ },
+ "handt.png": {
+  "source_page": "derived from hand.png",
+  "content": "crop of FIG. 220 (wrist + metacarpal bases)",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)"
+ },
+ "intro.png": {
+  "source_page": "derived from hand.png",
+  "content": "crop of FIG. 220 with our '?' stickers over every printed name",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)"
+ }
+}
