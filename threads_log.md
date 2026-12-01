@@ -163,3 +163,8 @@
 2026-11-30 | Barnard Dec 3 1967 Cape Town: grocer Louis Washkansky 54, 9 hours/team of 30, lived 18 days, died of pneumonia Dec 21 (PBS NewsHour, Markel 2013)
 2026-11-30 | Ibn al-Nafis 13th c. pulmonary transit, no septal pores vs Galen, manuscript found Berlin 1924 by Altatawi, credit to Servetus/Colombo/Cesalpino debated (Hektoen International 2017)
 2026-11-30 | gut surface area ~30-40 m2 not tennis court (Helander & Fändriks, Scand J Gastroenterol 2014; ScienceNordic)
+2026-12-01 | coffee doesn't stunt growth: Postum ads (1933 "hampers proper development and growth"), 81 adolescents 6 yrs no link to bone growth/density (Smithsonian Magazine; Cleveland Clinic 2022)
+2026-12-01 | Ronald Ross 20 Aug 1897 Secunderabad: malaria parasite in stomach of Anopheles fed on patient; doubted parasites until Manson 1894; Nobel 1902 (CDC "Ronald Ross")
+2026-12-01 | Eijkman Java 1890s: lab chickens beriberi on polished rice, recovered on unpolished; first suspected bacterium; Nobel 1929 with Hopkins (Wikipedia Christiaan Eijkman; nobelprize.org)
+2026-12-01 | James Blundell 1818 first successful human-to-human transfusion for hemorrhage; 10 documented transfusions, 5 beneficial; Landsteiner ABO 1901 (Wikipedia James Blundell)
+2026-12-01 | stapes ("stirrup") smallest bone in body, a few mm; malleus/incus/stapes amplify sound (Cleveland Clinic "Ossicles" 2025)
