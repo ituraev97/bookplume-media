@@ -102,3 +102,6 @@
 - 2026-11-30: CHEAT SHEET hip bone = ilium/ischium/pubis fuse in late teens, meet at acetabulum, iliac crest, sit bone, pubic symphysis (OpenStax A&P 2e 8.3) — sched 12-03 02:17
 - 2026-11-30: STUDY CHART path of urine kidney>ureter>bladder>urethra, ureter ~30 cm, detrusor, urethra ~4 cm female / ~20 cm male (Lumen Learning, Gross Anatomy of Urine Transport) — sched 12-03 06:17
 - 2026-11-30: PRODUCT pin NOT made — Shopify connector bound to wrong store (Scroll & Hearth), bookplume.com + cdn.shopify.com blocked, no product images obtainable
+- 2026-12-01: CHEAT SHEET quadriceps 4 muscles rectus femoris + 3 vasti, rectus only one crossing hip+knee, femoral nerve L2-L4, tendon > patella > tibial tuberosity, extends knee (Kenhub, Quadriceps femoris muscle) — sched 12-04 02:17
+- 2026-12-01: STUDY CHART circle of Willis arterial ring at base of brain: anterior cerebral/anterior communicating, internal carotid/posterior communicating, posterior cerebral (from basilar), collateral flow (Kenhub, Circle of Willis) — sched 12-04 06:17
+- 2026-12-01: PRODUCT pin NOT made — Shopify connector needs re-sign-in, bookplume.com + cdn.shopify.com blocked, no product images obtainable

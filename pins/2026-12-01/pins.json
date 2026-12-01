@@ -1,0 +1,20 @@
+[
+ {
+  "file": "edu1_quadriceps.png",
+  "tag": "CHEAT SHEET",
+  "headline": "The 4 muscles of the quadriceps",
+  "stat": "4 muscles",
+  "stat_note": "rectus femoris + 3 vasti, all supplied by the femoral nerve (L2-L4)",
+  "body": "Rectus femoris: the only one that crosses hip and knee.\nVastus lateralis, medialis, intermedius: knee only.\nAll four join the quadriceps tendon > patella > tibial tuberosity.\nMain job: extend the knee.",
+  "source": "Source: Kenhub, Quadriceps femoris muscle \u00b7 Educational content"
+ },
+ {
+  "file": "edu2_circle_of_willis.png",
+  "tag": "STUDY CHART",
+  "headline": "Circle of Willis: the brain's arterial ring",
+  "stat": "Circle",
+  "stat_note": "of arteries at the base of the brain joining the carotid and vertebrobasilar systems",
+  "body": "Front: anterior cerebral + anterior communicating.\nSides: internal carotid + posterior communicating.\nBack: posterior cerebral (from the basilar).\nJob: collateral flow front to back.",
+  "source": "Source: Kenhub, Circle of Willis \u00b7 Educational content"
+ }
+]
