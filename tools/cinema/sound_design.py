@@ -38,7 +38,7 @@ p.add_argument("--seed", type=int, default=None, help="default: derived from the
 p.add_argument("--beat-align", action="store_true", help="start the first track where its accents best hit reveals/chapters")
 p.add_argument("--used-music", default=None, help="json ledger of tracks used per episode (kept next to the channel repo)")
 p.add_argument("--episode", default=None)
-p.add_argument("--music-under", type=float, default=20.0); p.add_argument("--music-open", type=float, default=14.0)  # 2026-11-29 mixcheck: voice >= 12 dB over the bed
+p.add_argument("--music-under", type=float, default=24.0); p.add_argument("--music-open", type=float, default=18.0)  # 2026-11-29 mixcheck: voice >= 12 dB over the bed
 p.add_argument("--amb-under", type=float, default=30.0)
 A = p.parse_args()
 os.makedirs(os.path.join(A.out, "stems"), exist_ok=True)
@@ -244,10 +244,10 @@ mix /= max(1.0, float(np.abs(mix).max()) / 0.95)
 raw = os.path.join(A.out, "_mix_raw.wav"); sf.write(raw, mix.astype(np.float32), SR)
 
 # two-pass loudness to −14 LUFS / −1 dBTP (linear gain: keeps the dynamics we built)
-m = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", raw, "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
+m = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
                    capture_output=True, text=True).stderr
 js = json.loads(m[m.rindex("{"): m.rindex("}") + 1])
-af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
+af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
       f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
 out = os.path.join(A.out, "mix.wav")
 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", raw, "-af", af, "-ar", str(SR), out], check=True)
