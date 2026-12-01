@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-01
+# Ideas for today — 2026-12-02
 
 Written automatically by the analytics dashboard. Verdict: Shorts держат медиану 83,5 просмотра (лучший за неделю w0CpG1rpFek — 233, score 2,79), а 3 long за неделю набрали 1–8 просмотров; основной охват сейчас в Instagram (wrist extensor — 13 729).
 
