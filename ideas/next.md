@@ -1,45 +1,45 @@
-# Ideas for today — 2026-11-30
+# Ideas for today — 2026-12-01
 
-Written automatically by the analytics dashboard. Verdict: 15 Shorts за 7 дней набрали всего 1 345 просмотров (медиана канала 92), последние два — 11 и 34; long — 4–7 просмотров.
-
-## 20261129-bookplume-2 · P1 · short
-**Pec Major vs Pec Minor: The 2-Second Mnemonic #shorts**
-
-Why: Прорыв Med Simplified Hub zPXSlcHJfcE «Did You Know These 2 Chest Muscles?» (outlier 25,4, 1 451 просмотр за 57 ч) — тема грудных мышц сейчас заходит.
-Evidence: https://youtu.be/zPXSlcHJfcE
+Written automatically by the analytics dashboard. Verdict: Shorts держат медиану 83,5 просмотра (лучший за неделю w0CpG1rpFek — 233, score 2,79), а 3 long за неделю набрали 1–8 просмотров; основной охват сейчас в Instagram (wrist extensor — 13 729).
 
 ## 20261129-bookplume-3 · P1 · short
 **Cervical Plexus Anatomy in 30 Seconds: 4 Skin Branches, 1 Mnemonic #shorts**
 
-Why: Самый частый поисковый запрос канала: «cervical plexus anatomy» (17) + «cervical plexus» (14).
+Why: Самый частый поисковый запрос канала: «cervical plexus anatomy» 17 + «cervical plexus» 14 (audience.json); свежих сигналов радара в нише нет.
 Evidence: —
 
-## 20261129-bookplume-4 · P2 · short
-**Circle of Willis Made Easy: 9 Arteries, One Mnemonic #shorts**
+## 20261129-bookplume-4 · P1 · short
+**Circle of Willis Anatomy Made Easy: 9 Arteries, One Mnemonic #shorts**
 
-Why: Поиск: «circle of willis anatomy» (9) + «circle of willis diagram easy» (5).
-Evidence: —
-
-## 20261130-bookplume-4 · P2 · short
-**SCALP: The 5 Layers of Your Scalp Spell Their Own Name #shorts**
-
-Why: Поиск: «scalp anatomy» (8); мнемоника-аббревиатура (как DATE в w0CpG1rpFek, score 2,48) — сильнейший тип у нас.
+Why: Поиск «circle of willis anatomy» 9 + «circle of willis diagram easy» 5; формат «Can you name all N» даёт лучшие Shorts (w0CpG1rpFek score 2,79).
 Evidence: https://youtu.be/w0CpG1rpFek
 
-## 20261128-bookplume-5 · P3 · long
-**6 Anatomy Mnemonics Med Students Actually Use: Femoral Artery, Cavernous Sinus, Mediastinum and More**
+## 20261128-bookplume-1 · P2 · short
+**Can You Name All 6 Wrist Extensor Compartments? Count the Tendons #shorts**
 
-Why: Long — сборка лучших тем: wrist extensors (IG 13 553), cavernous sinus 1Kg2ETS5BcQ (145), posterior mediastinum w0CpG1rpFek (228); часы long нужны для монетизации (15,2 ч за год).
-Evidence: https://youtu.be/w0CpG1rpFek, https://youtu.be/1Kg2ETS5BcQ, https://youtu.be/poLwCn1q0Ro
+Why: В Instagram этот же ролик набрал 13 729 просмотров (Metricool, 23.11) — в 4 раза больше любого другого поста; на YouTube его ещё нет.
+Evidence: —
+
+## 20261128-bookplume-3 · P2 · short
+**Brachial Plexus Anatomy: Randy Travis Drinks Cold Beer #shorts**
+
+Why: Поиск «brachial plexus anatomy» — 8 запросов; запрос «forearm anatomy» 6 и «hand muscles anatomy» 8 подтверждают спрос на верхнюю конечность.
+Evidence: —
+
+## 20261129-bookplume-5 · P3 · long
+**What Happens to Your Body in the First 24 Hours After Death**
+
+Why: Очередь long — WHAT HAPPENS (последний long был QUIZ); лучший long канала kKxA_EJWe28 («What Happens… Hold Your Breath») — 14 просмотров, score 1,56, выше квизов.
+Evidence: https://youtu.be/kKxA_EJWe28
 
 ## What works on this channel now
-- w0CpG1rpFek «Posterior Mediastinum… DATE Mnemonic» — 228 просмотров, score 2,48; upj9kBcx-Ok (152, 1,65) и 1Kg2ETS5BcQ (145, 1,58): мнемоника с запоминающимся словом (DATE, COAT) по «экзаменационной» структуре.
-- Поиск YouTube — 3 193 просмотра за 28 дней. Ищут «cervical plexus anatomy» (17) + «cervical plexus» (14), «circle of willis anatomy» (9), «brachial plexus anatomy» (8), «scalp anatomy» (8).
-- Instagram: тот же формат даёт 13 553 (wrist extensors) и 3 189–3 654 — шаблон хорош для IG, а YouTube его «выжег».
+- w0CpG1rpFek «Can You Name the 7 Posterior Mediastinum Structures? DATE Mnemonic» — 233, score 2,79; upj9kBcx-Ok (orbital fissure, LFTS+SANI) — 153, 1,83; 1Kg2ETS5BcQ (cavernous sinus) — 149, 1,78.
+- Паттерн: «Can You Name All N …?» + имя мнемоники в заголовке; 28–32 с; поиск даёт 3 192 просмотра — по точным названиям («cervical plexus anatomy», «circle of willis anatomy»).
+- Instagram: «Can you name all 6 wrist extensor compartments?» — 13 729 просмотров (Metricool), TikTok-мнемоники 860–950.
 
 ## What does not work
-- 13 из 13 последних YouTube-Shorts открываются шаблоном «Can You Name All N…»: 003Nr9hFpdk — 11 просмотров (score 0,12), UD16qNO5I1M — 34, JTBPq2V5IS4 — 45. Аудитория устала от одинакового начала.
-- Long: A6npycSe7yU (7) и cAy5BYTCCB4 (4) — тема из заголовка показана поздно, обложки одинаковые.
+- Long: e8R0HNg1lH4 Hand Bones Quiz — 1 просмотр, cAy5BYTCCB4 Heart Anatomy Quiz — 5, A6npycSe7yU (seahorse) — 8: медиана long 9 просмотров, часы long за год — 15,4.
+- 3D-объяснялки вне MNEMONIC: wQCuSnuonb8 «All 12 Cranial Nerves in 60 Seconds (3D)» — 70 (0,84) при длине 60 с.
 
 ## Fix
-Ближайшие 3 дня на YouTube не начинать заголовки Shorts с «Can You Name All» (последние 003Nr9hFpdk — 11, UD16qNO5I1M — 34); в Instagram шаблон оставить.
+Переименовать long e8R0HNg1lH4 «Hand Bones Quiz…» в «Carpal Bones Anatomy Quiz: Scaphoid, Lunate, Pisiform & Hamate» — под поисковый запрос.
