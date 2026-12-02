@@ -168,3 +168,8 @@
 2026-12-01 | Eijkman Java 1890s: lab chickens beriberi on polished rice, recovered on unpolished; first suspected bacterium; Nobel 1929 with Hopkins (Wikipedia Christiaan Eijkman; nobelprize.org)
 2026-12-01 | James Blundell 1818 first successful human-to-human transfusion for hemorrhage; 10 documented transfusions, 5 beneficial; Landsteiner ABO 1901 (Wikipedia James Blundell)
 2026-12-01 | stapes ("stirrup") smallest bone in body, a few mm; malleus/incus/stapes amplify sound (Cleveland Clinic "Ossicles" 2025)
+2026-12-02 | antibacterial soap no better than plain soap: FDA 2016 final rule barred 19 ingredients incl. triclosan, not shown safer/more effective (FDA "Antibacterial Soap? You Can Skip It")
+2026-12-02 | Percivall Pott 1775 chimney sweeps' cancer from soot, first occupational cancer account, 1788 Act limiting child sweeps poorly enforced (RSC Education, "Percivall Pott, chimney sweeps and cancer")
+2026-12-02 | Pettenkofer Oct 7 1892 drank cholera culture after baking soda, colic + diarrhea, no cholera (Cabinet Magazine "Ingestion / The X Factor")
+2026-12-02 | Lewis 600 "Rush's Thunderbolts" mercury laxatives, latrines traced by mercury in soil (NPS "Historic latrines help archeologists retrace the Lewis and Clark trail")
+2026-12-02 | heart cardiomyocytes: ~1%/yr renewal at 25, ~0.45% at 75, <50% renewed in lifetime, C-14 from nuclear tests (Bergmann et al., Science 2009; BMJ Heart blog)
