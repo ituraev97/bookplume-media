@@ -1,0 +1,616 @@
+{
+ "segs": [
+  {
+   "text": "When a bone breaks, the first thing your body builds to repair it is not bone.",
+   "s": 0.6,
+   "e": 4.953458333333333,
+   "ch": 0
+  },
+  {
+   "text": "It's a blood clot. Then cartilage. Bone only comes third.",
+   "s": 5.403458333333333,
+   "e": 9.162666666666667,
+   "ch": 0
+  },
+  {
+   "text": "And the job isn't really finished for months, sometimes years.",
+   "s": 9.662666666666667,
+   "e": 13.093166666666667,
+   "ch": 0
+  },
+  {
+   "text": "So what happens inside you, hour by hour and week by week, after a bone breaks?",
+   "s": 13.543166666666666,
+   "e": 18.559583333333332,
+   "ch": 0
+  },
+  {
+   "text": "You'll get all four stages, the cells behind each one, eight fracture types, and a memory trick for every list.",
+   "s": 19.059583333333332,
+   "e": 25.726333333333333,
+   "ch": 0
+  },
+  {
+   "text": "Let's start at second zero.",
+   "s": 26.226333333333333,
+   "e": 27.752208333333332,
+   "ch": 0
+  },
+  {
+   "text": "First, what exactly is breaking? A long bone is not a solid stick.",
+   "s": 28.852208333333333,
+   "e": 33.01991666666667,
+   "ch": 1
+  },
+  {
+   "text": "On the outside is the periosteum, a tough membrane full of blood vessels and nerves.",
+   "s": 33.419916666666666,
+   "e": 38.70279166666666,
+   "ch": 1
+  },
+  {
+   "text": "Under it is compact bone, dense and hard. Inside that is spongy bone, an open lattice of tiny struts called trabeculae.",
+   "s": 39.052791666666664,
+   "e": 47.2005,
+   "ch": 1
+  },
+  {
+   "text": "And in the middle of the shaft is the medullary cavity, filled with marrow.",
+   "s": 47.6005,
+   "e": 51.34745833333333,
+   "ch": 1
+  },
+  {
+   "text": "The long shaft is the diaphysis. The wider ends are the epiphyses, and they're filled with spongy bone.",
+   "s": 51.74745833333333,
+   "e": 58.26870833333333,
+   "ch": 1
+  },
+  {
+   "text": "A trick of our own for that order, from outside to inside. Pizza Comes Super Melty. Periosteum, Compact, Spongy, Medullary.",
+   "s": 58.66870833333333,
+   "e": 66.81662499999999,
+   "ch": 1
+  },
+  {
+   "text": "Arteries enter the shaft through small holes called nutrient foramina, and feed all of those layers.",
+   "s": 67.31662499999999,
+   "e": 73.33795833333332,
+   "ch": 1
+  },
+  {
+   "text": "Now the bone cracks. Everything that runs through it tears at the same moment.",
+   "s": 73.73795833333332,
+   "e": 78.06362499999999,
+   "ch": 1
+  },
+  {
+   "text": "The vessels in the periosteum. The vessels in the compact bone. The vessels in the marrow.",
+   "s": 78.463625,
+   "e": 84.08908333333332,
+   "ch": 1
+  },
+  {
+   "text": "Blood spills into the gap.",
+   "s": 84.48908333333333,
+   "e": 85.845,
+   "ch": 1
+  },
+  {
+   "text": "And with the blood supply cut off, the bone cells right next to the break begin to die.",
+   "s": 86.195,
+   "e": 91.16045833333332,
+   "ch": 1
+  },
+  {
+   "text": "That sounds like the end of the story. It's actually the start of the repair.",
+   "s": 91.61045833333333,
+   "e": 95.62804166666666,
+   "ch": 1
+  },
+  {
+   "text": "About six to eight hours after the fracture, that spilled blood clots.",
+   "s": 96.72804166666666,
+   "e": 100.68608333333333,
+   "ch": 2
+  },
+  {
+   "text": "This clot is called the fracture hematoma.",
+   "s": 101.08608333333333,
+   "e": 103.38379166666667,
+   "ch": 2
+  },
+  {
+   "text": "It looks like damage, but it's the first scaffold of the repair.",
+   "s": 103.78379166666667,
+   "e": 107.21220833333334,
+   "ch": 2
+  },
+  {
+   "text": "Platelets, macrophages and neutrophils move in, and they release chemical signals.",
+   "s": 107.61220833333334,
+   "e": 112.50808333333335,
+   "ch": 2
+  },
+  {
+   "text": "Names worth knowing. TGF-beta, VEGF, and the bone morphogenetic proteins, or BMPs. VEGF is the one linked to new blood vessels.",
+   "s": 112.90808333333335,
+   "e": 122.20591666666668,
+   "ch": 2
+  },
+  {
+   "text": "Those signals do three jobs. They cause swelling, they clear debris, and they call in stem cells.",
+   "s": 122.65591666666668,
+   "e": 128.3985416666667,
+   "ch": 2
+  },
+  {
+   "text": "Those stem cells come mainly from two places. The periosteum on the outside, and the endosteum, the thin lining of the marrow cavity.",
+   "s": 128.84854166666668,
+   "e": 137.39816666666667,
+   "ch": 2
+  },
+  {
+   "text": "So the swelling and the soreness after a break are not a sign that healing has failed. They are the first phase of it.",
+   "s": 137.84816666666666,
+   "e": 144.08429166666664,
+   "ch": 2
+  },
+  {
+   "text": "Stage one is the hematoma. Remember it as H.",
+   "s": 144.58429166666664,
+   "e": 147.69229166666665,
+   "ch": 2
+  },
+  {
+   "text": "Now the clock jumps forward. About forty-eight hours after the break, the builders arrive.",
+   "s": 148.89229166666664,
+   "e": 154.17562499999997,
+   "ch": 3
+  },
+  {
+   "text": "Chondrocytes from the endosteum build an internal callus, a soft bridge of fibrocartilage inside the bone.",
+   "s": 154.57562499999997,
+   "e": 161.4265833333333,
+   "ch": 3
+  },
+  {
+   "text": "Outside, cells from the periosteum build an external callus that wraps the break like a collar.",
+   "s": 161.8265833333333,
+   "e": 167.45124999999996,
+   "ch": 3
+  },
+  {
+   "text": "Fibroblasts lay down granulation tissue, and endothelial cells grow new capillaries into it.",
+   "s": 167.85124999999996,
+   "e": 173.5790833333333,
+   "ch": 3
+  },
+  {
+   "text": "Fibroblasts also turn into osteoblasts, under the control of signals like BMPs and FGFs.",
+   "s": 173.9790833333333,
+   "e": 180.7987083333333,
+   "ch": 3
+  },
+  {
+   "text": "Textbooks say this provisional bridge forms within about two weeks.",
+   "s": 181.19870833333331,
+   "e": 184.82349999999997,
+   "ch": 3
+  },
+  {
+   "text": "It isn't strong yet. But it holds the two ends together.",
+   "s": 185.22349999999997,
+   "e": 188.2537083333333,
+   "ch": 3
+  },
+  {
+   "text": "Notice the order. Cartilage first, bone second.",
+   "s": 188.70370833333328,
+   "e": 191.71379166666662,
+   "ch": 3
+  },
+  {
+   "text": "Cartilage can be built where the blood supply is poor. Bone needs a good blood supply.",
+   "s": 192.11379166666663,
+   "e": 197.18216666666663,
+   "ch": 3
+  },
+  {
+   "text": "So the body builds a temporary bridge first, and turns it into bone once the capillaries arrive.",
+   "s": 197.58216666666664,
+   "e": 202.94437499999998,
+   "ch": 3
+  },
+  {
+   "text": "Stage two is the fibrocartilaginous callus, also called the soft callus. Remember it as F.",
+   "s": 203.39437499999997,
+   "e": 209.44337499999997,
+   "ch": 3
+  },
+  {
+   "text": "Over the next several weeks, the soft bridge turns hard.",
+   "s": 210.64337499999996,
+   "e": 213.8828333333333,
+   "ch": 4
+  },
+  {
+   "text": "Osteoclasts clear away the dead bone. Osteogenic cells wake up, divide, and become osteoblasts.",
+   "s": 214.28283333333331,
+   "e": 221.20470833333331,
+   "ch": 4
+  },
+  {
+   "text": "A memory trick for these two. Blasts build. Clasts chew.",
+   "s": 221.60470833333332,
+   "e": 224.97204166666666,
+   "ch": 4
+  },
+  {
+   "text": "Osteoblasts secrete collagen and then calcium salts, and the cartilage in the callus is replaced by trabecular bone.",
+   "s": 225.42204166666664,
+   "e": 233.2878333333333,
+   "ch": 4
+  },
+  {
+   "text": "That process is called endochondral ossification. Cartilage first, then bone.",
+   "s": 233.7378333333333,
+   "e": 238.90841666666662,
+   "ch": 4
+  },
+  {
+   "text": "The first bone laid down is woven bone. It's quick to build, and the collagen fibers run in a random pattern, so it isn't as strong as the final product.",
+   "s": 239.30841666666663,
+   "e": 249.32162499999995,
+   "ch": 4
+  },
+  {
+   "text": "Blood supply to the area peaks at about two weeks, because building bone takes oxygen and nutrients.",
+   "s": 249.82162499999995,
+   "e": 255.95979166666663,
+   "ch": 4
+  },
+  {
+   "text": "The callus is now a hard, calcified collar of immature bone, and an X-ray would show a bridge across the gap.",
+   "s": 256.40979166666665,
+   "e": 263.637,
+   "ch": 4
+  },
+  {
+   "text": "Stage three is the bony callus. Remember it as B.",
+   "s": 264.137,
+   "e": 267.29516666666666,
+   "ch": 4
+  },
+  {
+   "text": "Let's lock in the whole order. Hematoma. Fibrocartilaginous callus. Bony callus. Remodeling.",
+   "s": 267.99516666666665,
+   "e": 274.1480833333333,
+   "ch": 4
+  },
+  {
+   "text": "Here's a trick of our own. Hungry Fish Bite Rocks. H, F, B, R.",
+   "s": 274.5480833333333,
+   "e": 278.97116666666665,
+   "ch": 4
+  },
+  {
+   "text": "Now the longest stage, and the one most people never hear about.",
+   "s": 280.17116666666664,
+   "e": 283.6590416666666,
+   "ch": 5
+  },
+  {
+   "text": "The bone has joined, but it's lumpy, and the inside is not built the way it should be.",
+   "s": 284.0590416666666,
+   "e": 288.97104166666657,
+   "ch": 5
+  },
+  {
+   "text": "So remodeling begins. It can last months to years after the ends have united.",
+   "s": 289.37104166666654,
+   "e": 294.3896666666665,
+   "ch": 5
+  },
+  {
+   "text": "Osteoclasts remove what isn't needed. Osteoblasts add what is.",
+   "s": 294.8396666666665,
+   "e": 299.03549999999984,
+   "ch": 5
+  },
+  {
+   "text": "The two are coupled. Osteoblasts make a signal called RANKL that activates osteoclasts, and a protein called osteoprotegerin holds them back.",
+   "s": 299.4354999999998,
+   "e": 309.05479166666646,
+   "ch": 5
+  },
+  {
+   "text": "That balance keeps the remodeling under control.",
+   "s": 309.55479166666646,
+   "e": 311.97849999999977,
+   "ch": 5
+  },
+  {
+   "text": "The aim of all this, in the words of one standard reference, is to restore the bone to its pre-injury structure and cellular composition.",
+   "s": 312.37849999999975,
+   "e": 320.75987499999974,
+   "ch": 5
+  },
+  {
+   "text": "Not a patch of scar. Real bone, rebuilt as bone.",
+   "s": 321.25987499999974,
+   "e": 324.53745833333306,
+   "ch": 5
+  },
+  {
+   "text": "Eventually the internal and external calli unite, and compact bone replaces spongy bone at the outer margins.",
+   "s": 325.03745833333306,
+   "e": 332.3197916666664,
+   "ch": 5
+  },
+  {
+   "text": "Mechanical stress shapes the result. One anatomy textbook puts it simply. Bones remodel as a result of the forces placed on them.",
+   "s": 332.7697916666664,
+   "e": 341.3204166666664,
+   "ch": 5
+  },
+  {
+   "text": "Students know this as Wolff's law, and you can see it in a real femur. The trabeculae line up along the lines of stress.",
+   "s": 341.8204166666664,
+   "e": 349.2152916666664,
+   "ch": 5
+  },
+  {
+   "text": "Blood supply, which peaked at two weeks, returns to normal somewhere between three and five months.",
+   "s": 349.7152916666664,
+   "e": 355.1749583333331,
+   "ch": 5
+  },
+  {
+   "text": "Stage four is remodeling. Remember it as R.",
+   "s": 355.6249583333331,
+   "e": 358.6090416666664,
+   "ch": 5
+  },
+  {
+   "text": "So why does a bone sometimes heal slowly, or not at all?",
+   "s": 359.8090416666664,
+   "e": 363.2547499999998,
+   "ch": 6
+  },
+  {
+   "text": "The standard reference names two pillars. A good biological environment, with enough blood supply, and a good mechanical environment.",
+   "s": 363.65474999999975,
+   "e": 371.89324999999974,
+   "ch": 6
+  },
+  {
+   "text": "Angiogenesis, the growth of new vessels, is critical for the bone to bridge the gap.",
+   "s": 372.3432499999997,
+   "e": 377.4321666666664,
+   "ch": 6
+  },
+  {
+   "text": "Without new vessels, the builders can't get oxygen or nutrients to the gap, and the callus stalls.",
+   "s": 377.83216666666635,
+   "e": 383.77291666666633,
+   "ch": 6
+  },
+  {
+   "text": "And movement at the break matters. Very small strain, under two percent, lets bone heal directly.",
+   "s": 384.1729166666663,
+   "e": 389.934708333333,
+   "ch": 6
+  },
+  {
+   "text": "Moderate strain, between two and ten percent, gives the callus pathway we just walked through.",
+   "s": 390.33470833333297,
+   "e": 395.5222916666663,
+   "ch": 6
+  },
+  {
+   "text": "Strain above ten percent leads to delayed union or non-union.",
+   "s": 395.9222916666663,
+   "e": 399.7311666666663,
+   "ch": 6
+  },
+  {
+   "text": "Union just means the two ends have joined. Delayed union is slow. Non-union means it hasn't completed.",
+   "s": 400.1811666666663,
+   "e": 407.08158333333296,
+   "ch": 6
+  },
+  {
+   "text": "The same reference says failed or delayed healing can affect up to ten percent of all fractures.",
+   "s": 407.53158333333295,
+   "e": 413.2282916666663,
+   "ch": 6
+  },
+  {
+   "text": "One more exam point. The stages overlap. They don't switch on and off like lights. Think of waves, not boxes.",
+   "s": 413.67829166666627,
+   "e": 420.7128333333329,
+   "ch": 6
+  },
+  {
+   "text": "Exam time. Can you name all eight fracture types?",
+   "s": 421.9128333333329,
+   "e": 425.1179583333329,
+   "ch": 7
+  },
+  {
+   "text": "Transverse. A break straight across the long axis.",
+   "s": 425.6179583333329,
+   "e": 428.60908333333293,
+   "ch": 7
+  },
+  {
+   "text": "Oblique. A break at an angle that is not ninety degrees.",
+   "s": 428.90908333333294,
+   "e": 432.39283333333293,
+   "ch": 7
+  },
+  {
+   "text": "Spiral. The bone segments are pulled apart by a twisting motion.",
+   "s": 432.69283333333294,
+   "e": 436.4727499999996,
+   "ch": 7
+  },
+  {
+   "text": "Comminuted. Several breaks, many small pieces between two large segments.",
+   "s": 436.77274999999963,
+   "e": 441.2496666666663,
+   "ch": 7
+  },
+  {
+   "text": "Impacted. One fragment is driven into the other, usually by compression.",
+   "s": 441.5496666666663,
+   "e": 446.013958333333,
+   "ch": 7
+  },
+  {
+   "text": "Greenstick. A partial fracture, only one side of the bone is broken.",
+   "s": 446.313958333333,
+   "e": 450.53141666666636,
+   "ch": 7
+  },
+  {
+   "text": "Open, also called compound. At least one end of the bone tears through the skin.",
+   "s": 450.83141666666637,
+   "e": 455.6417499999997,
+   "ch": 7
+  },
+  {
+   "text": "Closed, also called simple. The skin stays intact.",
+   "s": 455.94174999999973,
+   "e": 459.2567916666664,
+   "ch": 7
+  },
+  {
+   "text": "Here's our own trick for the order. Tiny Owls Sing, Chirp, Imitate Green Old Crows.",
+   "s": 459.7067916666664,
+   "e": 465.3202916666664,
+   "ch": 7
+  },
+  {
+   "text": "And remember, a fracture can have more than one label. An open transverse fracture is a real example.",
+   "s": 465.8202916666664,
+   "e": 472.35383333333306,
+   "ch": 7
+  },
+  {
+   "text": "So on an exam, check the shape of the break, and check whether the skin is intact.",
+   "s": 472.85383333333306,
+   "e": 477.5482916666664,
+   "ch": 7
+  },
+  {
+   "text": "Quick quiz. Three questions. Pause if you need to.",
+   "s": 478.7482916666664,
+   "e": 481.5993749999997,
+   "ch": 8
+  },
+  {
+   "text": "Question one. What forms about six to eight hours after the break?",
+   "s": 482.0993749999997,
+   "e": 486.0854166666664,
+   "ch": 8
+  },
+  {
+   "text": "Three. Two. One. The fracture hematoma.",
+   "s": 486.48541666666637,
+   "e": 488.8514999999997,
+   "ch": 8
+  },
+  {
+   "text": "Question two. Which cells clear away the dead bone?",
+   "s": 489.4514999999997,
+   "e": 492.4550416666664,
+   "ch": 8
+  },
+  {
+   "text": "Three. Two. One. Osteoclasts.",
+   "s": 492.85504166666635,
+   "e": 494.75566666666634,
+   "ch": 8
+  },
+  {
+   "text": "Question three. What is the first bone laid down in the callus called?",
+   "s": 495.35566666666637,
+   "e": 499.36366666666635,
+   "ch": 8
+  },
+  {
+   "text": "Three. Two. One. Woven bone.",
+   "s": 499.7636666666663,
+   "e": 501.36504166666634,
+   "ch": 8
+  },
+  {
+   "text": "Want the cheat sheets? There's a free PDF with ten anatomy cheat sheets. The link is in the description.",
+   "s": 502.06504166666633,
+   "e": 508.2186249999997,
+   "ch": 8
+  },
+  {
+   "text": "Comment your score, and tell me which fracture type you always mix up.",
+   "s": 508.7186249999997,
+   "e": 512.5872916666664,
+   "ch": 8
+  },
+  {
+   "text": "Next video, we follow the first second after you sneeze.",
+   "s": 513.0872916666664,
+   "e": 516.398458333333,
+   "ch": 8
+  }
+ ],
+ "chapters": [
+  {
+   "n": 0,
+   "title": "The Surprise",
+   "s": 0.6
+  },
+  {
+   "n": 1,
+   "title": "What Actually Breaks",
+   "s": 28.85
+  },
+  {
+   "n": 2,
+   "title": "Hour Six: The Clot",
+   "s": 96.73
+  },
+  {
+   "n": 3,
+   "title": "Day Two: Soft Callus",
+   "s": 148.89
+  },
+  {
+   "n": 4,
+   "title": "Weeks: Hard Callus",
+   "s": 210.64
+  },
+  {
+   "n": 5,
+   "title": "Months: Remodeling",
+   "s": 280.17
+  },
+  {
+   "n": 6,
+   "title": "When Healing Stalls",
+   "s": 359.81
+  },
+  {
+   "n": 7,
+   "title": "8 Fracture Types",
+   "s": 421.91
+  },
+  {
+   "n": 8,
+   "title": "Quiz and What's Next",
+   "s": 478.75
+  }
+ ],
+ "dur": 516.898458333333
+}
