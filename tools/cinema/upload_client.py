@@ -175,9 +175,9 @@ def validate(m):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["request", "status", "wait", "schedule"]); ap.add_argument("run", help="RUN id (for schedule: the channel key, e.g. keptalive)")
+    ap.add_argument("cmd", choices=["request", "pack", "status", "wait", "schedule"]); ap.add_argument("run", help="RUN id (for schedule: the channel key, e.g. keptalive)")
     ap.add_argument("--creds", default="/tmp/drive_creds.json"); ap.add_argument("--meta"); ap.add_argument("--video")
-    ap.add_argument("--thumb"); ap.add_argument("--captions"); ap.add_argument("--timeout", type=int, default=3600)
+    ap.add_argument("--thumb"); ap.add_argument("--thumbs", nargs="*", default=[]); ap.add_argument("--reuse-video"); ap.add_argument("--captions"); ap.add_argument("--timeout", type=int, default=3600)
     a = ap.parse_args()
     if a.cmd == "schedule":   # what YouTube already has for this channel (relay uploads, last 10 days + future) - use INSTEAD of Metricool
         dr = Drive(a.creds); parent = dr.folder(); fid = dr.find(parent, f"schedule_{a.run}.json")
@@ -185,9 +185,27 @@ def main():
     if not re.match(r"^[A-Za-z0-9._-]{1,80}$", a.run):
         sys.exit("RUN may contain only letters, digits, . _ - (max 80)")
     dr = Drive(a.creds); parent = dr.folder()
+    if a.cmd == "pack":   # PACKAGING FIRST (2026-12-02): rank titles + thumbnails BEFORE producing. meta: {channel, title, titles:[...], description: topic}
+        if not a.meta:
+            sys.exit("pack needs --meta (channel, title, titles[], description) and optional --thumbs a.jpg b.jpg")
+        m = json.load(open(a.meta)); errs = validate(m)
+        if errs:
+            sys.exit("invalid request: " + "; ".join(errs))
+        if dr.find(parent, f"req_{a.run}.json") or dr.find(parent, f"done_{a.run}.json"):
+            sys.exit(f"RUN {a.run} was already requested; use a new RUN id")
+        m = {"channel": m["channel"], "title": m["title"], "titles": [str(x) for x in m.get("titles", [])][:7], "description": m.get("description", ""),
+             "check_only": True, "thumbnails": [], "run": a.run}
+        for i, t in enumerate(([a.thumb] if a.thumb else []) + list(a.thumbs)):
+            if i < 4 and os.path.isfile(t):
+                ext = ".png" if t.lower().endswith(".png") else ".jpg"; nm = f"pk_{a.run}_{i}{ext}"
+                dr.upload(t, parent, nm, "image/png" if ext == ".png" else "image/jpeg"); m["thumbnails"].append(nm)
+        tmp = f"/tmp/req_{a.run}.json"; json.dump(m, open(tmp, "w"), ensure_ascii=False)
+        dr.upload(tmp, parent, f"req_{a.run}.json", "application/json")
+        print(json.dumps({"requested": a.run, "check_only": True, "titles": 1 + len(m["titles"]), "thumbnails": m["thumbnails"],
+                          "note": "thumbnail index N in the answer = the N-th file you passed; read the answer with: wait " + a.run})); return
     if a.cmd == "request":
-        if not (a.meta and a.video):
-            sys.exit("request needs --meta and --video")
+        if not (a.meta and (a.video or a.reuse_video)):
+            sys.exit("request needs --meta and --video (or --reuse-video NAME after a packaging reject)")
         m = json.load(open(a.meta))
         errs = validate(m)
         for p in (a.video, a.thumb, a.captions):
@@ -199,9 +217,14 @@ def main():
             sys.exit("invalid request: " + "; ".join(errs))
         if dr.find(parent, f"req_{a.run}.json") or dr.find(parent, f"done_{a.run}.json"):
             sys.exit(f"RUN {a.run} was already requested; use a new RUN id")
-        vext = os.path.splitext(a.video)[1].lower() or ".mp4"
-        m["video"] = f"vid_{a.run}{vext}"
-        dr.upload(a.video, parent, m["video"], "video/mp4" if vext == ".mp4" else "application/octet-stream")
+        vext = os.path.splitext(a.video or a.reuse_video)[1].lower() or ".mp4"
+        if a.reuse_video:      # packaging reject: the QA-passed video is still in the relay folder under its old name
+            if not dr.find(parent, a.reuse_video):
+                sys.exit(f"{a.reuse_video} is no longer in the relay folder: upload it again with --video")
+            m["video"] = a.reuse_video
+        else:
+            m["video"] = f"vid_{a.run}{vext}"
+            dr.upload(a.video, parent, m["video"], "video/mp4" if vext == ".mp4" else "application/octet-stream")
         if a.thumb:
             ext = ".png" if a.thumb.lower().endswith(".png") else ".jpg"
             m["thumbnail"] = f"thumb_{a.run}{ext}"
