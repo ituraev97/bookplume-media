@@ -1,0 +1,20 @@
+[
+ {
+  "file": "edu1_sarcomere.png",
+  "tag": "STUDY CHART",
+  "headline": "Sarcomere: the unit of muscle contraction",
+  "stat": "Z to Z",
+  "stat_note": "one sarcomere runs from Z disc to Z disc",
+  "body": "A band: thick myosin filaments.\nI band: thin actin filaments only.\nH zone: centre of the A band.\nContracting: I band + H zone shrink.",
+  "source": "Source: OpenStax A&P 2e, 10.2 Skeletal Muscle \u00b7 Educational content"
+ },
+ {
+  "file": "edu2_action_potential.png",
+  "tag": "CHEAT SHEET",
+  "headline": "Action potential: the 4 phases",
+  "stat": "-70 mV",
+  "stat_note": "resting potential; threshold is about -55 mV",
+  "body": "1. Depolarization: Na+ rushes in, up to about +30 mV.\n2. Repolarization: K+ leaves the cell.\n3. Hyperpolarization: dips below -70 mV.\nAll or none: below threshold, no spike.",
+  "source": "Source: OpenStax A&P 2e, 12.4 The Action Potential \u00b7 Educational content"
+ }
+]
