@@ -38,8 +38,8 @@ p.add_argument("--seed", type=int, default=None, help="default: derived from the
 p.add_argument("--beat-align", action="store_true", help="start the first track where its accents best hit reveals/chapters")
 p.add_argument("--used-music", default=None, help="json ledger of tracks used per episode (kept next to the channel repo)")
 p.add_argument("--episode", default=None)
-p.add_argument("--music-under", type=float, default=24.0); p.add_argument("--music-open", type=float, default=18.0)  # 2026-11-29 mixcheck: voice >= 12 dB over the bed
-p.add_argument("--amb-under", type=float, default=30.0)
+p.add_argument("--music-under", type=float, default=30.0); p.add_argument("--music-open", type=float, default=24.0)  # 2026-11-29 mixcheck: voice >= 12 dB over the bed
+p.add_argument("--amb-under", type=float, default=36.0)
 A = p.parse_args()
 os.makedirs(os.path.join(A.out, "stems"), exist_ok=True)
 LIB = json.load(open(os.path.join(A.library, "library.json")))
@@ -198,21 +198,21 @@ for e in events:
         w = pick("whoosh")
         if w is not None:
             w = vary(to_peak(w, 0)); pk = int(np.argmax(np.abs(w).mean(1)))
-            place(sfx, w * VPK * db(-9 + 4 * s), t - pk / SR)        # the PEAK of the whoosh lands on the transition
+            place(sfx, w * VPK * db(-15 + 4 * s), t - pk / SR)        # the PEAK of the whoosh lands on the transition
     elif typ == "reveal":
         r = pick("riser"); im = pick("impact")
         if r is not None:
             r = to_peak(r[-int(6 * SR):], 0)                          # keep the END of a riser — that is where it climaxes
             f = min(len(r), int(0.4 * SR)); r[:f] *= np.linspace(0, 1, f)[:, None]
-            place(sfx, r * VPK * db(-11), t - 0.3 - len(r) / SR)
+            place(sfx, r * VPK * db(-18), t - 0.3 - len(r) / SR)
         pre_silence.append((t - 0.3, t))
         if im is not None:
-            place(sfx, vary(to_peak(im, 0), 0.03) * VPK * db(-1 + 2 * s), t)   # the loudest sound of the section
+            place(sfx, vary(to_peak(im, 0), 0.03) * VPK * db(-10 + 2 * s), t)   # the loudest sound of the section
     elif typ in ("number", "doc", "stamp", "photo", "glitch", "hit"):
         role = {"number": "hit_small", "doc": "paper", "stamp": "stamp", "photo": "camera", "glitch": "glitch", "hit": "hit_small"}[typ]
         c = pick(role)
         if c is not None:
-            place(sfx, vary(to_peak(c, 0)) * VPK * db(-11 + 4 * s), t)
+            place(sfx, vary(to_peak(c, 0)) * VPK * db(-21 + 4 * s), t)
 
 # one shared room: short early-reflection reverb on the SFX bus
 ir_len = int(0.35 * SR); ir = np.zeros(ir_len, np.float32); ir[0] = 1
