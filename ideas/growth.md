@@ -3,6 +3,23 @@ Do these BEFORE anything else in this run; say in the run report what you fixed.
 - REJECTED by the QA gate and never re-released: "Brachial Plexus in 50 Seconds: Randy Travis Drinks Cold Beer #shorts" (short): picture: real picture fills only 43% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom the footage to 9:16). Fix exactly this and re-request with a new run id before making anything new.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
+# DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
+Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
+on long videos this month, on the SAME topics we covered (Florida Learjet: theirs 4.5M, ours 54; Midway: 1.2M vs 131; NEOM: 370k vs 63).
+The niche and the topic are fine. We lose on the title, the thumbnail and speed. So:
+1. TOPIC: take it from the "PROVEN THIS MONTH" list at the end of this file (long videos of SMALL channels that won this month) or a clear
+   sibling of one (same event, same person, same kind of story). A topic with no proven sibling is not produced as a long video.
+   News-type topics (crash, arrest, verdict, game scandal): publish within 48 h of the event, 8–12 minutes. Late = skip.
+2. TITLE: human stakes in plain words, the way the winners write: "The Last 77 Seconds of ...", "... Was Even Worse Than We Thought",
+   "The Twins Who Sold Out El Chapo". FORBIDDEN in titles: agency names as the hook (NTSB, DOJ, DEA said/found), "So Far", "What X Has Said",
+   model codes in brackets "(CRJ-900)", case numbers, hedging. Accuracy stays in the VIDEO, not in the title. Never lie; simplify.
+3. THUMBNAIL: bright and colourful, readable at phone size, PEOPLE in it (a face, or people visible inside the plane/ship/cell),
+   one phrase of 2–3 words about the people ("9 ON BOARD", "NO WARNING"). FORBIDDEN: dark grey/black backgrounds, document or "REPORT"
+   badges, HUD/terminal text, a number nobody understands ("0.0%"), a frame from the video. Look at the winners thumbnails first
+   (https://i.ytimg.com/vi/<id>/mqdefault.jpg for ids in the list) and beat them in the same visual language.
+4. FIRST 30 SECONDS: open on the most dramatic moment and the open question; no channel intro, no source list, no "in this video".
+5. Shorts are trailers of the current long video (same event, title points to the long), not separate small topics.
+
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
 
@@ -149,3 +166,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "bookplume" (bookplume (LibriVox PD reader, male ~119 Hz, clear)). Send --voice bookplume with every tts_client request. Kokoro is retired. Do not use any other channel's voice.
 - Longs 150–160 words/min, no pause > 0.6 s; Shorts keep the current pace (143 wpm is fine).
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 4,499,852 | 8 min | TALEYE (4,520 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
+- 1,183,762 | 13 min | Food Facts (9,910 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 1,019,733 | 49 min | The Merciless (14,100 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
+- 595,918 | 123 min | louis's library  (48,700 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 533,049 | 21 min | The Physics Why (4,360 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
+- 476,845 | 15 min | Red Captain (1,010 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
+- 443,888 | 14 min | Longevity Decoded (6,060 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 421,120 | 21 min | Earth Unseen (5,880 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 348,986 | 13 min | Unfolded (7,840 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 314,937 | 47 min | minasue way (47,100 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 312,522 | 23 min | Apefully (45,100 subs, 6 mo) | Why Evolution Forced Human Women To Have Periods (Almost No Other Animal Does). | CRBHE6bbXV4
+- 273,889 | 22 min | Ivy Calloway (3,160 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
+- 235,293 | 14 min | ConChaser (38,000 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 220,814 | 12 min | Martial Road (22,800 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
+- 194,541 | 11 min | Anatomica (10,100 subs, 2 mo) | What Happens Inside Your Body After an Injection? | CRkcrL-8ALQ
