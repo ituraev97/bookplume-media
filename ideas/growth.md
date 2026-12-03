@@ -29,6 +29,23 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
      (bull horn → eyeglasses, grasshoppers → protein powder, bamboo → clothing, money printing, reborn dolls), shown as one continuous
      process with people working, almost no graphics. Pick topics of that kind from the PROVEN list.
    - coldwarrant / sworn: named people with their photos on screen from the first minute, drone/real footage, source line small at the bottom.
+7. WATCHED 2026-12-03, per niche (what the winning small channels actually do — copy the FORM, not the video):
+   - sworn: second 0 = real news clip of the person being confronted ("Do you owe the people of Dixon an apology, Rita?"), then
+     small town + huge sum + "21 audits found nothing", then the question "So who caught her?". Real local-TV footage with a small source badge,
+     real faces all the way. 9–16 min. Title = sum + ordinary place + impossible detail ("$53M Gone From A Small Illinois Town For 22 Years").
+   - reel41: winners are "The Real Life Inside a T-34 in the Russian Winter" (daily life of ordinary soldiers, one named man, exact date,
+     present tense, opens in the middle of the scene) and "They Asked Jodl Why Germany Invaded Russia. He Was Surprisingly Honest"
+     (a famous name answers a question). Battles retold from above do worse. Say "Real Color Footage" in the title when we have it.
+   - keptalive: winners are survival stories of NAMED ordinary people ("117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story"),
+     the people visible in every scene. Statistics and army medical history do not win: use them inside one person's story, never as the topic.
+   - nmtk: two famous names + a broken belief ("You Were LIED To About Malcolm X and MLK"); opens on one dated scene with both people in it.
+   - hotfix: besides fast news, long retrospectives win ("Why Sega Gave Up After the Dreamcast", "How Assassin's Creed Fell Off", 60+ min),
+     built on scans of old magazines/posts with the key sentence highlighted and clean number cards.
+   - bookplume LONG: "What Happens to Your Body If You <everyday habit or supplement> Every Day" (magnesium, creatine, plank, fasting, coffee).
+     Open with the object in the viewer's home ("Right now, on a kitchen counter near you, there is a bottle of magnesium"), name the organ
+     that pays for it, promise 3 concrete things (the limit, the hidden sources, the first warning sign), then follow it through the body in
+     order / by timeline (minute 1, hour 1, week 1, week 4). Winners use flat AI slides; our 3D glass body is the advantage. No medical advice,
+     numbers from NIH ODS / textbooks, say what the research does NOT show.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
