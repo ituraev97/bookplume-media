@@ -19,6 +19,16 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    (https://i.ytimg.com/vi/<id>/mqdefault.jpg for ids in the list) and beat them in the same visual language.
 4. FIRST 30 SECONDS: open on the most dramatic moment and the open question; no channel intro, no source list, no "in this video".
 5. Shorts are trailers of the current long video (same event, title points to the long), not separate small topics.
+6. WATCHED 2026-12-03 (the winners themselves): they are SIMPLER than our videos. The 4.5M Learjet film is a plain white 3D plane +
+   the REAL radio recording with subtitles; it opens at second 0 with the mayday call, then one line "77 seconds, nine people on board.
+   What really happened inside that cockpit?", and only then the sources. So: second 0 = the real recording / real voice / strongest real
+   footage of the event (ATC, 911 call, courtroom audio, interview, archive film), never narration over a title card. Spend the effort on
+   the cold open, title and thumbnail, not on extra graphics.
+   - megaplans: winners state the shocking money fact in the first 20 seconds ("Saudi Arabia now budgets more to CANCEL NEOM than to build it").
+   - howmade: winners are NOT textbook topics (steel, glass). They are odd "strange raw material → luxury/everyday product" journeys
+     (bull horn → eyeglasses, grasshoppers → protein powder, bamboo → clothing, money printing, reborn dolls), shown as one continuous
+     process with people working, almost no graphics. Pick topics of that kind from the PROVEN list.
+   - coldwarrant / sworn: named people with their photos on screen from the first minute, drone/real footage, source line small at the bottom.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
