@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-02)
+# FIX FIRST — automatic health check of this channel (2026-12-03)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - REJECTED by the QA gate and never re-released: "Brachial Plexus in 50 Seconds: Randy Travis Drinks Cold Beer #shorts" (short): picture: real picture fills only 43% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom the footage to 9:16). Fix exactly this and re-request with a new run id before making anything new.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
