@@ -173,3 +173,8 @@
 2026-12-02 | Pettenkofer Oct 7 1892 drank cholera culture after baking soda, colic + diarrhea, no cholera (Cabinet Magazine "Ingestion / The X Factor")
 2026-12-02 | Lewis 600 "Rush's Thunderbolts" mercury laxatives, latrines traced by mercury in soil (NPS "Historic latrines help archeologists retrace the Lewis and Clark trail")
 2026-12-02 | heart cardiomyocytes: ~1%/yr renewal at 25, ~0.45% at 75, <50% renewed in lifetime, C-14 from nuclear tests (Bergmann et al., Science 2009; BMJ Heart blog)
+2026-12-03 | urine isn't sterile: bacteria in bladder urine of healthy women, Wolfe/Loyola 2012, expanded culture + DNA; health relevance still studied (ScienceDaily 2012; Smithsonian Magazine "Turns Out Urine Isn't Actually Sterile")
+2026-12-03 | Santorio Santorio weighing chair ~30 yrs, Ars de Statica Medicina 1614, insensible perspiration > visible excretions (NLM Circulating Now 2020)
+2026-12-03 | Ernest Duchesne 1897 thesis, Penicillium vs typhoid, Pasteur Inst. reportedly no acknowledgment, Fleming 32 yrs later, "discovery" debated (Wikipedia "Ernest Duchesne")
+2026-12-03 | James Parkinson 1817 essay, 66 pages, 6 cases (2 met in street, 1 seen at distance), Charcot named disease (MJA 2018;208:384 "Essay on the shaking palsy 1817-2017")
+2026-12-03 | retina inverted, Müller cells act as optical fibers, Franze/Guck et al. PNAS 2007;104:8287 (Univ. of Cambridge "Guiding the light" 2007)
