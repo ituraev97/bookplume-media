@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-03)
+# FIX FIRST — automatic health check of this channel (2026-12-04)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - REJECTED by the QA gate and never re-released: "Brachial Plexus in 50 Seconds: Randy Travis Drinks Cold Beer #shorts" (short): picture: real picture fills only 43% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom the footage to 9:16). Fix exactly this and re-request with a new run id before making anything new.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
@@ -196,18 +196,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,499,852 | 8 min | TALEYE (4,520 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
-- 1,183,762 | 13 min | Food Facts (9,910 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 1,019,733 | 49 min | The Merciless (14,100 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
-- 595,918 | 123 min | louis's library  (48,700 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 533,049 | 21 min | The Physics Why (4,360 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
-- 476,845 | 15 min | Red Captain (1,010 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
-- 443,888 | 14 min | Longevity Decoded (6,060 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
-- 421,120 | 21 min | Earth Unseen (5,880 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 348,986 | 13 min | Unfolded (7,840 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 314,937 | 47 min | minasue way (47,100 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 312,522 | 23 min | Apefully (45,100 subs, 6 mo) | Why Evolution Forced Human Women To Have Periods (Almost No Other Animal Does). | CRBHE6bbXV4
-- 273,889 | 22 min | Ivy Calloway (3,160 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
-- 235,293 | 14 min | ConChaser (38,000 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 220,814 | 12 min | Martial Road (22,800 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
-- 194,541 | 11 min | Anatomica (10,100 subs, 2 mo) | What Happens Inside Your Body After an Injection? | CRkcrL-8ALQ
+- 4,500,501 | 8 min | TALEYE (4,530 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
+- 1,185,510 | 13 min | Food Facts (9,940 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 1,020,086 | 49 min | The Merciless (14,200 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
+- 597,979 | 123 min | louis's library  (48,800 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 534,028 | 21 min | The Physics Why (4,370 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
+- 477,426 | 15 min | Red Captain (1,020 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
+- 447,501 | 14 min | Longevity Decoded (6,120 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 423,510 | 21 min | Earth Unseen (5,890 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 349,346 | 13 min | Unfolded (7,850 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 316,267 | 47 min | minasue way (47,300 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 274,728 | 22 min | Ivy Calloway (3,190 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
+- 261,117 | 10 min | Abysses (2,340 subs, 2 mo) | Et si on tombait tout au fond de l’océan… jusqu’où tiendrait-on ? | sRA8pXBJteY
+- 238,243 | 14 min | ConChaser (38,100 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 221,606 | 12 min | Martial Road (22,800 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
+- 203,160 | 77 min | Scifi Orthogonal (2,360 subs, 5 mo) | THE EXPANSE: The Complete Story of All 9 Books | tYxmX_oczHI
