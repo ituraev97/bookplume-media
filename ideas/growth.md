@@ -85,6 +85,14 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    - Hits are LONGER than flops on the same channel (median minutes hit/flop: keptalive 32/25, nmtk 43/34, coldwarrant 29/26,
      books 19/15, howmade 18/15, megaplans 21/18). When a topic is strong, do not cut it short.
    - Fewer question-mark titles among hits in coldwarrant, nmtk, megaplans, keptalive (about half as many): state the fact, do not ask.
+10. NARRATION PACE — measured 2026-12-04 from YouTube captions (words per minute overall / while speaking / share of pauses > 1.5 s).
+   Winners in our niches: 141–177 overall, 149–182 while speaking, pauses 1–6%. Comfortable target for LONG: 150–165 overall,
+   155–172 while speaking, pauses 3–7%. SHORTS: 160–185, never above 190.
+   Ours: hotfix long 168–170 (OK), hotfix Short 216 (TOO FAST: cut words, do not speed up); sworn long 127–141 (TOO SLOW: raise to ~155,
+   the niche winner speaks at 177); lastcontact long 133 and 156 (uneven: keep every episode at 150–160), lastcontact Short 135 with 17%
+   pauses (remove the dead air); keptalive long speaks at 190 with 15% pauses (slow the speech to ~165 and shorten the gaps);
+   nmtk long 164–171 with 0–1% pauses (no room to breathe: add a 0.4–0.6 s beat after each key fact); bookplume long one episode 127 with
+   29% pauses (gaps too long); reel41 140–160 and megaplans 150 (OK). Check the pace of the finished voice track before the mix.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
