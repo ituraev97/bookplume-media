@@ -178,3 +178,8 @@
 2026-12-03 | Ernest Duchesne 1897 thesis, Penicillium vs typhoid, Pasteur Inst. reportedly no acknowledgment, Fleming 32 yrs later, "discovery" debated (Wikipedia "Ernest Duchesne")
 2026-12-03 | James Parkinson 1817 essay, 66 pages, 6 cases (2 met in street, 1 seen at distance), Charcot named disease (MJA 2018;208:384 "Essay on the shaking palsy 1817-2017")
 2026-12-03 | retina inverted, Müller cells act as optical fibers, Franze/Guck et al. PNAS 2007;104:8287 (Univ. of Cambridge "Guiding the light" 2007)
+2026-12-04 | tongue isn't the strongest muscle: 8 muscles, agile/fatigue-resistant; masseter/quads/glutes win by force, heart by lifetime work (Scientific American "Fact or Fiction?")
+2026-12-04 | Auenbrugger 1761 Inventum Novum, chest percussion from tapping father's innkeeper wine barrels, ignored, Corvisart translation 1808 (LITFL; Stanford Medicine 25 "The Birth of Percussion")
+2026-12-04 | Gustav Killian 30 Mar 1897 Freiburg: pork bone removed from 63-yr-old farmer's right bronchus, rigid oesophagoscope, cocaine local, first bronchoscopy (LITFL "Gustav Killian")
+2026-12-04 | Crawford Long Mar 30 1842 ether for neck tumor removal, published Dec 1849 (Southern Med & Surg J), Boston Oct 1846 got credit; priority partisan/debated (PMC9591736 "The Discovery of Ether Anaesthesia")
+2026-12-04 | funny bone is the ulnar nerve under skin at medial epicondyle, not a bone (Cleveland Clinic "Ulnar Nerve")
