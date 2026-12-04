@@ -46,6 +46,30 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
      that pays for it, promise 3 concrete things (the limit, the hidden sources, the first warning sign), then follow it through the body in
      order / by timeline (minute 1, hour 1, week 1, week 4). Winners use flat AI slides; our 3D glass body is the advantage. No medical advice,
      numbers from NIH ODS / textbooks, say what the research does NOT show.
+8. THUMBNAILS — measured 2026-12-04 on 1,041 winning thumbnails (small channels, 20k+ views this month) vs 470 losers vs 68 of ours.
+   In EVERY niche winners are: BRIGHTER (brightness 110–150 of 255; ours 70–110), with LESS near-black area (10–35%; ours 35–60%),
+   LESS saturated (natural photo / painting look, not a neon poster), with MORE real picture detail (people, objects fill the frame;
+   ours were flat background + text), and with almost NO yellow/red paint (ours 5–15x more). Losers differ from winners the same way we do.
+   MANDATORY: run `python3 tools/cinema/thumb_check.py THUMB.jpg --channel <id>` (no LLM; benchmarks = winners of this niche). FAIL = redo.
+   The old advice "bright subject on a dark background" is WRONG for us: do not use it.
+   What the winners show (looked at 640 of them):
+   - lastcontact: the aircraft in daylight + a PERSON (pilot, victim, investigator face) + one red arrow or circle on the failure point +
+     2–3 words in a white/red box ("NO ONE SURVIVED", "ONE FATAL MISTAKE?", "NEW EVIDENCE!"). Cutaway plane with coloured people inside wins often.
+   - coldwarrant: 1–3 BIG real faces of the named criminals (mugshot / news photo), each face ≥ 1/4 of the frame, 2–3 words
+     ("KILLED IN PRISON", "THE REAL SHOT CALLER", "SNITCHES"). No silhouettes, no waveforms, no "WIRETAP" badges.
+   - sworn: the real face of the fraudster (court / news photo), often two faces; text = the sum or the verdict in plain words
+     ("$53M TOWN MONEY GONE FOR 22 YEARS", "NOBODY LISTENED", "LIFE RUINED").
+   - reel41: a painted or colourised SCENE with soldiers' faces and an emotion (surprise, fear, eating, cold), short question or exclamation
+     in the corner ("THEY EAT THIS?!", "HE SPEAKS GERMAN?!", "SEALED ALIVE"). Ships-from-above and smoke on black lose.
+   - megaplans: bright aerial of the structure filling the frame + sometimes a leader's face + 2–3 words ("STILL NOT BUILT", "NEOM FAILED!",
+     "TOO SLOW?", "WHO'S LAUGHING NOW?"). Blue sky, sand, water. Never a satellite map texture or a number card.
+   - howmade: NO text at all. A bright, clean factory hall, a conveyor full of ONE strange object repeated many times, workers in coloured
+     uniforms looking at it. The stranger the raw material, the better.
+   - bookplume long (body): the organ or body drawn large and bright + the everyday object (bottle, food) + 2–4 words
+     ("AFTER 70?", "JUST 2 SPOONS", "INSIDE YOUR BRAIN"). Cartoon or realistic both win; clinical dark renders do not.
+   - hotfix: the game's own bright key art / characters or a creator's shocked face; for retrospectives the console or box on a plain
+     bright background with 2 words ("PIRACY WON", "THE END.").
+   Text on any thumbnail: at most 4 words, white with black outline, ONE accent colour; it must add to the title, not repeat it.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
@@ -196,18 +220,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,500,501 | 8 min | TALEYE (4,530 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
-- 1,185,510 | 13 min | Food Facts (9,940 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 1,020,086 | 49 min | The Merciless (14,200 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
-- 597,979 | 123 min | louis's library  (48,800 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 534,028 | 21 min | The Physics Why (4,370 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
-- 477,426 | 15 min | Red Captain (1,020 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
-- 447,501 | 14 min | Longevity Decoded (6,120 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
-- 423,510 | 21 min | Earth Unseen (5,890 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 349,346 | 13 min | Unfolded (7,850 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 316,267 | 47 min | minasue way (47,300 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 274,728 | 22 min | Ivy Calloway (3,190 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
-- 261,117 | 10 min | Abysses (2,340 subs, 2 mo) | Et si on tombait tout au fond de l’océan… jusqu’où tiendrait-on ? | sRA8pXBJteY
-- 238,243 | 14 min | ConChaser (38,100 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 221,606 | 12 min | Martial Road (22,800 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
-- 203,160 | 77 min | Scifi Orthogonal (2,360 subs, 5 mo) | THE EXPANSE: The Complete Story of All 9 Books | tYxmX_oczHI
+- 4,501,219 | 8 min | TALEYE (4,540 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
+- 1,188,238 | 13 min | Food Facts (9,990 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 1,020,406 | 49 min | The Merciless (14,200 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
+- 599,830 | 123 min | louis's library  (48,900 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 535,424 | 21 min | The Physics Why (4,380 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
+- 478,636 | 15 min | Red Captain (1,030 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
+- 452,841 | 14 min | Longevity Decoded (6,170 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 427,941 | 21 min | Earth Unseen (5,900 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 350,131 | 13 min | Unfolded (7,850 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 318,031 | 47 min | minasue way (47,600 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 275,945 | 22 min | Ivy Calloway (3,200 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
+- 263,867 | 10 min | Abysses (2,350 subs, 2 mo) | Et si on tombait tout au fond de l’océan… jusqu’où tiendrait-on ? | sRA8pXBJteY
+- 242,980 | 14 min | ConChaser (38,200 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 223,478 | 12 min | Martial Road (22,900 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
+- 204,463 | 77 min | Scifi Orthogonal (2,380 subs, 5 mo) | THE EXPANSE: The Complete Story of All 9 Books | tYxmX_oczHI

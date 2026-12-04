@@ -64,8 +64,15 @@ def main():
     else:
         ts = thumb_stats(thumb)
         if ts.get("w", 1280) < 1280: tfix.append(f"thumbnail is only {ts['w']} px wide (need 1280x720+)")
-        if ts.get("std", 99) < 38: tfix.append("thumbnail is flat / low contrast - it disappears in the feed; add a bright subject on a dark background")
+        if ts.get("std", 99) < 38: tfix.append("thumbnail is flat / low contrast - it disappears in the feed")
         if ts.get("mean", 99) < 40: tfix.append("thumbnail is very dark")
+        try:      # owner 2026-12-04: compare with ~100 winning thumbnails of this niche (thumb_check.py, no LLM)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import thumb_check
+            tc = thumb_check.check(thumb, ch)
+            if not tc["pass"]: tfix += ["vs winners of this niche: " + x for x in tc["problems"]]
+        except Exception:
+            pass
     res = {"checked": D.datetime.now().astimezone().strftime("%Y-%m-%dT%H:%M:%S%z"), "channel": cid, "run": arg("--run", ""), "title": t,
            "key": key, "problems": prob, "thumb_fix": tfix, "better_titles": [], "score": None, "llm": False}
     for ln in (open(LOG).read().splitlines() if os.path.exists(LOG) else [])[::-1][:300]:       # same title + thumbnail: reuse
@@ -92,7 +99,7 @@ This channel's own best long videos:
 CANDIDATE long video
 {("Candidate titles:\n" + chr(10).join(f"T{i}: {x}" for i, x in enumerate(titles))) if multi else "Title: " + t}
 Description / topic: {desc[:300]}
-{("Candidate thumbnails (open EACH with the Read tool, judge at phone size: ONE clear subject, readable 2-4 word text, emotion/stake, contrast; the thumbnail must ADD to the title, not repeat it, and never contradict its number/claim):\n" + chr(10).join(f"P{i}: {x}" for i, x in enumerate(thumbs))) if multi and thumbs else ("Thumbnail file: " + thumb + " — open it with the Read tool and judge it at phone size (is there ONE clear subject, readable 2-4 word text, emotion/stake, contrast? does it add to the title without contradicting it?)." if thumb and os.path.exists(thumb) else "No thumbnail.")}
+{("Candidate thumbnails (open EACH with the Read tool, judge at phone size: ONE clear subject, a PERSON or face where the story has one, BRIGHT daylight look (dark grey / black backgrounds lose in our niches), readable 2-4 word text, emotion/stake; the thumbnail must ADD to the title, not repeat it, and never contradict its number/claim):\n" + chr(10).join(f"P{i}: {x}" for i, x in enumerate(thumbs))) if multi and thumbs else ("Thumbnail file: " + thumb + " — open it with the Read tool and judge it at phone size (is there ONE clear subject, readable 2-4 word text, emotion/stake, contrast? does it add to the title without contradicting it?)." if thumb and os.path.exists(thumb) else "No thumbnail.")}
 
 Would a cold viewer who watches the videos above click this? {"Pick the strongest title + thumbnail PAIR and score that pair. " if multi else ""}Reply with ONLY one JSON object:
 {{{'"best_title": index of T, "best_thumb": index of P or null, "ranking": [[title index, score 1-10], ...], ' if multi else ""}"score": 1-10, "why": "one sentence", "title_problems": ["..."], "thumb_problems": ["..."], "better_titles": ["3 stronger titles, <= 60 characters, known name or concrete stake first, curiosity gap, same facts only: never add a claim, keep charged/alleged wording, no clickbait lies"]}}
