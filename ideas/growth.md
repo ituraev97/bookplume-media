@@ -93,6 +93,13 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    pauses (remove the dead air); keptalive long speaks at 190 with 15% pauses (slow the speech to ~165 and shorten the gaps);
    nmtk long 164–171 with 0–1% pauses (no room to breathe: add a 0.4–0.6 s beat after each key fact); bookplume long one episode 127 with
    29% pauses (gaps too long); reel41 140–160 and megaplans 150 (OK). Check the pace of the finished voice track before the mix.
+11. WHERE VIEWERS LEAVE — our own retention curves, 2026-12-04: 74–86% are still watching at 0:30, but HALF are gone by 0:54–2:08
+   (HOTFIX 1:31, LAST CONTACT 1:14, NMTK 0:54–1:21, SWORN 2:02). The hook works; we lose people in the SECOND half-minute to minute two,
+   when the script steps back into background, context and sources. So: no "let's go back to the beginning" block right after the hook.
+   From 0:30 to 2:00 stay inside the event itself (what happened next, to whom), give the first real payoff before 1:00, and feed the
+   background in single sentences later, when the viewer needs it. Best of ours: REEL 41 "The Tide That Failed" keeps 51% to the END
+   because it stays in the scene. Length: 10–20 min by default; go longer only for a topic from the PROVEN list (item 9 "hits are longer"
+   is about strong topics, our own 30-minute list videos end at 6–15%).
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
@@ -103,7 +110,7 @@ Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP po
 
 ## Every long video
 1. The promise of the title/thumbnail is paid off in the first 30 s (show it, don't tease it). No slow intros, no logo stings longer than 2 s.
-2. Length follows the story: for channels under 10k subs aim for **10–15 min**; 30–50 min episodes are not watched (retention 14% at the halfway point on NMTK).
+2. Length follows the story: **10–20 min** by default; longer only for a topic from the PROVEN list (DEMAND FIRST items 9 and 11); our 30–50 min list videos are not watched (6–15% at the end on NMTK).
 3. Original script with a clear thesis + analysis + sources. Vary structure and visuals between episodes — YouTube's "inauthentic content" policy (Jul 2025) demonetizes whole channels for "templated, mass-produced" videos with minimal variation. No still image on screen > 6 s; use maps, diagrams, timelines, real footage.
 4. Title ≤ 70 chars, the plain topic keywords (who/what) in the first 5 words; title and thumbnail complement each other, never repeat the same words.
 5. Make 2–3 thumbnail variants for Test & Compare (YouTube picks the winner by WATCH-TIME share, not CTR).
@@ -111,11 +118,11 @@ Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP po
 7. Realistic AI reconstructions of real people/events → tick "altered or synthetic content". Plain AI narration needs no label. Never generate a real person's face with AI.
 
 ## Every Short
-- Standalone: number / famous name / paradox in second 0, payoff at the end, 20–40 s. A steady daily flow matters more than volume (Shorts older than ~30 days fade).
+- A trailer of the current long video (DEMAND FIRST item 5): number / famous name / paradox in second 0, payoff at the end, 20–40 s. A steady daily flow matters more than volume (Shorts older than ~30 days fade).
 - Cut Shorts FROM the long video and name the long topic, so the Shorts → long path exists ("related video" link is set in Studio).
 
 ## Thumbnails (all channels)
-- ONE focal point a phone viewer gets in 0.5 s: a human face with a strong emotion, or one iconic object. Max 3 big words. High contrast, warm/saturated colours beat dark empty scenes.
+- ONE focal point a phone viewer gets in 0.5 s: a human face with a strong emotion, or one iconic object. Max 3 big words. Bright daylight, natural photo look (not neon / oversaturated), the frame filled with the real subject; dark or empty scenes lose. Details and numbers: DEMAND FIRST item 8.
 - Not the same template every time (inauthentic-content risk) — rotate 3–4 layouts.
 - Never AI-generated faces of real people; real photos only (government releases, archive), AI may only relight/extend.
 
