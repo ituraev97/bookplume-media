@@ -70,6 +70,21 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    - hotfix: the game's own bright key art / characters or a creator's shocked face; for retrospectives the console or box on a plain
      bright background with 2 words ("PIRACY WON", "THE END.").
    Text on any thumbnail: at most 4 words, white with black outline, ONE accent colour; it must add to the title, not repeat it.
+9. BIG STUDY 2026-12-04 — 4,687 hits vs 4,761 flops INSIDE the same 612 small channels (same subscribers, same niche; 16,600 long videos):
+   - Thumbnail brightness / dark area / saturation / detail / paint are THE SAME for a channel's hits and flops (paired test ~50/50 in all
+     11 niches). So the numbers in item 8 are an ENTRY TICKET (a channel below them never gets tested), not what makes a hit.
+     Pass thumb_check.py, then stop polishing pixels.
+   - Title length, digits, question marks, capitals are also the same for hits and flops. Formulas do not make the hit.
+   - What separates a hit from a flop on the same channel is the TOPIC and how CONCRETE the promise is. Words that sit in hit titles:
+     sworn "caught, stole, fraud, heist, biggest, $"; keptalive "true, alone, island, survived, years, family, blizzard, mountains";
+     reel41 "found, family, women, later, invaded, carriers, panzer"; lastcontact "captain, solved, mystery, saw";
+     coldwarrant named groups and roles "Zetas, Mexican, hitman, fall of"; anatomy "med school, exam, week, 365, only, hours";
+     books "actually, only, every, need, free, series". Words that sit in FLOP titles in almost every niche:
+     "history, secret(s), hidden, documentary, entire, ancient, world, files, behind, explained, part". Never build a title on those.
+     A concrete person/place/event + what happened to them beats any "the hidden history of X".
+   - Hits are LONGER than flops on the same channel (median minutes hit/flop: keptalive 32/25, nmtk 43/34, coldwarrant 29/26,
+     books 19/15, howmade 18/15, megaplans 21/18). When a topic is strong, do not cut it short.
+   - Fewer question-mark titles among hits in coldwarrant, nmtk, megaplans, keptalive (about half as many): state the fact, do not ask.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
