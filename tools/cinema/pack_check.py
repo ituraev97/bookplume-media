@@ -31,6 +31,12 @@ def jl(p, d):
         return d
 
 
+# owner 2026-12-04: measured on ~100 winning thumbnails per niche (collect/thumb_study.py) - the generic "2-4 huge words" advice is wrong for some niches
+_NICHE = {"howmade": "NICHE FACT (measured): in the factory / how-it-is-made niche the winning thumbnails have NO TEXT at all - a bright, clean factory hall, a conveyor full of one object, workers in uniform. Do NOT lower the score for a thumbnail without text here.",
+          "megaplans": "NICHE FACT (measured): winning megaproject thumbnails are bright aerial views of the structure filling the frame, with 2-3 words; a face is optional."}
+NICHE_NOTE = ""
+
+
 def thumb_stats(p):
     try:
         from PIL import Image, ImageStat
@@ -43,6 +49,8 @@ def thumb_stats(p):
 
 def main():
     ch, title, thumb, desc = arg("--channel", ""), arg("--title", ""), arg("--thumb"), arg("--desc", "")
+    global NICHE_NOTE
+    NICHE_NOTE = _NICHE.get(ch, "")
     titles = [str(x) for x in json.loads(arg("--titles", "[]"))][:8] or [title]
     thumbs = [x for x in json.loads(arg("--thumbs", "[]")) if os.path.exists(x)][:4] or ([thumb] if thumb and os.path.exists(thumb) else [])
     title, thumb = titles[0], (thumbs[0] if thumbs else thumb)
@@ -103,6 +111,7 @@ Description / topic: {desc[:300]}
 
 Would a cold viewer who watches the videos above click this? {"Pick the strongest title + thumbnail PAIR and score that pair. " if multi else ""}Reply with ONLY one JSON object:
 {{{'"best_title": index of T, "best_thumb": index of P or null, "ranking": [[title index, score 1-10], ...], ' if multi else ""}"score": 1-10, "why": "one sentence", "title_problems": ["..."], "thumb_problems": ["..."], "better_titles": ["3 stronger titles, <= 60 characters, known name or concrete stake first, curiosity gap, same facts only: never add a claim, keep charged/alleged wording, no clickbait lies"]}}
+{NICHE_NOTE}
 Score guide: 8-10 = as strong as the outliers above; 5-7 = fine; 1-4 = nobody will click (unknown name, no stake, vague, title or thumbnail unreadable)."""
         try:
             cmd = [CLAUDE, "--model", "claude-haiku-5-5", "-p", prompt, "--allowedTools", "Read"]
