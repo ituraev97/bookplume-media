@@ -47,8 +47,8 @@ const QuizPlate: React.FC<{ it: Item; t: number }> = ({ it, t }) => {
   const open = new Set((it.open ?? []) as unknown as number[]);
   const lbl = smooth(t, it.tReveal + 0.15, it.tReveal + 0.5);
   const lx = left + px * iw, ly = top + py * ih;
-  const estW = String(it.label).length * 26 + 60; // label pill width estimate (46px bold)
-  const lside = lx + 52 + estW > FW - 12 || lx > FW * 0.62 ? -1 : 1; // label goes left when it would not fit on the right
+  const estW = Math.min(440, String(it.label).length * 26 + 60); // label pill width estimate (46px bold)
+  const fitR = lx + 52 + estW <= FW - 12, fitL = lx - 52 - estW >= 12; const lside = fitR && !(lx > FW * 0.62 && fitL) ? 1 : fitL ? -1 : (FW - lx > lx ? 1 : -1); // label goes left when it would not fit on the right
   return (
     <div style={{ position: "absolute", left: FX, top: FY, width: FW, height: FH, borderRadius: 36, overflow: "hidden", background: C.paper, boxShadow: `0 0 0 4px ${C.line}, 0 18px 40px rgba(31,42,20,0.14)` }}>
       <Img src={staticFile(p.src)} style={{ position: "absolute", left, top, width: iw, height: ih }} />
@@ -68,13 +68,12 @@ const QuizPlate: React.FC<{ it: Item; t: number }> = ({ it, t }) => {
         <div style={{ position: "absolute", left: -34 * pulse, top: -34 * pulse, width: 68 * pulse, height: 68 * pulse, borderRadius: "50%", border: `6px solid ${reveal > 0.5 ? C.matcha : C.red}`, boxShadow: "0 0 0 4px rgba(247,246,236,0.9)" }} />
         <div style={{ position: "absolute", left: -9, top: -9, width: 18, height: 18, borderRadius: 9, background: reveal > 0.5 ? C.matcha : C.red, border: `3px solid ${C.paper}` }} />
         {lbl > 0 && (
-          <div style={{ position: "absolute", left: lside * 52, top: 0, transform: `translate(${lside < 0 ? "-100%" : "0"}, -50%) scale(${0.8 + 0.2 * lbl})`, transformOrigin: lside < 0 ? "100% 50%" : "0% 50%", opacity: lbl, whiteSpace: "nowrap" }}>
+          <div style={{ position: "absolute", left: lside * 52, top: 0, transform: `translate(${lside < 0 ? "-100%" : "0"}, -50%) scale(${0.8 + 0.2 * lbl})`, transformOrigin: lside < 0 ? "100% 50%" : "0% 50%", opacity: lbl, whiteSpace: "normal", width: "max-content", maxWidth: 440 }}>
             <div style={{ background: C.forest, color: C.paper, fontFamily: FONT, fontWeight: 800, fontSize: 46, padding: "8px 24px 12px", borderRadius: 18, boxShadow: "0 6px 0 rgba(31,42,20,0.18)" }}>{it.label}</div>
             {it.old && <div style={{ marginTop: 8, background: C.card, color: C.forest, border: `3px solid ${C.line}`, fontFamily: FONT, fontWeight: 700, fontSize: 24, padding: "4px 14px 6px", borderRadius: 12, width: "fit-content" }}>1918 atlas name: {it.old}</div>}
           </div>
         )}
       </div>
-      <div style={{ position: "absolute", right: 14, bottom: 10, fontFamily: FONT, fontWeight: 700, fontSize: 18, color: C.forest, opacity: 0.55, background: "rgba(247,246,236,0.85)", padding: "2px 10px", borderRadius: 8 }}>Gray's Anatomy, 1918 · public domain</div>
     </div>
   );
 };
@@ -215,7 +214,7 @@ const CtaCard: React.FC<{ t: number }> = ({ t }) => {
       </div>
       <div>
         <div style={{ fontWeight: 800, fontSize: 34, letterSpacing: 6, color: C.matchaDark }}>QUICK BREAK</div>
-        <div style={{ fontWeight: 800, fontSize: 86, lineHeight: 1.02, color: C.forest, letterSpacing: -2, marginTop: 10 }}>Study these with Book Plume flash cards</div>
+        <div style={{ fontWeight: 800, fontSize: 86, lineHeight: 1.02, color: C.forest, letterSpacing: -2, marginTop: 10 }}>Free PDF: 10 anatomy cheat sheets</div>
         <div style={{ marginTop: 26, display: "inline-block", background: C.forest, color: C.paper, fontWeight: 800, fontSize: 42, padding: "10px 28px 14px", borderRadius: 18 }}>link in the description</div>
       </div>
     </div>
@@ -254,8 +253,8 @@ const Outro: React.FC<{ t: number }> = ({ t }) => {
         <div style={{ marginTop: 18, fontWeight: 700, fontSize: 34, color: C.forest }}>Which one got you?</div>
       </div>
       <div style={{ position: "absolute", left: 1080, top: 400, width: 720, height: 360, borderRadius: 44, background: C.card, border: `4px solid ${C.line}`, padding: "44px 50px" }}>
-        <div style={{ fontWeight: 800, fontSize: 30, letterSpacing: 5, color: C.matcha }}>STUDY THEM</div>
-        <div style={{ marginTop: 10, fontWeight: 800, fontSize: 52, lineHeight: 1.06, color: C.forest }}>Book Plume anatomy flash cards</div>
+        <div style={{ fontWeight: 800, fontSize: 30, letterSpacing: 5, color: C.matcha }}>FREE PDF</div>
+        <div style={{ marginTop: 10, fontWeight: 800, fontSize: 52, lineHeight: 1.06, color: C.forest }}>10 anatomy cheat sheets</div>
         <div style={{ marginTop: 16, fontWeight: 700, fontSize: 30, color: C.forest }}>link in the description</div>
       </div>
     </div>
@@ -301,21 +300,20 @@ const MnemoCard: React.FC<{ m: Mn; t: number }> = ({ m, t }) => {
             </div>
           );
         })}
-        <div style={{ position: "absolute", right: 14, bottom: 10, fontWeight: 700, fontSize: 18, color: C.forest, opacity: 0.55, background: "rgba(247,246,236,0.85)", padding: "2px 10px", borderRadius: 8 }}>Gray's Anatomy, 1918 · public domain</div>
       </div>
       <div style={{ position: "absolute", left: 1140, top: 160, width: 720, height: 750 }}>
         <div style={{ display: "inline-block", background: C.banana, color: C.forest, fontWeight: 800, fontSize: 28, letterSpacing: 4, padding: "8px 20px 12px", borderRadius: 14 }}>{m.kicker}</div>
         <div style={{ marginTop: 18, color: C.forest, fontWeight: 800, fontSize: 64, lineHeight: 1.04, letterSpacing: -1.5 }}>{m.title}</div>
-        <div style={{ marginTop: 26, display: "flex", flexDirection: "column", gap: 14 }}>
+        <div style={{ marginTop: 22, display: "flex", flexDirection: "column", gap: m.rows.length > 4 ? 8 : 14 }}>
           {m.rows.map((r, j) => {
             const p = smooth(t, r.t, r.t + 0.4);
             const on = j === active && lineIn < 0.5;
             return (
-              <div key={j} style={{ opacity: p, transform: `translateX(${(1 - p) * 40}px)`, display: "flex", alignItems: "center", gap: 18, height: 96, background: on ? C.matcha : C.card, border: `4px solid ${on ? C.matchaDark : C.line}`, borderRadius: 22, padding: "0 20px", boxShadow: "0 6px 16px rgba(31,42,20,0.08)" }}>
-                <div style={{ width: 64, height: 64, borderRadius: 18, background: on ? C.banana : C.forest, color: on ? C.forest : C.banana, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 38, flexShrink: 0 }}>{r.tag}</div>
+              <div key={j} style={{ opacity: p, transform: `translateX(${(1 - p) * 40}px)`, display: "flex", alignItems: "center", gap: 18, height: m.rows.length > 4 ? 64 : 96, background: on ? C.matcha : C.card, border: `4px solid ${on ? C.matchaDark : C.line}`, borderRadius: 22, padding: "0 20px", boxShadow: "0 6px 16px rgba(31,42,20,0.08)" }}>
+                <div style={{ width: m.rows.length > 4 ? 50 : 64, height: m.rows.length > 4 ? 50 : 64, borderRadius: 14, background: on ? C.banana : C.forest, color: on ? C.forest : C.banana, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: m.rows.length > 4 ? 26 : 38, flexShrink: 0 }}>{r.tag}</div>
                 <div>
-                  <div style={{ fontWeight: 800, fontSize: 38, color: on ? C.paper : C.forest, lineHeight: 1.05 }}>{r.name}</div>
-                  <div style={{ fontWeight: 700, fontSize: 26, color: on ? C.paper : C.matchaDark, lineHeight: 1.15 }}>{r.cue}</div>
+                  <div style={{ fontWeight: 800, fontSize: m.rows.length > 4 ? 28 : 38, color: on ? C.paper : C.forest, lineHeight: 1.05 }}>{r.name}</div>
+                  <div style={{ fontWeight: 700, fontSize: m.rows.length > 4 ? 20 : 26, color: on ? C.paper : C.matchaDark, lineHeight: 1.15 }}>{r.cue}</div>
                 </div>
               </div>
             );
@@ -323,7 +321,7 @@ const MnemoCard: React.FC<{ m: Mn; t: number }> = ({ m, t }) => {
         </div>
         <div style={{ position: "absolute", left: 0, top: 640, width: 720, opacity: lineIn, transform: `translateY(${(1 - lineIn) * 24}px)`, background: C.forest, borderRadius: 24, padding: "14px 26px 20px" }}>
           <div style={{ color: C.banana, fontWeight: 800, fontSize: 24, letterSpacing: 4 }}>THE TRICK · SAVE THIS</div>
-          <div style={{ color: C.paper, fontWeight: 800, fontSize: 40, lineHeight: 1.1, marginTop: 4 }}>{m.line}</div>
+          <div style={{ color: C.paper, fontWeight: 800, fontSize: m.line.length > 45 ? 34 : 40, lineHeight: 1.1, marginTop: 4 }}>{m.line}</div>
         </div>
       </div>
     </div>

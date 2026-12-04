@@ -21,7 +21,7 @@ export const Plate: React.FC<{
   covers?: PlateCover[];
   credit?: string;
   frame?: boolean;
-}> = ({ src, aspect, x, y, w, a, b, zoomFrom = [1, 0.5, 0.5], zoomTo = [1.12, 0.5, 0.5], labels = [], covers = [], credit = "Gray's Anatomy, 1918 · public domain", frame = true }) => {
+}> = ({ src, aspect, x, y, w, a, b, zoomFrom = [1, 0.5, 0.5], zoomTo = [1.12, 0.5, 0.5], labels = [], covers = [], credit = "", frame = true }) => {
   const t = useT();
   if (t < a - 0.2 || t > b + 0.5) return null;
   const h = w / aspect;
