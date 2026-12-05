@@ -183,3 +183,8 @@
 2026-12-04 | Gustav Killian 30 Mar 1897 Freiburg: pork bone removed from 63-yr-old farmer's right bronchus, rigid oesophagoscope, cocaine local, first bronchoscopy (LITFL "Gustav Killian")
 2026-12-04 | Crawford Long Mar 30 1842 ether for neck tumor removal, published Dec 1849 (Southern Med & Surg J), Boston Oct 1846 got credit; priority partisan/debated (PMC9591736 "The Discovery of Ether Anaesthesia")
 2026-12-04 | funny bone is the ulnar nerve under skin at medial epicondyle, not a bone (Cleveland Clinic "Ulnar Nerve")
+2026-12-05 | heart isn't on the left: near midline behind sternum, ~2/3 left of midline, apex points left (ScienceInsights "Where Is Your Heart Really Located"; Cleveland Clinic)
+2026-12-05 | Stephen Hales 1733 Haemastaticks: first blood pressure measurement, glass tube on live mare's artery, blood rose 8 ft 3 in (Hektoen Intl "Stephen Hales, the priest who pioneered clinical physiology" 2017)
+2026-12-05 | Leeuwenhoek letter 17 Sep 1683 to Royal Society: 3 days no cleaning, tartar animalcules, often cited first clear sighting of bacteria (lensonleeuwenhoek.net letter 135)
+2026-12-05 | Korotkov 1905 auscultatory method, Riva-Rocci cuff + stethoscope, report under a page in Izvestia of the Imperial Military Medical Academy (Wikipedia "Nikolai Korotkov"; PubMed 1101765)
+2026-12-05 | fovea: sharp vision ~thumbnail at arm's length, supplies over half of input to visual cortex (ScienceDaily 2017 "sharp vision eye humans primates"; visioncenter.org fovea)
