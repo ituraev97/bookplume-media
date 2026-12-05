@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-04
+# Ideas for today — 2026-12-05
 
-Written automatically by the analytics dashboard. Verdict: Артериальные и «структура вперёд» шорты взлетели: 85sh9AsRkw4 516 (score 5.67) и RsZ2fKS55y4 288 (3.16) при медиане 91, а лонги остаются на 2–8 просмотрах.
+Written automatically by the analytics dashboard. Verdict: Формат «[структура]: N, 1 Mnemonic» на подъёме: eOOCtwtsk1w 553 (score 5.64), 85sh9AsRkw4 527 (5.38), 7v2qMx_1U_8 377 (3.85) при медиане 98, а лонги дают 1–3 просмотра.
 
 ## 20261129-bookplume-3 · P1 · short
 **Cervical Plexus: 4 Skin Branches, 1 Mnemonic #shorts**
 
-Why: «cervical plexus» (20) и «cervical plexus anatomy» (17) — крупнейшие анатомические запросы канала после asmr-экзамена.
-Evidence: https://youtu.be/85sh9AsRkw4, https://youtu.be/7v2qMx_1U_8
+Why: «cervical plexus» (20) и «cervical plexus anatomy» (17) — крупные запросы канала, а Lumbar Plexus дал 553 (score 5.64).
+Evidence: https://youtu.be/eOOCtwtsk1w, https://youtu.be/85sh9AsRkw4
 
 ## 20261128-bookplume-3 · P1 · short
 **Brachial Plexus: 5 Parts, 1 Mnemonic — Randy Travis Drinks Cold Beer #shorts**
 
-Why: Зрители ищут «brachial plexus anatomy» (6), а YouTube-версия всё ещё не вышла после QA FAIL (картинка заполняет лишь 43% кадра).
-Evidence: https://youtu.be/85sh9AsRkw4
+Why: «brachial plexus anatomy» (6) в поиске, формула сплетений даёт score 5.64, а ролика среди загрузок всё ещё нет.
+Evidence: https://youtu.be/eOOCtwtsk1w
 
-## 20261204-bookplume-3 · P2 · short
-**Retroperitoneal Organs: SAD PUCKER Mnemonic #shorts**
+## 20261205-bookplume-3 · P2 · short
+**Trigeminal Nerve: 3 Exits, 1 Mnemonic — Standing Room Only #shorts**
 
-Why: «retroperitoneal organs» уже в поисковых запросах канала, а список-мнемоника повторяет формулу RsZ2fKS55y4 (score 3.16).
-Evidence: https://youtu.be/RsZ2fKS55y4
+Why: «trigeminal nerve anatomy» (5) есть в поиске, а лицевой нерв с мнемоникой ywG92MSUR0o дал 258 (2.63).
+Evidence: https://youtu.be/ywG92MSUR0o, https://youtu.be/wQCuSnuonb8
 
-## 20261204-bookplume-4 · P2 · short
-**Internal Iliac Artery: Every Main Branch, 1 Mnemonic #shorts**
+## 20261205-bookplume-4 · P2 · short
+**Median Nerve Hand Muscles: LOAF, 4 Letters #shorts**
 
-Why: «iliac artery anatomy» — 7 поисковых просмотров, а артериальный формат дал лучший шорт недели (516, score 5.67).
-Evidence: https://youtu.be/85sh9AsRkw4, https://youtu.be/7v2qMx_1U_8
+Why: «hand muscles anatomy» — 8 поисковых просмотров, короткая мнемоника повторяет формулу x8wXFjA7FDc (1.97) и RsZ2fKS55y4 (2.94).
+Evidence: https://youtu.be/RsZ2fKS55y4, https://youtu.be/x8wXFjA7FDc
 
-## 20261202-bookplume-5 · P3 · long
-**Head & Neck Anatomy Mnemonics in One Video: Cranial Fossa, Orbital Fissure, Cavernous Sinus, Carotid Branches**
+## 20261205-bookplume-5 · P3 · long
+**What Happens When Your Arm Falls Asleep (Second by Second)**
 
-Why: Следующий лонг по чередованию — QUIZ; в основе сильные шорты 85sh9AsRkw4 (516) и 18XZ6zkbttg (107), а поиск даёт долгие просмотры.
-Evidence: https://youtu.be/85sh9AsRkw4, https://youtu.be/18XZ6zkbttg, https://youtu.be/wpnV9-B5KD8
+Why: Следующий лонг по чередованию — WHAT HAPPENS; лучшие лонги этого типа -_6FEoRuaew (score 2.25) и kKxA_EJWe28 (1.75).
+Evidence: https://youtu.be/-_6FEoRuaew, https://youtu.be/kKxA_EJWe28
 
 ## What works on this channel now
-- 85sh9AsRkw4 «External Carotid Artery: 8 Branches, 1 Mnemonic» — 516 (score 5.67); в Instagram та же мнемоника 9 711.
-- RsZ2fKS55y4 «7 Tarsal Bones: Tiger Cubs Need MILC» — 288 (3.16) и ywG92MSUR0o о лицевом нерве — 223 (2.45): название структуры + сама фраза-мнемоника.
-- wQCuSnuonb8 «All 12 Cranial Nerves in 60 Seconds (3D)» — 267 (2.93), удержание 113% и 3 подписчика.
+- eOOCtwtsk1w «Lumbar Plexus: 6 Nerves, 1 Mnemonic» — 553 (5.64): сплетения заходят лучше всего.
+- 85sh9AsRkw4 «External Carotid Artery: 8 Branches, 1 Mnemonic» — 527 (5.38), и «external carotid artery anatomy» есть в поиске (9).
+- RsZ2fKS55y4 «7 Tarsal Bones: Tiger Cubs Need MILC» — 288 (2.94): сама фраза-мнемоника в заголовке.
 
 ## What does not work
-- o5iY4Lomjhg (2) и e8R0HNg1lH4 (3): лонги почти не раздаются.
-- eOOCtwtsk1w «Lumbar Plexus» 36 (0.4) и 5SpFT0W_nkw «Can You Name All 9 Circle of Willis Arteries?» 59 (0.65): вопросная формула слабее; результат eOOCtwtsk1w ещё ранний.
+- 003Nr9hFpdk (64, 0.65) и Nr2BDPaFcrY (60, 0.61): заголовки «Can You Name All N…» слабее прямого названия структуры.
+- TsnL6GqgpXY (1), o5iY4Lomjhg (3), e8R0HNg1lH4 (3): лонги почти не раздаются.
 
 ## Fix
-Убрать из заголовков шортов начало «Can You Name All N…» и начинать с названия структуры.
+Больше не начинать заголовки с «Can You Name All N…» — начинать с названия структуры.

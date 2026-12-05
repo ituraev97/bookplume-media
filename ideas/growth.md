@@ -1,6 +1,5 @@
-# FIX FIRST — automatic health check of this channel (2026-12-04)
+# FIX FIRST — automatic health check of this channel (2026-12-05)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- REJECTED by the QA gate and never re-released: "Brachial Plexus in 50 Seconds: Randy Travis Drinks Cold Beer #shorts" (short): picture: real picture fills only 43% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom the footage to 9:16). Fix exactly this and re-request with a new run id before making anything new.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
@@ -250,18 +249,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,501,219 | 8 min | TALEYE (4,540 subs, 2 mo) | The Last 77 Seconds of the Florida Learjet 60 Before The Crash | Szd5g7vt8R8
-- 1,188,238 | 13 min | Food Facts (9,990 subs, 1 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 1,020,406 | 49 min | The Merciless (14,200 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
-- 599,830 | 123 min | louis's library  (48,900 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 535,424 | 21 min | The Physics Why (4,380 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
-- 478,636 | 15 min | Red Captain (1,030 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
-- 452,841 | 14 min | Longevity Decoded (6,170 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
-- 427,941 | 21 min | Earth Unseen (5,900 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 350,131 | 13 min | Unfolded (7,850 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 318,031 | 47 min | minasue way (47,600 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 275,945 | 22 min | Ivy Calloway (3,200 subs, 1 mo) | What's Left of Your Body After 7 Years in a Coffin Will SHOCK You - Funeral Director Explains! | wPgAl8borW8
-- 263,867 | 10 min | Abysses (2,350 subs, 2 mo) | Et si on tombait tout au fond de l’océan… jusqu’où tiendrait-on ? | sRA8pXBJteY
-- 242,980 | 14 min | ConChaser (38,200 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 223,478 | 12 min | Martial Road (22,900 subs, 17 mo) | The Body's Off Switch Fairbairn Taught the Commandos! | beiK4XogVvk
-- 204,463 | 77 min | Scifi Orthogonal (2,380 subs, 5 mo) | THE EXPANSE: The Complete Story of All 9 Books | tYxmX_oczHI
+- 1,191,918 | 13 min | Food Facts (10,100 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 1,021,427 | 49 min | The Merciless (14,300 subs, 11 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
+- 603,670 | 123 min | louis's library  (49,100 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 536,818 | 21 min | The Physics Why (4,390 subs, 1 mo) | What Happens to Your BLOOD When You Exercise Without Eating? | 35Mg0wW_NPo
+- 480,482 | 15 min | Red Captain (1,030 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
+- 457,620 | 14 min | Longevity Decoded (6,250 subs, 1 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 350,963 | 13 min | Unfolded (7,850 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 320,903 | 47 min | minasue way (48,000 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 270,787 | 13 min | FINAL SENSATION (325 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 251,213 | 14 min | ConChaser (38,300 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 224,120 | 127 min | Heartthrob Dramas (90,700 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
+- 209,899 | 8 min | Closed Stacks (87,100 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 206,916 | 77 min | Scifi Orthogonal (2,420 subs, 5 mo) | THE EXPANSE: The Complete Story of All 9 Books | tYxmX_oczHI
+- 203,457 | 8 min | CORPUS (3,880 subs, 3 mo) | Check Your Body: 12 Things Not Everyone Has | ez_NgEa9hEU
+- 181,208 | 28 min | Words of Jasmine (16,700 subs, 4 mo) | 5 Psychology books better than Self Help books | baEn3Vb6cRA
