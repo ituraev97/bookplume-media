@@ -233,9 +233,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 
-## Last video — measured automatically (2026-11-29)
-"Your Brain Has a Part Named After a Seahorse: Can You Find It?": FIX in the next episode:
-- served at 1080p max (1055 kbit/s) — upload the 1440p master (deliver.py)
+## Last video — measured automatically (2026-12-06)
+"Cranial Nerves Quiz: Which Nerve Works a Pulley in Your Eye?": FIX in the next episode:
+- served at 1080p max (939 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - VARIETY FIX (audit 2026-11-28): all 37 images in recent longs are Gray's Anatomy 1918 plates, 5–7 plates for 22–27 questions (one plate = 8 questions) → max 4 questions per plate, no figure used in the last 3 long videos, ≥ 30% non-Gray visuals (own SVG / templates/r3d models). The seahorse/hippocampus video (A6npycSe7yU) put its title topic at question 17 of 22 (~5:00) and not on the thumbnail → the structure named in the title comes first (≤ 60 s) and is on the thumbnail. All 4 long thumbnails = the same sunburst + red circle + "0/N?" sticker (Quiz.tsx) → rotate layouts, explainers get their own. Music: templates/long/audio_example.py and quiz/audio_quiz.py use fixed BPM/chords → tools/cinema library per episode. YouTube Shorts: 13 of 13 = the same "Can you name all N…?" template (YouTube median 66 views vs Instagram 1,815) → the mnemonic template stays mandatory on INSTAGRAM only; on YouTube max 1 of 3 daily slots per template and vary the title opener.

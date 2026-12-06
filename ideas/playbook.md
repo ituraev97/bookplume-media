@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: наши 435–550 s собирают 7–16 просмотров (медиана long — 11), данных по удержанию нет. Длинные у конкурентов — это live-разбор к экзамену (VyDvu5MPk6o, 15415 s, 18 081 просм., FMGE) и квизы в эфире — не наш формат. Поэтому оставляем 6–10 мин по формату, но меняем упаковку. Shorts 28–34 s: w0CpG1rpFek (28 s) — 227 просмотров и 197% досмотра (пересматривают по кругу), MeOTe8-GjtY (31 s) — 62.5%, 8jdDxW42bSg (34 s) — 67.3%. Ролик-трюк конкурента R1ywtpKjGYg (155 s) — 1023 просмотра.
+Shorts (основной формат, ~81% просмотров по registry): 44–49 с мнемоника — eOOCtwtsk1w 49 s (805 просм., score 7.0), qSzi4gfBEtw 45 s (596, 5.18), 85sh9AsRkw4 44 s (537, 4.67). Long: 6–10 мин — по нашим 28d-данным TsnL6GqgpXY 587 s, e8R0HNg1lH4 509 s, o5iY4Lomjhg 518 s; у конкурентов победители 343 s (g2tAzLsnWPs, 650 253) и 992 s (pQGhi36hYMQ, 233 635). Материала конкурентов по теме мало (большинство — лайв-стримы по 262–650 просмотров), выводы по длине осторожные.
 
 ## Pacing
-Short: вопрос в 0 s → мнемоника к 3–5 s → по одной букве на структуру → «Quick test» с отсчётом 3-2-1 в конце (отсюда пересмотры, 197%); long-квиз: новый вопрос каждые 3–5 s, ответ после паузы.
+Short: вопрос → мнемоника в первые 5–7 с → перечисление пунктов по одному с функцией → повтор мнемоники в конце → «Save this for your next anatomy exam» (eOOCtwtsk1w). Long: структура из заголовка в первые 60 с (registry: A6npycSe7yU поставил тему только на 17-м из 22 вопросов).
 
 ## Hooks (first 10 s)
-- Вызов «Can you name all N» и мнемоника в первой же фразе (w0CpG1rpFek, 197%). Пример: "Can you name all 12 cranial nerves? One sentence: Oh, oh, oh, to touch and feel very good velvet, ah, heaven."
-- «Простой трюк — досмотри до конца» (Auladeanatomia R1ywtpKjGYg: «there is an easy way to memorize the number of bones… stay until the end»). Пример: "There's a one-line trick to remember all 8 wrist bones. Stay to the end and test yourself."
-- Ритмичный повтор вопроса (GH Quiz: «Which country is this?» каждые 2–3 s) — для long-квиза. Пример: "Which bone is this? Three seconds. … Which bone is this?"
+- ВОПРОС-ВЫЗОВ + МНЕМОНИКА (наш лучший Short eOOCtwtsk1w): «Can you name all six nerves of the lumbar plexus? Remember this: I Get Leftovers on Fridays.» Пример: «Can you name the 8 branches of the external carotid? Say it with me: Some Anatomists Like Freaking Out Poor Medical Students.»
+- ВЫЗОВ С ЦИФРОЙ: «N structures, 1 sentence». Пример: «Four wrist bones named after a boat, a moon, a pea and a hook — can you point to them?»
+- СРАВНЕНИЕ «в чём разница» (вирусный формат g2tAzLsnWPs, 650k: два блока «A vs B»). Пример: «Vein or artery — what's the one difference every nurse gets asked on exam day?»
 
 ## Title formulas
-- Can You Name All [N] [структура]? [Name] Mnemonic — "Can You Name All 8 Wrist Bones? Carpal Bones Mnemonic" (171)
-- Did You Know These [N] [мышцы/кости]? — "Did You Know These 2 Chest Muscles?" (Med Simplified Hub, 1361). Пример: "Did You Know These 3 Rotator Cuff Tricks?"
-- Still Memorizing [X]? Use This Simple Trick — по R1ywtpKjGYg «Você ainda decora ossos? Use este truque simples!» (1023). Пример: "Still Memorizing Bones? Use This 1-Sentence Trick"
+- [Структура]: [N] [нервов/ветвей], 1 Mnemonic #shorts — «Lumbar Plexus: 6 Nerves, 1 Mnemonic».
+- [Структура] Quiz: [образ-подсказка] — «Hand Bones Quiz: 4 Wrist Bones Named After a Boat, Moon, Pea & Hook».
+- What Happens Inside Your Body When [событие] — «What Happens Inside Your Body When a Bone Breaks (Day by Day)». Альтернатива «A vs B»: «Vagina vs Vulva…» стиль (g2tAzLsnWPs): прямое «в чём разница».
 
 ## Thumbnails
-- Крупное число в жёлтом круге-бейдже («206 OSSOS», R1ywtpKjGYg) + 2 огромных белых слова («MEMORIZE FÁCIL») на тёмно-синем фоне; анатомия — одна фигура (скелет) по центру.
-- Для long-квиза: сетка из 12–20 ярких органов в неоновых рамках разных цветов + заголовок «HUMAN BODY QUIZ» жёлтым и красным с белой обводкой (GH Quiz, g9mxCyPBXp0). Максимально ярко — это и есть стиль BEAST канала.
-- Рабочий шаблон Shorts не трогать: оранжевые лучи, PD-плашка Gray's в белой карточке, красный круг со стрелкой, буквы мнемоники цветными плитками; «NAME ALL 8» белым, название — на красной плашке (w0CpG1rpFek, MeOTe8-GjtY).
+- Вопрос крупным капсом на яркой плашке в 2 цветах (у g2tAzLsnWPs: красно-белая рваная плашка + жёлтая полоса «क्या अंतर है?» на фиолетовом фоне) — у нас: «NAME ALL 6?» оранжево-белым.
+- Сравнение A vs B в двух панелях с бейджем VS и стрелками на детали + человек, указывающий пальцем (приём g2tAzLsnWPs, 650k).
+- Без лица и текста: у pQGhi36hYMQ (233k) — раскладка десятков деталей двигателя на тёмно-синем фоне: показывать много чёткой анатомии (все ветви/кости) в одном кадре, один контрастный цветной акцент (синий фильтр у двигателя).
 
 ## Avoid
-- Long формата «What Happens… (Second by Second)» (-_6FEoRuaew, kKxA_EJWe28, eXjTVdEHr_k — 9–16 просмотров): нет ни квиза, ни числа, ни экзаменного ключа. У конкурентов long — квиз или подготовка к экзамену (FMGE PYQs).
-- 3D-«путешествия» вместо мнемоники: 8jdDxW42bSg (3D) — 173 просмотра против 227 у MNEMONIC w0CpG1rpFek; формат JOURNEY 3D отменён правилом FORMAT RESTORE.
+- Plain «name all 5» квизы без мнемоники: registry фиксирует, что они стоят, а мнемоника выигрывает.
+- Одинаковая раскладка «sunburst + красный круг» на всех лонгах (4 из 4) — нужна ротация 2–3 макетов.
