@@ -188,3 +188,8 @@
 2026-12-05 | Leeuwenhoek letter 17 Sep 1683 to Royal Society: 3 days no cleaning, tartar animalcules, often cited first clear sighting of bacteria (lensonleeuwenhoek.net letter 135)
 2026-12-05 | Korotkov 1905 auscultatory method, Riva-Rocci cuff + stethoscope, report under a page in Izvestia of the Imperial Military Medical Academy (Wikipedia "Nikolai Korotkov"; PubMed 1101765)
 2026-12-05 | fovea: sharp vision ~thumbnail at arm's length, supplies over half of input to visual cortex (ScienceDaily 2017 "sharp vision eye humans primates"; visioncenter.org fovea)
+2026-12-06 | blue-light glasses probably don't reduce computer eye strain, sleep evidence unclear; Cochrane 2023 CD013244, low/very low certainty (cochrane.org/CD013244)
+2026-12-06 | Stephen Hales: horse artery + ~9 ft glass tube, blood rose ~8 ft 3 in, first recorded blood pressure measurement (RCPE heritage "Blood Pressure in the College Collections"; Columbia Surgery)
+2026-12-06 | Edward Stone 1763 letter to Royal Society: willow bark bitter like Peruvian bark, ~50 patients, agues maybe malaria/rheumatism, salicylates (PMC4360122)
+2026-12-06 | Harold Gillies 1917 Queen's Hospital Sidcup, first hospital for facial injuries, tubed pedicle flap (National Archives blog "wartime origins of plastic surgery"; National Army Museum)
+2026-12-06 | brain ~86 billion neurons + ~85 billion non-neuronal cells, not 100 billion (Azevedo et al., J Comp Neurol 2009, PubMed 19226510)
