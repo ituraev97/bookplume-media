@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-06)
+# FIX FIRST — automatic health check of this channel (2026-12-07)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -250,18 +250,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,199,389 | 13 min | Food Facts (10,300 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 1,023,081 | 49 min | The Merciless (14,400 subs, 12 mo) | Vlad the Impaler’s Most Brutal Punishments | JiD0Qtq8eaI
-- 608,416 | 123 min | louis's library  (49,500 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 484,061 | 15 min | Red Captain (1,040 subs, 1 mo) | AI Reveals What 5g of Creatine a Day REALLY Does to Your Body | JcAc4kINU9A
-- 464,035 | 14 min | Longevity Decoded (6,340 subs, 2 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
-- 378,867 | 13 min | FINAL SENSATION (437 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 352,047 | 13 min | Unfolded (7,860 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 324,635 | 47 min | minasue way (48,600 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 268,895 | 14 min | Dr. Edward Mitchell (2,040 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 260,049 | 14 min | ConChaser (38,600 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 229,519 | 127 min | Heartthrob Dramas (90,900 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
-- 220,322 | 8 min | Closed Stacks (87,300 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 211,080 | 8 min | CORPUS (4,050 subs, 3 mo) | Check Your Body: 12 Things Not Everyone Has | ez_NgEa9hEU
-- 182,549 | 28 min | Words of Jasmine (16,800 subs, 4 mo) | 5 Psychology books better than Self Help books | baEn3Vb6cRA
-- 180,349 | 44 min | A Life of Reading – Gabriela de Mendonça Gomes (18,800 subs, 7 mo) | How Did Our Standards Get This Low? | 29azyNZKXrg
+- 1,208,693 | 13 min | Food Facts (10,500 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 612,131 | 123 min | louis's library  (49,800 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 479,515 | 13 min | FINAL SENSATION (520 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 467,377 | 14 min | Longevity Decoded (6,420 subs, 2 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 448,900 | 21 min | Earth Unseen (6,700 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 353,014 | 13 min | Unfolded (7,870 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 328,415 | 47 min | minasue way (49,200 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 314,114 | 14 min | Dr. Edward Mitchell (2,380 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 307,441 | 45 min | Noxa (1,260 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
+- 268,279 | 14 min | ConChaser (38,900 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 234,904 | 127 min | Heartthrob Dramas (91,000 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
+- 230,990 | 8 min | Closed Stacks (87,500 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 219,349 | 8 min | CORPUS (4,210 subs, 3 mo) | Check Your Body: 12 Things Not Everyone Has | ez_NgEa9hEU
+- 183,643 | 28 min | Words of Jasmine (17,000 subs, 4 mo) | 5 Psychology books better than Self Help books | baEn3Vb6cRA
+- 175,519 | 40 min | Book Gallery (5,320 subs, 15 mo) | The Power of Morning Habits Book Summary in Hindi | Audiobook | Morning Routine | Book Gallery | 0eufM4ptLv4
