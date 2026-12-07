@@ -193,3 +193,8 @@
 2026-12-06 | Edward Stone 1763 letter to Royal Society: willow bark bitter like Peruvian bark, ~50 patients, agues maybe malaria/rheumatism, salicylates (PMC4360122)
 2026-12-06 | Harold Gillies 1917 Queen's Hospital Sidcup, first hospital for facial injuries, tubed pedicle flap (National Archives blog "wartime origins of plastic surgery"; National Army Museum)
 2026-12-06 | brain ~86 billion neurons + ~85 billion non-neuronal cells, not 100 billion (Azevedo et al., J Comp Neurol 2009, PubMed 19226510)
+2026-12-07 | white spots on nails: most common cause is injury to nail plate/matrix, calcium/vitamin link unproven (Cleveland Clinic "White Spots on Nails")
+2026-12-07 | Alfred Nobel prescribed nitroglycerin ("trinitrin") for angina, "irony of fate" letter (PMC5548114 "Alfred Nobel and His Prizes: From Dynamite to DNA"; nobelprize.org)
+2026-12-07 | William Withering 1785 Account of the Foxglove, old woman's secret recipe (Mother Hutton legend apocryphal), ~10 yrs testing, 156 cases (Wikipedia "William Withering"; PMC5545334)
+2026-12-07 | Alzheimer Nov 3 1906 Tübingen lecture met with silence, chair "no desire for discussion"; Auguste Deter age 51 onset, first seen Nov 26 1901 (PBS NewsHour "Dr. Alzheimer's patient")
+2026-12-07 | lungs asymmetric: right 3 lobes, left 2, cardiac notch in left upper lobe makes room for heart (Cleveland Clinic "Lungs")
