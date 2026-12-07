@@ -1,4 +1,10 @@
-# Daily static Pinterest pins — 3 a day (Book Plume)
+# STORE-WIDE PINTEREST (owner 2026-12-07) — BEATS EVERYTHING BELOW
+> - Owner: Pinterest must sell the WHOLE store, not only anatomy. Metricool anatomy pins got ~0 reach; traffic comes from product (catalog) pins.
+> - Educational anatomy static pins: **1 per day** (was 2), slot 02:17 Tashkent only; board **"Anatomy Cheat Sheets & Mnemonics"** (id 1105563477217137717, same board, renamed). The daily anatomy PRODUCT pin is no longer made by this run.
+> - Store pins come from the server (no LLM): `/opt/autoload/bookplume/store_pins.py` picks best-selling in-stock products per category board and writes `pins_queue.json`. Dec 8–20 2026 are already scheduled (3/day at 04:30, 07:30, 23:30 Tashkent) on boards BookTok & Romantasy Books (1105563477217243230), Christian Books & Bibles (…243233), Kids' Books & Picture Books (…243234), Adult Coloring Books (…243237), Anatomy & Nursing Study Guides (…243239), Libros en Español | Spanish Books (…243241), Tarot & Spiritual Books (…243243), Book Gift Ideas (…243247).
+> - Never pin explicit/adult romance covers (Pinterest limits them); products tagged no-pinterest are skipped by the script.
+
+# Daily static Pinterest pins (Book Plume) — cadence now set by the section above
 
 Owner wants 3 static 1000×1500 pins per day on Pinterest, scheduled via Metricool.
 Brand: Matcha #5C7A2F, Banana #F2D14E (fill only, never text on Paper), Forest #1F2A14, Paper #F7F6EC.
