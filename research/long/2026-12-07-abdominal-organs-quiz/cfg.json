@@ -1,0 +1,1724 @@
+{
+ "title": "Abdominal Organs Quiz: Can You Name All 24?",
+ "series": "Anatomy Quiz",
+ "count": 5,
+ "total": 24,
+ "intro": {
+  "s": 0,
+  "e": 25.83
+ },
+ "levels": [
+  {
+   "n": 1,
+   "name": "Warm-up",
+   "s": 26.4
+  },
+  {
+   "n": 2,
+   "name": "Liver and bile ducts",
+   "s": 131.79
+  },
+  {
+   "n": 3,
+   "name": "Stomach and pancreas",
+   "s": 259.59
+  },
+  {
+   "n": 4,
+   "name": "Expert",
+   "s": 376.37
+  }
+ ],
+ "items": [
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.33
+   ],
+   "pin": [
+    0.291,
+    0.3
+   ],
+   "hide": [
+    [
+     0.11,
+     0.41,
+     0.05,
+     0.03
+    ],
+    [
+     0.838,
+     0.392,
+     0.068,
+     0.023
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this organ.",
+   "options": [
+    "Liver",
+    "Spleen",
+    "Stomach",
+    "Pancreas"
+   ],
+   "a": 0,
+   "label": "Liver",
+   "ask": "Number one. Name this organ.",
+   "say": [
+    "It's the liver.",
+    "It's the largest solid organ in the abdomen, tucked under the right ribs."
+   ],
+   "n": 1,
+   "tQ": 29.34,
+   "tCount": 31.35,
+   "tReveal": 36.35,
+   "tEnd": 42.06
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.36
+   ],
+   "pin": [
+    0.55,
+    0.43
+   ],
+   "hide": [
+    [
+     0.11,
+     0.41,
+     0.05,
+     0.03
+    ],
+    [
+     0.838,
+     0.392,
+     0.068,
+     0.023
+    ]
+   ],
+   "open": [
+    1
+   ],
+   "q": "Name this organ.",
+   "options": [
+    "Stomach",
+    "Liver",
+    "Spleen",
+    "Transverse colon"
+   ],
+   "a": 0,
+   "label": "Stomach",
+   "ask": "Number two. And this organ?",
+   "say": [
+    "It's the stomach.",
+    "It sits mostly on the left side, just below the diaphragm."
+   ],
+   "n": 2,
+   "tQ": 42.05,
+   "tCount": 43.97,
+   "tReveal": 48.97,
+   "tEnd": 54.02
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.62
+   ],
+   "pin": [
+    0.437,
+    0.65
+   ],
+   "hide": [
+    [
+     0.11,
+     0.41,
+     0.05,
+     0.03
+    ],
+    [
+     0.838,
+     0.392,
+     0.068,
+     0.023
+    ],
+    [
+     0.841,
+     0.63,
+     0.121,
+     0.028
+    ]
+   ],
+   "open": [
+    2
+   ],
+   "q": "These coils fill the middle of the abdomen. What are they?",
+   "options": [
+    "Small intestine",
+    "Large intestine",
+    "Stomach",
+    "Liver"
+   ],
+   "a": 0,
+   "label": "Small intestine",
+   "ask": "Number three. These coils fill the middle of the abdomen. What are they?",
+   "say": [
+    "It's the small intestine.",
+    "Most digestion, and almost all of the absorption of nutrients, finishes here."
+   ],
+   "n": 3,
+   "tQ": 54.01,
+   "tCount": 57.84,
+   "tReveal": 62.84,
+   "tEnd": 69.43
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.7,
+    0.4,
+    0.42
+   ],
+   "pin": [
+    0.393,
+    0.415
+   ],
+   "hide": [
+    [
+     0.05,
+     0.455,
+     0.11,
+     0.027
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this small green sac.",
+   "options": [
+    "Gallbladder",
+    "Appendix",
+    "Spleen",
+    "Urinary bladder"
+   ],
+   "a": 0,
+   "label": "Gallbladder",
+   "ask": "Number four. Name this small green sac.",
+   "say": [
+    "It's the gallbladder.",
+    "It stores and concentrates the bile that the liver makes."
+   ],
+   "n": 4,
+   "tQ": 69.43,
+   "tCount": 72.06,
+   "tReveal": 77.06,
+   "tEnd": 81.95
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.5,
+    0.35,
+    0.77
+   ],
+   "pin": [
+    0.31,
+    0.775
+   ],
+   "hide": [
+    [
+     0.082,
+     0.788,
+     0.055,
+     0.024
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This pouch is where the large intestine begins. Name it.",
+   "options": [
+    "Cecum",
+    "Sigmoid colon",
+    "Duodenum",
+    "Rectum"
+   ],
+   "a": 0,
+   "label": "Cecum",
+   "ask": "Number five. This pouch is where the large intestine begins. Name it.",
+   "say": [
+    "It's the cecum.",
+    "It sits low on the right side, and the appendix hangs from it."
+   ],
+   "n": 5,
+   "tQ": 81.94,
+   "tCount": 86.34,
+   "tReveal": 91.34,
+   "tEnd": 96.4
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/abd.png",
+    "aspect": 0.8666963887650468
+   },
+   "zoom": [
+    1.5,
+    0.7,
+    0.78
+   ],
+   "pin": [
+    0.64,
+    0.78
+   ],
+   "hide": [
+    [
+     0.847,
+     0.75,
+     0.07,
+     0.035
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this part of the colon.",
+   "options": [
+    "Sigmoid colon",
+    "Transverse colon",
+    "Descending colon",
+    "Cecum"
+   ],
+   "a": 0,
+   "label": "Sigmoid colon",
+   "ask": "Number six. Name this part of the colon.",
+   "say": [
+    "It's the sigmoid colon.",
+    "Sigmoid means S-shaped, and this part leads on into the rectum."
+   ],
+   "n": 6,
+   "tQ": 96.35,
+   "tCount": 99.08,
+   "tReveal": 104.08,
+   "tEnd": 109.86
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.4,
+    0.45,
+    0.4
+   ],
+   "pin": [
+    0.41,
+    0.43
+   ],
+   "hide": [
+    [
+     0.075,
+     0.255,
+     0.085,
+     0.145
+    ],
+    [
+     0.37,
+     0.35,
+     0.09,
+     0.07
+    ],
+    [
+     0.485,
+     0.4,
+     0.085,
+     0.06
+    ],
+    [
+     0.75,
+     0.03,
+     0.12,
+     0.12
+    ],
+    [
+     0.49,
+     0.63,
+     0.1,
+     0.08
+    ]
+   ],
+   "open": [
+    1,
+    2
+   ],
+   "q": "Which lobe of the liver is this?",
+   "options": [
+    "Caudate lobe",
+    "Quadrate lobe",
+    "Left lobe",
+    "Right lobe"
+   ],
+   "a": 0,
+   "label": "Caudate lobe",
+   "ask": "Number seven. Which lobe of the liver is this?",
+   "say": [
+    "It's the caudate lobe.",
+    "Caudate means tail-like. It sits on the back of the liver, right beside the inferior vena cava."
+   ],
+   "n": 7,
+   "tQ": 135.79,
+   "tCount": 138.69,
+   "tReveal": 143.69,
+   "tEnd": 151.12
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.4,
+    0.55,
+    0.62
+   ],
+   "pin": [
+    0.55,
+    0.76
+   ],
+   "hide": [
+    [
+     0.37,
+     0.35,
+     0.09,
+     0.07
+    ],
+    [
+     0.485,
+     0.4,
+     0.085,
+     0.06
+    ],
+    [
+     0.49,
+     0.63,
+     0.1,
+     0.08
+    ]
+   ],
+   "open": [
+    2
+   ],
+   "q": "And which lobe is this?",
+   "options": [
+    "Caudate lobe",
+    "Quadrate lobe",
+    "Left lobe",
+    "Right lobe"
+   ],
+   "a": 1,
+   "label": "Quadrate lobe",
+   "ask": "Number eight. And which lobe is this?",
+   "say": [
+    "It's the quadrate lobe, the four-sided lobe.",
+    "Here's a mix-up to avoid. Caudate is the tail beside the vena cava. Quadrate is the square beside the gallbladder."
+   ],
+   "n": 8,
+   "tQ": 151.07,
+   "tCount": 153.37,
+   "tReveal": 158.37,
+   "tEnd": 168.23
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.6,
+    0.5,
+    0.3
+   ],
+   "pin": [
+    0.455,
+    0.285
+   ],
+   "hide": [
+    [
+     0.41,
+     0.24,
+     0.1,
+     0.09
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which big vein runs in a groove on the back of the liver?",
+   "options": [
+    "Inferior vena cava",
+    "Portal vein",
+    "Splenic vein",
+    "Aorta"
+   ],
+   "a": 0,
+   "label": "Inferior vena cava",
+   "ask": "Number nine. Which big vein runs in a groove on the back of the liver?",
+   "say": [
+    "It's the inferior vena cava.",
+    "It carries blood from the lower body back up to the heart."
+   ],
+   "n": 9,
+   "tQ": 168.23,
+   "tCount": 172.38,
+   "tReveal": 177.38,
+   "tEnd": 182.69
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.6,
+    0.55,
+    0.85
+   ],
+   "pin": [
+    0.495,
+    0.86
+   ],
+   "hide": [
+    [
+     0.53,
+     0.9,
+     0.17,
+     0.06
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This cord is a leftover from the fetal umbilical vein. Name it.",
+   "options": [
+    "Round ligament",
+    "Falciform ligament",
+    "Coronary ligament",
+    "Ligamentum venosum"
+   ],
+   "a": 0,
+   "label": "Round ligament",
+   "ask": "Number ten. This cord is a leftover from the fetal umbilical vein. Name it.",
+   "say": [
+    "It's the round ligament of the liver, also called the ligamentum teres.",
+    "Before birth, blood from the placenta ran through this vein."
+   ],
+   "n": 10,
+   "tQ": 182.69,
+   "tCount": 187.54,
+   "tReveal": 192.54,
+   "tEnd": 200.13
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/gb.png",
+    "aspect": 0.5128956623681126
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.8
+   ],
+   "pin": [
+    0.4,
+    0.715
+   ],
+   "hide": [
+    [
+     0.4,
+     0.615,
+     0.27,
+     0.05
+    ],
+    [
+     0.69,
+     0.7,
+     0.18,
+     0.065
+    ],
+    [
+     0.55,
+     0.915,
+     0.33,
+     0.07
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which duct joins the gallbladder to the bile duct system?",
+   "options": [
+    "Cystic duct",
+    "Hepatic duct",
+    "Pancreatic duct",
+    "Common bile duct"
+   ],
+   "a": 0,
+   "label": "Cystic duct",
+   "ask": "Number eleven. Which duct joins the gallbladder to the bile duct system?",
+   "say": [
+    "It's the cystic duct.",
+    "Inside, it has a spiral fold, which you can see on this plate."
+   ],
+   "n": 11,
+   "tQ": 200.15,
+   "tCount": 204.42,
+   "tReveal": 209.42,
+   "tEnd": 214.91
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/gb.png",
+    "aspect": 0.5128956623681126
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.8
+   ],
+   "pin": [
+    0.46,
+    0.88
+   ],
+   "hide": [
+    [
+     0.4,
+     0.615,
+     0.27,
+     0.05
+    ],
+    [
+     0.69,
+     0.7,
+     0.18,
+     0.065
+    ],
+    [
+     0.55,
+     0.915,
+     0.33,
+     0.07
+    ]
+   ],
+   "open": [
+    2
+   ],
+   "q": "Which duct forms where the cystic duct meets the hepatic duct?",
+   "options": [
+    "Common bile duct",
+    "Cystic duct",
+    "Pancreatic duct",
+    "Right hepatic duct"
+   ],
+   "a": 0,
+   "label": "Common bile duct",
+   "ask": "Number twelve. Which duct forms where the cystic duct meets the hepatic duct?",
+   "say": [
+    "It's the common bile duct.",
+    "It carries bile down toward the duodenum."
+   ],
+   "n": 12,
+   "tQ": 214.88,
+   "tCount": 219.44,
+   "tReveal": 224.44,
+   "tEnd": 228.94
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/stom.png",
+    "aspect": 1.338235294117647
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "pin": [
+    0.8,
+    0.115
+   ],
+   "hide": [
+    [
+     0.72,
+     0.07,
+     0.145,
+     0.06
+    ],
+    [
+     0.69,
+     0.31,
+     0.14,
+     0.07
+    ],
+    [
+     0.19,
+     0.15,
+     0.32,
+     0.05
+    ],
+    [
+     0.03,
+     0.58,
+     0.27,
+     0.1
+    ],
+    [
+     0.03,
+     0.69,
+     0.27,
+     0.07
+    ],
+    [
+     0.26,
+     0.92,
+     0.2,
+     0.06
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this dome at the top of the stomach.",
+   "options": [
+    "Fundus",
+    "Body",
+    "Pylorus",
+    "Cardia"
+   ],
+   "a": 0,
+   "label": "Fundus",
+   "ask": "Number thirteen. Name this dome at the top of the stomach.",
+   "say": [
+    "It's the fundus.",
+    "It's the rounded top of the stomach, above the point where the esophagus joins."
+   ],
+   "n": 13,
+   "tQ": 263.24,
+   "tCount": 266.73,
+   "tReveal": 271.73,
+   "tEnd": 277.72
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/stom.png",
+    "aspect": 1.338235294117647
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "pin": [
+    0.585,
+    0.27
+   ],
+   "hide": [
+    [
+     0.72,
+     0.07,
+     0.145,
+     0.06
+    ],
+    [
+     0.505,
+     0.22,
+     0.085,
+     0.36
+    ],
+    [
+     0.895,
+     0.37,
+     0.06,
+     0.21
+    ],
+    [
+     0.795,
+     0.6,
+     0.09,
+     0.15
+    ],
+    [
+     0.03,
+     0.58,
+     0.27,
+     0.1
+    ],
+    [
+     0.03,
+     0.69,
+     0.27,
+     0.07
+    ],
+    [
+     0.26,
+     0.92,
+     0.2,
+     0.06
+    ]
+   ],
+   "open": [
+    1
+   ],
+   "q": "Which edge of the stomach is this short, inner curve?",
+   "options": [
+    "Lesser curvature",
+    "Greater curvature",
+    "Fundus",
+    "Pylorus"
+   ],
+   "a": 0,
+   "label": "Lesser curvature",
+   "ask": "Number fourteen. Which edge of the stomach is this short, inner curve?",
+   "say": [
+    "It's the lesser curvature.",
+    "The greater curvature is the long outer edge. The lesser omentum hangs from the lesser curvature."
+   ],
+   "n": 14,
+   "tQ": 277.71,
+   "tCount": 281.59,
+   "tReveal": 286.59,
+   "tEnd": 294.16
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/stom.png",
+    "aspect": 1.338235294117647
+   },
+   "zoom": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "pin": [
+    0.47,
+    0.76
+   ],
+   "hide": [
+    [
+     0.72,
+     0.07,
+     0.145,
+     0.06
+    ],
+    [
+     0.69,
+     0.31,
+     0.14,
+     0.07
+    ],
+    [
+     0.19,
+     0.15,
+     0.32,
+     0.05
+    ],
+    [
+     0.03,
+     0.58,
+     0.27,
+     0.1
+    ],
+    [
+     0.03,
+     0.69,
+     0.27,
+     0.07
+    ],
+    [
+     0.26,
+     0.92,
+     0.2,
+     0.06
+    ]
+   ],
+   "open": [
+    3,
+    4,
+    5
+   ],
+   "q": "This narrow end of the stomach leads into the duodenum. Name it.",
+   "options": [
+    "Pyloric part",
+    "Fundus",
+    "Body",
+    "Cardia"
+   ],
+   "a": 0,
+   "label": "Pyloric part",
+   "ask": "Number fifteen. This narrow end of the stomach leads into the duodenum. Name it.",
+   "say": [
+    "It's the pyloric part, the pylorus.",
+    "A ring of muscle, the pyloric sphincter, controls the exit."
+   ],
+   "n": 15,
+   "tQ": 294.16,
+   "tCount": 299.0,
+   "tReveal": 304.0,
+   "tEnd": 309.9
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/panc.png",
+    "aspect": 1.416923076923077
+   },
+   "zoom": [
+    1.3,
+    0.55,
+    0.5
+   ],
+   "pin": [
+    0.56,
+    0.505
+   ],
+   "hide": [
+    [
+     0.72,
+     0.255,
+     0.11,
+     0.105
+    ],
+    [
+     0.49,
+     0.455,
+     0.16,
+     0.07
+    ],
+    [
+     0.33,
+     0.6,
+     0.13,
+     0.2
+    ]
+   ],
+   "open": [
+    1
+   ],
+   "q": "Name this organ lying behind the stomach.",
+   "options": [
+    "Pancreas",
+    "Spleen",
+    "Duodenum",
+    "Liver"
+   ],
+   "a": 0,
+   "label": "Pancreas",
+   "ask": "Number sixteen. Name this organ lying behind the stomach.",
+   "say": [
+    "It's the pancreas.",
+    "Its head sits inside the curve of the duodenum, and its tail reaches toward the spleen."
+   ],
+   "n": 16,
+   "tQ": 309.89,
+   "tCount": 313.46,
+   "tReveal": 318.46,
+   "tEnd": 325.06
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/panc.png",
+    "aspect": 1.416923076923077
+   },
+   "zoom": [
+    1.3,
+    0.38,
+    0.68
+   ],
+   "pin": [
+    0.335,
+    0.66
+   ],
+   "hide": [
+    [
+     0.33,
+     0.6,
+     0.13,
+     0.2
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which part of the small intestine wraps around the head of the pancreas?",
+   "options": [
+    "Duodenum",
+    "Jejunum",
+    "Ileum",
+    "Cecum"
+   ],
+   "a": 0,
+   "label": "Duodenum",
+   "ask": "Number seventeen. Which part of the small intestine wraps around the head of the pancreas?",
+   "say": [
+    "It's the duodenum.",
+    "It's the first and shortest part of the small intestine, and it's C-shaped."
+   ],
+   "n": 17,
+   "tQ": 325.02,
+   "tCount": 330.11,
+   "tReveal": 335.11,
+   "tEnd": 340.98
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/panc.png",
+    "aspect": 1.416923076923077
+   },
+   "zoom": [
+    1.3,
+    0.78,
+    0.35
+   ],
+   "pin": [
+    0.86,
+    0.38
+   ],
+   "hide": [
+    [
+     0.72,
+     0.255,
+     0.11,
+     0.105
+    ],
+    [
+     0.655,
+     0.37,
+     0.07,
+     0.08
+    ],
+    [
+     0.635,
+     0.6,
+     0.07,
+     0.18
+    ],
+    [
+     0.49,
+     0.455,
+     0.16,
+     0.07
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this organ at the upper left, behind the stomach.",
+   "options": [
+    "Spleen",
+    "Left kidney",
+    "Pancreas",
+    "Stomach"
+   ],
+   "a": 0,
+   "label": "Spleen",
+   "ask": "Number eighteen. Name this organ at the upper left, behind the stomach.",
+   "say": [
+    "It's the spleen.",
+    "It filters the blood, and it rests against the left kidney."
+   ],
+   "n": 18,
+   "tQ": 340.93,
+   "tCount": 345.08,
+   "tReveal": 350.08,
+   "tEnd": 355.0
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.4,
+    0.72,
+    0.38
+   ],
+   "pin": [
+    0.72,
+    0.34
+   ],
+   "hide": [
+    [
+     0.66,
+     0.3,
+     0.14,
+     0.08
+    ],
+    [
+     0.63,
+     0.69,
+     0.09,
+     0.08
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which organ leaves this dent on the underside of the right lobe?",
+   "options": [
+    "Right kidney",
+    "Stomach",
+    "Spleen",
+    "Gallbladder"
+   ],
+   "a": 0,
+   "label": "Right kidney",
+   "ask": "Number nineteen. Which organ leaves this dent on the underside of the right lobe?",
+   "say": [
+    "It's the right kidney.",
+    "This is called the renal impression. Organs leave impressions on the liver where they rest against it."
+   ],
+   "n": 19,
+   "tQ": 379.34,
+   "tCount": 384.09,
+   "tReveal": 389.09,
+   "tEnd": 396.26
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.4,
+    0.25,
+    0.48
+   ],
+   "pin": [
+    0.22,
+    0.52
+   ],
+   "hide": [
+    [
+     0.16,
+     0.4,
+     0.13,
+     0.1
+    ],
+    [
+     0.66,
+     0.3,
+     0.14,
+     0.08
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which organ rests against this hollow on the left lobe?",
+   "options": [
+    "Stomach",
+    "Spleen",
+    "Right kidney",
+    "Transverse colon"
+   ],
+   "a": 0,
+   "label": "Stomach",
+   "ask": "Number twenty. Which organ rests against this hollow on the left lobe?",
+   "say": [
+    "It's the stomach.",
+    "This is the gastric impression. Gastric means stomach."
+   ],
+   "n": 20,
+   "tQ": 396.26,
+   "tCount": 400.41,
+   "tReveal": 405.41,
+   "tEnd": 410.21
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "zoom": [
+    1.4,
+    0.85,
+    0.6
+   ],
+   "pin": [
+    0.87,
+    0.62
+   ],
+   "hide": [
+    [
+     0.66,
+     0.3,
+     0.14,
+     0.08
+    ],
+    [
+     0.6,
+     0.4,
+     0.11,
+     0.15
+    ],
+    [
+     0.81,
+     0.55,
+     0.13,
+     0.08
+    ]
+   ],
+   "open": [
+    2
+   ],
+   "q": "Which organ makes this impression at the right edge of the liver?",
+   "options": [
+    "Colon",
+    "Stomach",
+    "Duodenum",
+    "Right kidney"
+   ],
+   "a": 0,
+   "label": "Colon",
+   "ask": "Number twenty one. Which organ makes this impression at the right edge of the liver?",
+   "say": [
+    "It's the colon.",
+    "This is the colic impression, made by the bend of the large intestine under the liver."
+   ],
+   "n": 21,
+   "tQ": 410.17,
+   "tCount": 414.71,
+   "tReveal": 419.71,
+   "tEnd": 426.15
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/cec.png",
+    "aspect": 1.741398446170921
+   },
+   "zoom": [
+    1.3,
+    0.45,
+    0.6
+   ],
+   "pin": [
+    0.43,
+    0.6
+   ],
+   "hide": [
+    [
+     0.37,
+     0.167,
+     0.14,
+     0.093
+    ],
+    [
+     0.4,
+     0.75,
+     0.1,
+     0.065
+    ],
+    [
+     0.74,
+     0.43,
+     0.08,
+     0.145
+    ],
+    [
+     0.69,
+     0.78,
+     0.24,
+     0.12
+    ]
+   ],
+   "open": [
+    3
+   ],
+   "q": "A probe lies inside this tiny tube. What is it?",
+   "options": [
+    "Vermiform appendix",
+    "Ileum",
+    "Ascending colon",
+    "Cecum"
+   ],
+   "a": 0,
+   "label": "Vermiform appendix",
+   "ask": "Number twenty two. A probe lies inside this tiny tube. What is it?",
+   "say": [
+    "It's the vermiform appendix.",
+    "Vermiform means worm-shaped. It hangs from the cecum."
+   ],
+   "n": 22,
+   "tQ": 426.15,
+   "tCount": 430.4,
+   "tReveal": 435.4,
+   "tEnd": 440.9
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/cec.png",
+    "aspect": 1.741398446170921
+   },
+   "zoom": [
+    1.3,
+    0.4,
+    0.4
+   ],
+   "pin": [
+    0.47,
+    0.386
+   ],
+   "hide": [
+    [
+     0.055,
+     0.23,
+     0.185,
+     0.11
+    ],
+    [
+     0.02,
+     0.365,
+     0.215,
+     0.052
+    ],
+    [
+     0.05,
+     0.54,
+     0.185,
+     0.13
+    ]
+   ],
+   "open": [
+    0,
+    1,
+    2
+   ],
+   "q": "What valve sits where the ileum opens into the cecum?",
+   "options": [
+    "Ileocecal valve",
+    "Pyloric sphincter",
+    "Sphincter of Oddi",
+    "Anal sphincter"
+   ],
+   "a": 0,
+   "label": "Ileocecal valve",
+   "ask": "Number twenty three. What valve sits where the ileum opens into the cecum?",
+   "say": [
+    "It's the ileocecal valve.",
+    "It marks the border between the small intestine and the large intestine."
+   ],
+   "n": 23,
+   "tQ": 440.84,
+   "tCount": 445.13,
+   "tReveal": 450.13,
+   "tEnd": 456.3
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/kid.png",
+    "aspect": 1.4930619796484736
+   },
+   "zoom": [
+    1.0,
+    0.15,
+    0.45
+   ],
+   "pin": [
+    0.11,
+    0.52
+   ],
+   "hide": [
+    [
+     0.065,
+     0.28,
+     0.105,
+     0.32
+    ],
+    [
+     0.62,
+     0.1,
+     0.12,
+     0.16
+    ],
+    [
+     0.74,
+     0.08,
+     0.14,
+     0.33
+    ],
+    [
+     0.765,
+     0.26,
+     0.045,
+     0.16
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "On this map of the right kidney, which organ rests on the hepatic area?",
+   "options": [
+    "Liver",
+    "Spleen",
+    "Stomach",
+    "Pancreas"
+   ],
+   "a": 0,
+   "label": "Liver",
+   "ask": "Number twenty four. Last one. On this map of the right kidney, which organ rests on the hepatic area?",
+   "say": [
+    "It's the liver.",
+    "Hepatic means liver. The duodenum and the colon touch the same kidney too."
+   ],
+   "n": 24,
+   "tQ": 456.27,
+   "tCount": 462.47,
+   "tReveal": 467.47,
+   "tEnd": 473.38
+  }
+ ],
+ "mnemos": [
+  {
+   "kicker": "MEMORY TRICK \u00b7 NAME ALL 9",
+   "title": "SAD PUCKER, part 1",
+   "plate": {
+    "src": "plates/panc.png",
+    "aspect": 1.416923076923077
+   },
+   "line": "SAD PUCKER: S A D P",
+   "rows": [
+    {
+     "tag": "S",
+     "name": "Suprarenal glands",
+     "cue": "S \u00b7 the adrenal glands",
+     "pin": [
+      0.345,
+      0.375
+     ],
+     "dir": "r",
+     "off": [
+      -30,
+      -60
+     ],
+     "t": 117.9
+    },
+    {
+     "tag": "A",
+     "name": "Aorta and IVC",
+     "cue": "A \u00b7 the big vessels",
+     "pin": [
+      0.52,
+      0.92
+     ],
+     "dir": "l",
+     "off": [
+      -60,
+      -40
+     ],
+     "t": 119.62
+    },
+    {
+     "tag": "D",
+     "name": "Duodenum",
+     "cue": "D \u00b7 all but the first part",
+     "pin": [
+      0.335,
+      0.66
+     ],
+     "dir": "l",
+     "off": [
+      -40,
+      10
+     ],
+     "t": 122.45
+    },
+    {
+     "tag": "P",
+     "name": "Pancreas",
+     "cue": "P \u00b7 all but the tail",
+     "pin": [
+      0.56,
+      0.505
+     ],
+     "dir": "r",
+     "off": [
+      50,
+      -40
+     ],
+     "t": 124.98
+    }
+   ],
+   "s": 109.76,
+   "lineT": 127.19,
+   "e": 131.56
+  },
+  {
+   "kicker": "MEMORY TRICK \u00b7 NAME ALL 4",
+   "title": "Porta hepatis: DAVE",
+   "plate": {
+    "src": "plates/liver.png",
+    "aspect": 1.4650432050274942
+   },
+   "line": "DAVE: Ducts \u00b7 Arteries \u00b7 Vein \u00b7 Epiploic foramen",
+   "rows": [
+    {
+     "tag": "D",
+     "name": "Ducts",
+     "cue": "D \u00b7 hepatic ducts, in front",
+     "pin": [
+      0.595,
+      0.53
+     ],
+     "dir": "r",
+     "off": [
+      80,
+      70
+     ],
+     "t": 235.58
+    },
+    {
+     "tag": "A",
+     "name": "Arteries",
+     "cue": "A \u00b7 hepatic arteries, in the middle",
+     "pin": [
+      0.465,
+      0.55
+     ],
+     "dir": "l",
+     "off": [
+      -120,
+      70
+     ],
+     "t": 237.8
+    },
+    {
+     "tag": "V",
+     "name": "Vein",
+     "cue": "V \u00b7 the portal vein, behind",
+     "pin": [
+      0.495,
+      0.482
+     ],
+     "dir": "l",
+     "off": [
+      -130,
+      -90
+     ],
+     "t": 240.07
+    },
+    {
+     "tag": "E",
+     "name": "Epiploic foramen",
+     "cue": "E \u00b7 the gap just behind",
+     "pin": [
+      0.52,
+      0.425
+     ],
+     "dir": "l",
+     "off": [
+      -60,
+      -130
+     ],
+     "t": 242.19
+    }
+   ],
+   "s": 228.86,
+   "lineT": 244.82,
+   "e": 249.34
+  },
+  {
+   "kicker": "MEMORY TRICK \u00b7 NAME ALL 9",
+   "title": "SAD PUCKER, part 2",
+   "plate": {
+    "src": "plates/panc.png",
+    "aspect": 1.416923076923077
+   },
+   "line": "SAD PUCKER: U C K E R",
+   "rows": [
+    {
+     "tag": "U",
+     "name": "Ureters",
+     "cue": "U \u00b7 from kidney to bladder",
+     "pin": [
+      0.4,
+      0.9
+     ],
+     "dir": "l",
+     "off": [
+      -70,
+      -110
+     ],
+     "t": 359.03
+    },
+    {
+     "tag": "C",
+     "name": "Colon",
+     "cue": "C \u00b7 ascending and descending",
+     "pin": [
+      0.83,
+      0.83
+     ],
+     "dir": "l",
+     "off": [
+      -60,
+      -70
+     ],
+     "t": 360.46
+    },
+    {
+     "tag": "K",
+     "name": "Kidneys",
+     "cue": "K \u00b7 both of them",
+     "pin": [
+      0.3,
+      0.6
+     ],
+     "dir": "l",
+     "off": [
+      -60,
+      30
+     ],
+     "t": 364.13
+    },
+    {
+     "tag": "E",
+     "name": "Esophagus",
+     "cue": "E \u00b7 partly",
+     "pin": [
+      0.535,
+      0.22
+     ],
+     "dir": "r",
+     "off": [
+      70,
+      -30
+     ],
+     "t": 365.49
+    },
+    {
+     "tag": "R",
+     "name": "Rectum",
+     "cue": "R \u00b7 below this picture",
+     "pin": [
+      0.52,
+      0.985
+     ],
+     "dir": "l",
+     "off": [
+      -60,
+      -30
+     ],
+     "t": 367.83
+    }
+   ],
+   "s": 354.93,
+   "lineT": 371.28,
+   "e": 376.12
+  }
+ ],
+ "cta": {
+  "s": 249.24,
+  "e": 259.02
+ },
+ "outro": {
+  "s": 473.81,
+  "e": 494.63
+ },
+ "hook": [
+  {
+   "t": 5.68,
+   "a": "CAUDATE",
+   "b": "tail"
+  },
+  {
+   "t": 7.68,
+   "a": "QUADRATE",
+   "b": "square"
+  },
+  {
+   "t": 10.68,
+   "a": "VERMIFORM",
+   "b": "worm"
+  }
+ ],
+ "rulesT": 11.5,
+ "next": "What happens in your body when you get the hiccups, second by second",
+ "bands": [
+  [
+   "0\u20138",
+   "Keep practising"
+  ],
+  [
+   "9\u201315",
+   "Solid"
+  ],
+  [
+   "16\u201323",
+   "Strong"
+  ],
+  [
+   "24/24",
+   "Organ pro"
+  ]
+ ],
+ "thumb": {
+  "big": "TAIL? SQUARE?",
+  "sub": "ABDOMINAL ORGANS QUIZ",
+  "q": 8,
+  "zoom": 1.0,
+  "hl": 0,
+  "bg": "yellow"
+ },
+ "rules": [
+  "5 seconds each",
+  "Keep score",
+  "It gets harder"
+ ],
+ "end": 494.63,
+ "introImg": "plates/intro.png"
+}

@@ -1,0 +1,44 @@
+{
+  "liver.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1185",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1086: Inferior surface of the liver (recoloured color)"
+  },
+  "panc.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1195",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1098: The duodenum and pancreas (recoloured color)"
+  },
+  "kid.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1213",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1122: The anterior surfaces of the kidneys, showing the areas of contact of neighboring viscera (recoloured color)"
+  },
+  "abd.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1313",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1224: Topography of thoracic and abdominal viscera (recoloured color)"
+  },
+  "gb.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1192",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1095: The gall-bladder and bile ducts laid open (recoloured color)"
+  },
+  "stom.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1158",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1046: Outline of stomach, showing its anatomical landmarks (recoloured color)"
+  },
+  "cec.png": {
+    "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n1175",
+    "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+    "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+    "content": "FIG. 1075: Interior of the cecum and lower end of ascending colon, sliowing colic valve (recoloured color)"
+  }
+}
