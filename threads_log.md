@@ -198,3 +198,8 @@
 2026-12-07 | William Withering 1785 Account of the Foxglove, old woman's secret recipe (Mother Hutton legend apocryphal), ~10 yrs testing, 156 cases (Wikipedia "William Withering"; PMC5545334)
 2026-12-07 | Alzheimer Nov 3 1906 Tübingen lecture met with silence, chair "no desire for discussion"; Auguste Deter age 51 onset, first seen Nov 26 1901 (PBS NewsHour "Dr. Alzheimer's patient")
 2026-12-07 | lungs asymmetric: right 3 lobes, left 2, cardiac notch in left upper lobe makes room for heart (Cleveland Clinic "Lungs")
+2026-12-08 | plucking one gray hair doesn't make two grow back, one follicle one hair, aggressive plucking can damage follicle (NBC News "Myth, busted", Schueller)
+2026-12-08 | Koller 1884 cocaine local anesthesia of the eye, tested on animals then himself; Brettauer read paper at Heidelberg Sept 15 1884, Koller absent (LITFL; AAO biography)
+2026-12-08 | Scutari Feb 1855 ~42.7% of sick cases died; Sanitary Commission works, mortality halved in 3 weeks per Nightingale (Univ. Guelph, Nightingale statistics and the Crimean War)
+2026-12-08 | Holmes Feb 13 1843 Boston, contagiousness of puerperal fever, "not a misfortune but a crime", mocked by Meigs/Hodge (PMC2675443)
+2026-12-08 | stomach growling (borborygmi) mostly intestinal peristalsis, poor hunger signal (Harvard Health)
