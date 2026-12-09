@@ -203,3 +203,8 @@
 2026-12-08 | Scutari Feb 1855 ~42.7% of sick cases died; Sanitary Commission works, mortality halved in 3 weeks per Nightingale (Univ. Guelph, Nightingale statistics and the Crimean War)
 2026-12-08 | Holmes Feb 13 1843 Boston, contagiousness of puerperal fever, "not a misfortune but a crime", mocked by Meigs/Hodge (PMC2675443)
 2026-12-08 | stomach growling (borborygmi) mostly intestinal peristalsis, poor hunger signal (Harvard Health)
+2026-12-09 | butter on burns: NHS says no creams/oils/butter, cool running water 20 min within 3 h (NHS "Burns and scalds treatment")
+2026-12-09 | Samuel Pepys 26 Mar 1658 lithotomy by Thomas Hollier, no anesthesia, bound to table, 35-day recovery, yearly celebration, stone kept in case (Worshipful Company of Barbers; PMC5194385)
+2026-12-09 | Philip Verheyen 1670s leg amputated, preserved in brandy+black pepper, later dissected for phantom limb study, credited with "Chorda Achillis" in Corporis Humani Anatomia 1693 (Wikipedia/Bionity; Pitt HSLS)
+2026-12-09 | Charles Babbage 1847 ophthalmoscope design shown to Thomas Wharton Jones, unimpressed; Helmholtz described similar device a few years later (AAO "The Man Who Almost Invented the Ophthalmoscope")
+2026-12-09 | basal tears keep cornea lubricated, reflex and emotional tears, drain via tear ducts to back of nose (Cleveland Clinic "Tears")
