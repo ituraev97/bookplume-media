@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-07)
+# FIX FIRST — automatic health check of this channel (2026-12-09)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -250,18 +250,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,208,693 | 13 min | Food Facts (10,500 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 612,131 | 123 min | louis's library  (49,800 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 479,515 | 13 min | FINAL SENSATION (520 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 467,377 | 14 min | Longevity Decoded (6,420 subs, 2 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
-- 448,900 | 21 min | Earth Unseen (6,700 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 353,014 | 13 min | Unfolded (7,870 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 328,415 | 47 min | minasue way (49,200 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 314,114 | 14 min | Dr. Edward Mitchell (2,380 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 307,441 | 45 min | Noxa (1,260 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
-- 268,279 | 14 min | ConChaser (38,900 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 234,904 | 127 min | Heartthrob Dramas (91,000 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
-- 230,990 | 8 min | Closed Stacks (87,500 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 219,349 | 8 min | CORPUS (4,210 subs, 3 mo) | Check Your Body: 12 Things Not Everyone Has | ez_NgEa9hEU
-- 183,643 | 28 min | Words of Jasmine (17,000 subs, 4 mo) | 5 Psychology books better than Self Help books | baEn3Vb6cRA
-- 175,519 | 40 min | Book Gallery (5,320 subs, 15 mo) | The Power of Morning Habits Book Summary in Hindi | Audiobook | Morning Routine | Book Gallery | 0eufM4ptLv4
+- 1,234,543 | 13 min | Food Facts (10,700 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 620,368 | 123 min | louis's library  (50,600 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 581,401 | 13 min | FINAL SENSATION (615 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 470,300 | 14 min | Longevity Decoded (6,490 subs, 2 mo) | What Happens to Your Body If You Plank Only 1 Minute a Day | 4Fv9UN0RnOg
+- 454,574 | 21 min | Earth Unseen (6,980 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 420,425 | 29 min | Raymond Whitaker (61,300 subs, 5 mo) | Funeral Director Explains 9 Things Done to Aaliyah's Body After the Overloaded Plane Crash | JkuZBCRUaOE
+- 382,066 | 14 min | Dr. Edward Mitchell (2,980 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 377,289 | 24 min | Derek Discovery (2,590 subs, 2 mo) | 20 Most Unusual Longest Body Parts In The World | 0pkFYvuCJZo
+- 368,474 | 28 min | The Ben Azadi Show (3,700 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 368,419 | 45 min | Noxa (1,450 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
+- 356,426 | 13 min | Unfolded (7,880 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 337,156 | 47 min | minasue way (50,700 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
+- 282,997 | 14 min | ConChaser (39,400 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 277,436 | 19 min | Amazing Discoveries Top US (1,480 subs, 5 mo) | The Most Mysterious Tribes on Earth With the World's STRANGEST Bodies | 4K Travel Documentary | 1Ki_vP2DlxY
+- 276,836 | 17 min | Len Pocock (6,820 subs, 1 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
