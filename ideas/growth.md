@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-10)
+# FIX FIRST — automatic health check of this channel (2026-12-11)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -99,6 +99,12 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    background in single sentences later, when the viewer needs it. Best of ours: REEL 41 "The Tide That Failed" keeps 51% to the END
    because it stays in the scene. Length: 10–20 min by default; go longer only for a topic from the PROVEN list (item 9 "hits are longer"
    is about strong topics, our own 30-minute list videos end at 6–15%).
+12. THREE-ELEMENT THUMBNAIL (owner 2026-12-11, from a creator breakdown of MrBeast-style thumbnails): a viewer gives a thumbnail a fraction of a second
+   while scrolling, so it may contain AT MOST THREE elements, each big and separate: e.g. (1) one person/face or one main object, (2) one second object
+   or place that creates the contrast, (3) one short text or number (max 3 words) — or a third object instead of text. Nothing else: no extra logos,
+   badges, source labels, small captions, collages, second text line, busy background. Before producing, name the 3 elements in one line in the
+   packaging notes ("1: MBS face, 2: empty desert line, 3: STILL NOT BUILT"); if you need a fourth, remove one. Test: shrink to 160 px wide — all
+   three must still be readable and the topic clear without the title. This rule comes on top of item 8 (bright, real detail) and does not replace it.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).

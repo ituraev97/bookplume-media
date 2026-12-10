@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 47 848 просм. и 229 подписчиков; 81% просмотров дают мнемонические Shorts (медиана 166), а лонги медианой 4.5 просм. не работают (O04hUGPnQTw 2, g4gFPpm80Vc 0).
 
