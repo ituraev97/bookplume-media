@@ -105,6 +105,17 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
    badges, source labels, small captions, collages, second text line, busy background. Before producing, name the 3 elements in one line in the
    packaging notes ("1: MBS face, 2: empty desert line, 3: STILL NOT BUILT"); if you need a fourth, remove one. Test: shrink to 160 px wide — all
    three must still be readable and the topic clear without the title. This rule comes on top of item 8 (bright, real detail) and does not replace it.
+13. THE TITLE MUST ANSWER "WHAT NEW WILL I GET?" (owner 2026-12-11, from a creator breakdown: BBC with 200x more subscribers got 200k on
+   "Chernobyl: how the catastrophe happened", a small channel got 1M+ on the same topic with a title promising something the viewer does not know yet;
+   a famous blogger got 74k/year on "How to change your life through discipline", a no-name got 690k in 3 months by promising a concrete result + a method).
+   Packaging beats subscribers. So: a neutral description of the topic ("X: how it happened", "How to do Y", "The story of Z") is NOT a title.
+   Every title carries (a) the known name/topic AND (b) a specific promise of something new for THIS viewer: an unknown fact, a concrete result for
+   them, a number, a time span, a method, a contradiction ("... Was Due in 2025. Here is What is There Now"). Ask of every draft: "why would I click
+   if I already know this topic?" — if there is no answer in the title, rewrite it. Same for the thumbnail: a calm person at a desk = "this will be
+   boring"; show the stake.
+   Limits: the promise must be TRUE and paid off in the first 60 s (PROMISE RULE) — no invented secrets. Item 9 still holds: the bare words
+   secret / hidden / truth / history / documentary measured as flop words on our channels, so make the intrigue from the concrete fact itself
+   (who, what number, how long, what changed), not from those words.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
