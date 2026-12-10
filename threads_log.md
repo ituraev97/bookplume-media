@@ -208,3 +208,8 @@
 2026-12-09 | Philip Verheyen 1670s leg amputated, preserved in brandy+black pepper, later dissected for phantom limb study, credited with "Chorda Achillis" in Corporis Humani Anatomia 1693 (Wikipedia/Bionity; Pitt HSLS)
 2026-12-09 | Charles Babbage 1847 ophthalmoscope design shown to Thomas Wharton Jones, unimpressed; Helmholtz described similar device a few years later (AAO "The Man Who Almost Invented the Ophthalmoscope")
 2026-12-09 | basal tears keep cornea lubricated, reflex and emotional tears, drain via tear ducts to back of nose (Cleveland Clinic "Tears")
+2026-12-10 | glasses don't make eyes weaker/dependent: prescription changes with age, blur feels worse after brain adapts, wrong prescription causes strain (Cleveland Clinic "Do Glasses Make Your Eyes Worse?")
+2026-12-10 | Ehrlich/Hata 1909 compound #606 retested on syphilis, cures in animals, Salvarsan 1910; hundreds of compounds tested, count varies by source (PBS "A Science Odyssey" Salvarsan; Science History Institute)
+2026-12-10 | Tagliacozzi 1597 De Curtorum Chirurgia per Insitionem (Venice), nose rebuilt from arm flap, arm splinted to face weeks; exhumation story unsourced, not used (Menard, PRS Global Open 2019, PMC6382240)
+2026-12-10 | 1700s tooth transplants: teeth from poor donors (often children) to wealthy patients, Hunter described method 1771, loosened, infection risk (Royal College of Surgeons "Transplanting of Teeth")
+2026-12-10 | otoacoustic emissions: cochlea produces sound recordable in ear canal, Kemp 1978, used in newborn hearing screening (StatPearls "Otoacoustic Emissions"; PMC2796234)
