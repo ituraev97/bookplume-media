@@ -1,46 +1,45 @@
 # Ideas for today — 2026-12-11
 
-Written automatically by the analytics dashboard. Verdict: 47 848 просм. и 229 подписчиков; 81% просмотров дают мнемонические Shorts (медиана 166), а лонги медианой 4.5 просм. не работают (O04hUGPnQTw 2, g4gFPpm80Vc 0).
+Written automatically by the analytics dashboard. Verdict: Shorts-мнемоники стабильно дают 620–870 просм. (score 3.9–5.5, лучший eOOCtwtsk1w Lumbar Plexus — 869), а оба новых лонга почти без просмотров: O04hUGPnQTw — 2, g4gFPpm80Vc — 0 (медиана лонгов 4.5).
 
-## 20261207-bookplume-2 · P1 · short
-**Sacral Plexus: Every Main Nerve, 1 Mnemonic #shorts**
+## 20261211-bookplume-1 · P1 · short
+**Carpal Bones: 8 Bones, 1 Mnemonic #shorts**
 
-Why: Сплетения — лучший паттерн: eOOCtwtsk1w «Lumbar Plexus» score 5.23 (869 просм.); крестцовое сплетение — логичное продолжение.
-Evidence: https://youtu.be/eOOCtwtsk1w
+Why: Конкурент Dr.G Bhanu Prakash набрал 3 421 просм. на «Carpal Bones Anatomy | Mnemonics» (≤10 дн.); наш паттерн «N структур, 1 мнемоника» — 4–5.5× медианы.
+Evidence: https://youtu.be/UHeLg4OxtgQ, https://youtu.be/eOOCtwtsk1w
 
-## 20261210-bookplume-2 · P1 · short
-**Vertebral Column: 3 Numbers, 1 Mnemonic — Breakfast at 7, Lunch at 12, Dinner at 5 #shorts**
-
-Why: Новость ≤72 ч: «How mammals re-engineered their backbones to return to the sea» (EurekAlert, 58 ч назад); формат «N, 1 Mnemonic» держит score 3.7–5.2.
-Evidence: https://youtu.be/zGpsRUncrDM, https://youtu.be/mSkK1JBqRJI
-
-## 20261209-bookplume-3 · P2 · short
+## 20261209-bookplume-3 · P1 · short
 **Brachial Plexus: 5 Roots, 1 Mnemonic #shorts**
 
-Why: Брахиальное сплетение — самая частая тема экзаменов, а Lumbar Plexus (eOOCtwtsk1w) дал лучший score недели 5.23.
-Evidence: https://youtu.be/eOOCtwtsk1w
+Why: Plexus-серия работает: Lumbar eOOCtwtsk1w 869 просм. (score 5.48), Sacral tocgT7DGFZI 465 (2.93); Brachial plexus ещё не выходил.
+Evidence: https://youtu.be/eOOCtwtsk1w, https://youtu.be/tocgT7DGFZI
 
-## 20261210-bookplume-4 · P2 · short
-**Basal Ganglia: 5 Structures, 1 Mnemonic #shorts**
+## 20261211-bookplume-3 · P2 · short
+**Rotator Cuff: 4 Muscles, 1 Mnemonic #shorts**
 
-Why: Новость ≤72 ч: «New 3D atlas maps 180 structures hidden in the brain's subcortex» (The Brighter Side of News, 11 ч назад); формат мнемоники работает (score 3.7–5.2).
-Evidence: https://youtu.be/zGpsRUncrDM
+Why: Серия «мышцы, 1 мнемоника»: Hip External Rotators U_fMxioAWmk — 692 просм., score 4.37, удержание 40.9%.
+Evidence: https://youtu.be/U_fMxioAWmk
 
-## 20261210-bookplume-5 · P3 · long
-**Every Nerve Plexus in 8 Minutes: Cervical, Brachial, Lumbar, Sacral Mnemonics**
+## 20261211-bookplume-4 · P2 · short
+**Cranial Nerves: 12 Nerves, 1 Mnemonic #shorts**
 
-Why: Квиз-лонги дают 0–4 просм., а шорты по сплетениям — 4–5× медианы; лонг-подборка из победителей (eOOCtwtsk1w, qSzi4gfBEtw) использует доказанный спрос.
-Evidence: https://youtu.be/eOOCtwtsk1w, https://youtu.be/qSzi4gfBEtw, https://youtu.be/O04hUGPnQTw
+Why: Топ-вызов студентов-медиков; наши анатомические Shorts с цифрой в заголовке стабильно 600–870 просм. (qSzi4gfBEtw 739, eGcFRxKD-Nw 642).
+Evidence: https://youtu.be/qSzi4gfBEtw, https://youtu.be/eGcFRxKD-Nw
+
+## 20261211-bookplume-5 · P3 · long
+**What Happens When Your Leg Falls Asleep? Pins and Needles, Second by Second**
+
+Why: Лонги почти не набирают (O04hUGPnQTw 2, g4gFPpm80Vc 0 просм.); оставить один «что происходит в теле» как тест только с более сильным заголовком и мнемоническим хуком.
+Evidence: https://youtu.be/g4gFPpm80Vc, https://youtu.be/O04hUGPnQTw
 
 ## What works on this channel now
-- Шорт «Structure: N items, 1 Mnemonic»: eOOCtwtsk1w «Lumbar Plexus» 869 просм. (score 5.23, удержание 51.7%), qSzi4gfBEtw «Internal Iliac Artery» 736 (4.43), U_fMxioAWmk «Hip External Rotators» 691 (4.16).
-- Мнемоника-слово в заголовке: zGpsRUncrDM «Posterior Mediastinum: 5 Contents, 1 Word — DATES» 754 (4.54), mSkK1JBqRJI «Femoral Triangle... NAVEL» 610 (3.67).
-- Сплетения и брюшная полость с удержанием 60–62%: GSH4FBO-R7Y «Retroperitoneal Organs: SAD PUCKER» (61.7%), x8wXFjA7FDc «Large Intestine» (59.8%).
+- eOOCtwtsk1w «Lumbar Plexus: 6 Nerves, 1 Mnemonic» — 869 просм., score 5.48, удержание 51.9%, +4 подписчика.
+- zGpsRUncrDM «Posterior Mediastinum: 5 Contents, 1 Word — DATES» (759, score 4.79) и qSzi4gfBEtw «Internal Iliac Artery» (739, 4.66, удержание 48.7%).
+- Паттерн: «N структур, 1 мнемоника» + короткая смешная фраза-мнемоника, 38–49 с.
 
 ## What does not work
-- Шорты «Can You Name All N...» — score 0.93–1.0: 5SpFT0W_nkw (Circle of Willis, 166 просм.), 18XZ6zkbttg (Scalp Layers, 155). Вопрос без готового слова-подсказки слабее.
-- Все лонги 0–4 просм.: O04hUGPnQTw (Liver Lobe Quiz) 2, g4gFPpm80Vc (Arm Falls Asleep) 0, TsnL6GqgpXY 4, o5iY4Lomjhg 3. YouTube их не рекомендует.
-- BQwILtIcBWk «Tarsal Tunnel» — 6 просм. (0.04) при том же шаблоне; проверить рендер/мнемонику.
+- Лонги: O04hUGPnQTw (Abdominal Organs Quiz, 2 просм.) и g4gFPpm80Vc («What Happens When Your Arm Falls Asleep?», 0 просм.) — аудитория лонгов ещё не сформирована.
+- Старый формат «Can you name all N…»: JTBPq2V5IS4 (55 просм., 0.35) и FdahDivGQcI (57, 0.36).
 
 ## Fix
-Остановить квиз-лонги («Quiz» в заголовке: 0–4 просм.) и заменить их лонг-подборками мнемоник; в шорты вернуть «Structure: N, 1 Mnemonic».
+Остановить «Can you name all N…» (0.35×) и убрать слабые лонги из плана на неделю, пока Shorts-серия (plexus/muscles) даёт 600+ просм.
