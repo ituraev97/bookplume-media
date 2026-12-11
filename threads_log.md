@@ -213,3 +213,8 @@
 2026-12-10 | Tagliacozzi 1597 De Curtorum Chirurgia per Insitionem (Venice), nose rebuilt from arm flap, arm splinted to face weeks; exhumation story unsourced, not used (Menard, PRS Global Open 2019, PMC6382240)
 2026-12-10 | 1700s tooth transplants: teeth from poor donors (often children) to wealthy patients, Hunter described method 1771, loosened, infection risk (Royal College of Surgeons "Transplanting of Teeth")
 2026-12-10 | otoacoustic emissions: cochlea produces sound recordable in ear canal, Kemp 1978, used in newborn hearing screening (StatPearls "Otoacoustic Emissions"; PMC2796234)
+2026-12-11 | sweat doesn't detox: liver/kidneys clear waste via urine, sweat ~99% water, forced sweating risks dehydration (Cleveland Clinic "Sweat")
+2026-12-11 | Goldberger 1916 "filth parties": 8 parties, 17 guests, blood/scabs/stool by injection/swab/tablet, no pellagra; diet not germ; Southern resistance; niacin isolated 1937 (Science History Institute "Joseph Goldberger's Filth Parties")
+2026-12-11 | Horace Wells Jan 1845 Harvard Medical School nitrous oxide tooth extraction, patient groaned, dose likely too low, ridiculed; ether 1846 (Britannica "Horace Wells"; PBS NewsHour "painful story behind modern anesthesia")
+2026-12-11 | Ge Hong 4th-c. China "yellow soup" oral fecal transplant for severe diarrhea; FMT recommended for recurrent C. difficile (News-Medical "History of Fecal Transplant")
+2026-12-11 | newborn kneecap is cartilage, ossifies ~ages 2-6, bone by ~10-12 (Healthline "Do Babies Have Kneecaps?" citing Rady Children's Dr. Edmonds)
