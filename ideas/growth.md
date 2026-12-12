@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-11)
+# FIX FIRST — automatic health check of this channel (2026-12-12)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -264,21 +264,3 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "bookplume" (bookplume (LibriVox PD reader, male ~119 Hz, clear)). Send --voice bookplume with every tts_client request. Kokoro is retired. Do not use any other channel's voice.
 - Longs 150–160 words/min, no pause > 0.6 s; Shorts keep the current pace (143 wpm is fine).
-
-## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
-views | minutes | channel (subs, channel age) | title | id
-- 1,258,084 | 13 min | Food Facts (11,000 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 644,624 | 13 min | FINAL SENSATION (664 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 628,369 | 123 min | louis's library  (51,300 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 499,349 | 14 min | Longevity & Wellness (34,900 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
-- 458,743 | 21 min | Earth Unseen (7,310 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 412,741 | 45 min | Noxa (1,560 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
-- 407,307 | 11 min | Dr Danny Ash | Well-Read, Eventually. (16,800 subs, 4 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 403,602 | 28 min | The Ben Azadi Show (4,050 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 396,592 | 14 min | Dr. Edward Mitchell (3,130 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 358,875 | 13 min | Unfolded (7,900 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 343,486 | 47 min | minasue way (51,700 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 294,655 | 17 min | Len Pocock (7,120 subs, 1 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
-- 293,788 | 14 min | ConChaser (39,800 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 261,084 | 8 min | Closed Stacks (88,000 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 259,735 | 127 min | Heartthrob Dramas (91,300 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8

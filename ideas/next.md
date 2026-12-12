@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-11
+# Ideas for today — 2026-12-12
 
-Written automatically by the analytics dashboard. Verdict: Shorts-мнемоники стабильно дают 620–870 просм. (score 3.9–5.5, лучший eOOCtwtsk1w Lumbar Plexus — 869), а оба новых лонга почти без просмотров: O04hUGPnQTw — 2, g4gFPpm80Vc — 0 (медиана лонгов 4.5).
+Written automatically by the analytics dashboard. Verdict: Mnemonic-Shorts дают 400–870 просм. (медиана 172), лучшие — tocgT7DGFZI «Sacral Plexus» 873 (score 5,1) и eOOCtwtsk1w «Lumbar Plexus» 870; лонги QUIZ/WHAT HAPPENS последние три раза 0–2 просм. при медиане 4.
 
-## 20261211-bookplume-1 · P1 · short
-**Carpal Bones: 8 Bones, 1 Mnemonic #shorts**
+## 20261212-bookplume-1 · P1 · short
+**Cervical Plexus: 4 Nerves, 1 Mnemonic #shorts**
 
-Why: Конкурент Dr.G Bhanu Prakash набрал 3 421 просм. на «Carpal Bones Anatomy | Mnemonics» (≤10 дн.); наш паттерн «N структур, 1 мнемоника» — 4–5.5× медианы.
-Evidence: https://youtu.be/UHeLg4OxtgQ, https://youtu.be/eOOCtwtsk1w
+Why: Поисковые запросы YouTube: «cervical plexus» 22 + «cervical plexus anatomy» 17; формат-близнец Sacral/Lumbar Plexus (873 и 870 просм.).
+Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/eOOCtwtsk1w
 
-## 20261209-bookplume-3 · P1 · short
-**Brachial Plexus: 5 Roots, 1 Mnemonic #shorts**
+## 20261212-bookplume-2 · P1 · short
+**Circle of Willis: 6 Arteries, 1 Mnemonic #shorts**
 
-Why: Plexus-серия работает: Lumbar eOOCtwtsk1w 869 просм. (score 5.48), Sacral tocgT7DGFZI 465 (2.93); Brachial plexus ещё не выходил.
-Evidence: https://youtu.be/eOOCtwtsk1w, https://youtu.be/tocgT7DGFZI
+Why: Запрос «circle of willis anatomy» (14) в поиске, который уже приводит зрителей; формат mnemonic сохраняется.
+Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/qSzi4gfBEtw
 
-## 20261211-bookplume-3 · P2 · short
-**Rotator Cuff: 4 Muscles, 1 Mnemonic #shorts**
+## 20261212-bookplume-3 · P2 · short
+**External Carotid Artery: 8 Branches, 1 Mnemonic #shorts**
 
-Why: Серия «мышцы, 1 мнемоника»: Hip External Rotators U_fMxioAWmk — 692 просм., score 4.37, удержание 40.9%.
-Evidence: https://youtu.be/U_fMxioAWmk
-
-## 20261211-bookplume-4 · P2 · short
-**Cranial Nerves: 12 Nerves, 1 Mnemonic #shorts**
-
-Why: Топ-вызов студентов-медиков; наши анатомические Shorts с цифрой в заголовке стабильно 600–870 просм. (qSzi4gfBEtw 739, eGcFRxKD-Nw 642).
+Why: Запрос «external carotid artery anatomy» (11); сосудистые Shorts (Internal Iliac 751, Axillary 645) выше медианы 172.
 Evidence: https://youtu.be/qSzi4gfBEtw, https://youtu.be/eGcFRxKD-Nw
 
-## 20261211-bookplume-5 · P3 · long
-**What Happens When Your Leg Falls Asleep? Pins and Needles, Second by Second**
+## 20261209-bookplume-3 · P2 · short
+**Brachial Plexus: 5 Roots, 1 Mnemonic #shorts**
 
-Why: Лонги почти не набирают (O04hUGPnQTw 2, g4gFPpm80Vc 0 просм.); оставить один «что происходит в теле» как тест только с более сильным заголовком и мнемоническим хуком.
-Evidence: https://youtu.be/g4gFPpm80Vc, https://youtu.be/O04hUGPnQTw
+Why: Сплетение — лучший тип недели (873/870); Posterior Cord kgT2wxiKu7o вышел только на 103, но сам плексус целиком ещё не покрыт.
+Evidence: https://youtu.be/eOOCtwtsk1w, https://youtu.be/tocgT7DGFZI
+
+## 20261211-bookplume-4 · P3 · short
+**Cranial Nerves: 12 Nerves, 1 Mnemonic #shorts**
+
+Why: Поиск «asmr cranial nerve exam» 35 показывает спрос на тему; mnemonic-формат qSzi4gfBEtw/eGcFRxKD-Nw держит 645–751.
+Evidence: https://youtu.be/qSzi4gfBEtw, https://youtu.be/eGcFRxKD-Nw
 
 ## What works on this channel now
-- eOOCtwtsk1w «Lumbar Plexus: 6 Nerves, 1 Mnemonic» — 869 просм., score 5.48, удержание 51.9%, +4 подписчика.
-- zGpsRUncrDM «Posterior Mediastinum: 5 Contents, 1 Word — DATES» (759, score 4.79) и qSzi4gfBEtw «Internal Iliac Artery» (739, 4.66, удержание 48.7%).
-- Паттерн: «N структур, 1 мнемоника» + короткая смешная фраза-мнемоника, 38–49 с.
+- tocgT7DGFZI «Sacral Plexus: 5 Nerves, 1 Mnemonic» — 873 просм., score 5,1; eOOCtwtsk1w «Lumbar Plexus» — 870 (5,1).
+- zGpsRUncrDM «Posterior Mediastinum… DATES» 780 (4,5), mSkK1JBqRJI «Femoral Triangle… NAVEL» 630 (3,7): известная структура + короткое слово-мнемоника.
+- Паттерн: сплетения и крупные сосудисто-нервные группы, которые студенты ищут по названию (поиск даёт 3 649 просм. за 28 дн.).
 
 ## What does not work
-- Лонги: O04hUGPnQTw (Abdominal Organs Quiz, 2 просм.) и g4gFPpm80Vc («What Happens When Your Arm Falls Asleep?», 0 просм.) — аудитория лонгов ещё не сформирована.
-- Старый формат «Can you name all N…»: JTBPq2V5IS4 (55 просм., 0.35) и FdahDivGQcI (57, 0.36).
+- Лонги WKLdPy4r5v4 (1 просм.), O04hUGPnQTw (2), g4gFPpm80Vc (0): последние три лонга ниже медианы — не называть рычагом, максимум один за цикл.
+- Узкие структуры: 46twZnZi_Hk «Thyrocervical Trunk» 11 просм., BQwILtIcBWk «Tarsal Tunnel» 10 — никто не ищет по названию.
 
 ## Fix
-Остановить «Can you name all N…» (0.35×) и убрать слабые лонги из плана на неделю, пока Shorts-серия (plexus/muscles) даёт 600+ просм.
+Остановить QUIZ/WHAT-HAPPENS лонги, пока последние три ниже медианы; расписать Shorts по поисковым запросам (cervical plexus, circle of willis, external carotid).
