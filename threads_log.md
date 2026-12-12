@@ -218,3 +218,8 @@
 2026-12-11 | Horace Wells Jan 1845 Harvard Medical School nitrous oxide tooth extraction, patient groaned, dose likely too low, ridiculed; ether 1846 (Britannica "Horace Wells"; PBS NewsHour "painful story behind modern anesthesia")
 2026-12-11 | Ge Hong 4th-c. China "yellow soup" oral fecal transplant for severe diarrhea; FMT recommended for recurrent C. difficile (News-Medical "History of Fecal Transplant")
 2026-12-11 | newborn kneecap is cartilage, ossifies ~ages 2-6, bone by ~10-12 (Healthline "Do Babies Have Kneecaps?" citing Rady Children's Dr. Edmonds)
+2026-12-12 | "stomach flu" isn't influenza: viral gastroenteritis, intestinal infection, term not medically correct (NIDDK "Viral Gastroenteritis")
+2026-12-12 | Humphry Davy 1799 suggested nitrous oxide might relieve surgical pain, ignored ~40 more years until painless surgery (NPR "No thank you, we like pain" 2010)
+2026-12-12 | 1906 Nobel Medicine shared Golgi/Cajal: Cajal neuron doctrine (separate cells) vs Golgi continuous network (nobelprize.org 1906 speedread + article)
+2026-12-12 | Louise Brown first IVF baby 25 Jul 1978; MRC rejected funding, bishops/ethicists objected, private donation, Edwards Nobel 2010 (nobelprize.org 2010 popular information)
+2026-12-12 | fingerprints form ~weeks 13-19 in womb, identical twins differ (fetal position, nutrients, cord length) (Live Science "Do identical twins have identical fingerprints?")
