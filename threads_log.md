@@ -223,3 +223,8 @@
 2026-12-12 | 1906 Nobel Medicine shared Golgi/Cajal: Cajal neuron doctrine (separate cells) vs Golgi continuous network (nobelprize.org 1906 speedread + article)
 2026-12-12 | Louise Brown first IVF baby 25 Jul 1978; MRC rejected funding, bishops/ethicists objected, private donation, Edwards Nobel 2010 (nobelprize.org 2010 popular information)
 2026-12-12 | fingerprints form ~weeks 13-19 in womb, identical twins differ (fetal position, nutrients, cord length) (Live Science "Do identical twins have identical fingerprints?")
+2026-12-13 | otoconia: calcium carbonate ear crystals on hair cells = gravity sensors; loose crystals cause BPPV vertigo (Cleveland Clinic "BPPV: why loose ear crystals make you dizzy")
+2026-12-13 | Spallanzani 1780 Dissertazioni di fisica animale: sponge on string swallowed and retrieved to collect gastric juice, juice dissolves food outside body (historyofmedicine.com/id/628)
+2026-12-13 | Eustachi plates engraved (de' Musi), unpublished, found by Lancisi >130 yrs after death, published Rome 1714 (NLM "Bartolomeo Eustachi" historicalanatomies; Linda Hall Library)
+2026-12-13 | coccyx = Greek cuckoo (beak shape); Galen used term, Herophilus credit unconfirmed, coiner unknown (coccyx.org "The bone named for a bird", Sugar)
+2026-12-13 | green snot/phlegm doesn't mean antibiotics needed; color from white-blood-cell protein; 40% vs 6% survey (PHE/RCGP, gov.uk 18 Nov 2013)
