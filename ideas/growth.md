@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-13)
+# FIX FIRST — automatic health check of this channel (2026-12-14)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,272,311 | 13 min | Food Facts (11,400 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 692,147 | 13 min | FINAL SENSATION (736 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 635,895 | 123 min | louis's library  (52,100 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
-- 502,150 | 14 min | Longevity & Wellness (37,300 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
-- 463,051 | 21 min | Earth Unseen (7,430 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
-- 442,042 | 45 min | Noxa (1,690 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
-- 432,247 | 28 min | The Ben Azadi Show (4,300 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 421,640 | 11 min | Dr Danny Ash | Well-Read, Eventually. (17,200 subs, 4 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 402,072 | 24 min | Derek Discovery (2,770 subs, 3 mo) | 20 Most Unusual Longest Body Parts In The World | 0pkFYvuCJZo
-- 401,366 | 14 min | Dr. Edward Mitchell (3,190 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 360,565 | 13 min | Unfolded (7,920 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
-- 348,572 | 47 min | minasue way (52,600 subs, 3 mo) | MINA'S TOP READS: 10/10 BOOKS | n83Clgekhdc
-- 299,213 | 14 min | ConChaser (40,200 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 293,765 | 19 min | Amazing Discoveries Top US (1,620 subs, 5 mo) | The Most Mysterious Tribes on Earth With the World's STRANGEST Bodies | 4K Travel Documentary | 1Ki_vP2DlxY
-- 274,921 | 127 min | Heartthrob Dramas (91,500 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
+- 1,278,170 | 13 min | Food Facts (11,500 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
+- 717,503 | 13 min | FINAL SENSATION (766 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 640,761 | 123 min | louis's library  (52,400 subs, 15 mo) | I Hate ACOTAR, So I Read The Whole Series | UhB5J_zR1Ko
+- 503,445 | 14 min | Longevity & Wellness (38,500 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
+- 467,015 | 21 min | Earth Unseen (7,710 subs, 10 mo) | Severed Human Feet Kept Washing Ashore — Scientists Finally Discovered Why | fYRX1hBLj74
+- 458,527 | 45 min | Noxa (1,760 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
+- 441,784 | 28 min | The Ben Azadi Show (4,410 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 403,685 | 14 min | Dr. Edward Mitchell (3,210 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 361,135 | 13 min | Unfolded (7,920 subs, 7 mo) | What a 600 mph Crash Does to the Human Body: The Florida Learjet | xRzo8l90aks
+- 303,459 | 14 min | ConChaser (40,400 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 284,005 | 127 min | Heartthrob Dramas (91,600 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
+- 274,530 | 8 min | Closed Stacks (88,400 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 225,097 | 25 min | Death Decoded (16,400 subs, 8 mo) | What It Feels Like To Die In The Florida LEARJET 60 Crash (According to Science) | i7UwWPZlgD4
+- 199,438 | 11 min | peace pickle (20,200 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 185,731 | 21 min | Deep Time Files (1,060 subs, 4 mo) | Why the Weakest Humans Won the Ice Age | hWtwpZ_mUXM
