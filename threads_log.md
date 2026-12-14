@@ -228,3 +228,8 @@
 2026-12-13 | Eustachi plates engraved (de' Musi), unpublished, found by Lancisi >130 yrs after death, published Rome 1714 (NLM "Bartolomeo Eustachi" historicalanatomies; Linda Hall Library)
 2026-12-13 | coccyx = Greek cuckoo (beak shape); Galen used term, Herophilus credit unconfirmed, coiner unknown (coccyx.org "The bone named for a bird", Sugar)
 2026-12-13 | green snot/phlegm doesn't mean antibiotics needed; color from white-blood-cell protein; 40% vs 6% survey (PHE/RCGP, gov.uk 18 Nov 2013)
+2026-12-14 | 8 glasses of water rule: misread 1945 Food and Nutrition Board ~1 mL/calorie, food supplies much water, drink when thirsty (Scientific American "Fact or Fiction?: You Must Drink 8 Glasses of Water Daily")
+2026-12-14 | Denys June 15 1667 sheep blood to 15-yr-old boy survived; later patient Mauroy died, Denys cleared, French court banned transfusion; blood groups 1900 (Smithsonian Magazine "350 years ago doctor performed first human blood transfusion")
+2026-12-14 | Baer WWI 1917 two soldiers 7 days on field, maggot-filled wounds clean; Sept 1928 4 children osteomyelitis healed ~6 weeks; 89 cases (PMC3048276 maggot therapy history)
+2026-12-14 | Egyptian papyrus ~1500 BC wheat/barley urine pregnancy test; 1963 Medical History study ~70% sprouting with pregnant urine, sex prediction failed (Smithsonian Magazine "Egyptian papyrus reveals old wives tale")
+2026-12-14 | stomach epithelium renews in as little as 3 days (Karam & Leblond 1993, cited in PMC7527738)
