@@ -99,3 +99,5 @@ encode_final.sh = MAX QUALITY for shorts and long videos: x264 CRF 17 preset slo
 
 ## 2026-12-13 long sneeze
 - Remotion render ~35 min at 2 cores; encode_final two-pass ~35 min. Hiccup post errored on "->" maybe; used "→" in description. Relay creds absent, Kokoro+Metricool used.
+
+- 2026-12-14 producer review: rules rewritten in PIPELINE.md "Performance rules"; details in reviews/2026-12-14.md. Hiccup long (10 Dec) never published: YouTube ERROR "invalid video description" from "->" in the description.
