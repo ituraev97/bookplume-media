@@ -233,3 +233,8 @@
 2026-12-14 | Baer WWI 1917 two soldiers 7 days on field, maggot-filled wounds clean; Sept 1928 4 children osteomyelitis healed ~6 weeks; 89 cases (PMC3048276 maggot therapy history)
 2026-12-14 | Egyptian papyrus ~1500 BC wheat/barley urine pregnancy test; 1963 Medical History study ~70% sprouting with pregnant urine, sex prediction failed (Smithsonian Magazine "Egyptian papyrus reveals old wives tale")
 2026-12-14 | stomach epithelium renews in as little as 3 days (Karam & Leblond 1993, cited in PMC7527738)
+2026-12-15 | 5-second rule fake: Rutgers 2016, 4 foods x 4 surfaces, 2,560 measurements, transfer <1 s, moisture key (Schaffner & Miranda, Appl Environ Microbiol; rutgers.edu)
+2026-12-15 | Dec 19 1922 Banting, Best, Collip assigned insulin patent to Univ. of Toronto for $1 (Fisher Library insulin100 exhibit)
+2026-12-15 | Apr 7 1853 Queen Victoria chloroform from John Snow for Prince Leopold's birth, royal example eased acceptance (UCLA Snow site; PMC1325279)
+2026-12-15 | Guinea Pig Club founded 20 Jul 1941 East Grinstead by burned RAF airmen, started as drinking club, McIndoe plastic surgery, became mutual support fund (RAF Museum; QVH)
+2026-12-15 | goosebumps: arrector pili muscle links sympathetic nerves to hair-follicle stem cells, cold -> new hair in <2 wks in mice (Shwartz et al., Cell 2020; NIH Research Matters)
