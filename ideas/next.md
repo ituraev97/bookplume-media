@@ -1,46 +1,45 @@
-# Ideas for today — 2026-12-15
+# Ideas for today — 2026-12-16
 
-Written automatically by the analytics dashboard. Verdict: Mnemonic-Shorts держат медиану 288 (последние три 96 / 427 / 288), лучший — Sacral Plexus 978 (score 3,4); лонги 0 / 4 / 2 просмотра при медиане 3.
+Written automatically by the analytics dashboard. Verdict: Mnemonic-Shorts держатся у медианы 340 (последние три 132 / 363 / 306, лучший за месяц Sacral Plexus tocgT7DGFZI 984, score 2,89); лонги 1 / 4 / 2 просмотра при медиане 3,5 — почти весь трафик это Shorts (12 986) и поиск (3 624).
 
 ## 20261209-bookplume-3 · P1 · short
 **Brachial Plexus: 5 Roots, 1 Mnemonic #shorts**
 
-Why: Plexus-Shorts лучшие у канала: Sacral Plexus 978 (3,4) и Lumbar Plexus 881 (3,06); поиск «brachial plexus anatomy» 6; идея отправлялась 12-09 и ещё не вышла.
+Why: Серия plexus дала два лучших Shorts месяца (Sacral tocgT7DGFZI 984, Lumbar eOOCtwtsk1w 885); Brachial — самый искомый из плексусов, ещё не выпущен.
 Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/eOOCtwtsk1w
 
 ## 20261215-bookplume-2 · P1 · short
 **Cervical Plexus: 4 Sensory Branches, 1 Mnemonic #shorts**
 
-Why: Аудитория ищет «cervical plexus» 22, «cervical plexus anatomy» 17, «plexus cervicalis» 7 — 46 запросов; наш лонг cg-IVbneiK4 на эту тему вышел 12-14 с 0 просмотров, Short даёт вход.
+Why: Лонг про Cervical Plexus набрал 1 просмотр (cg-IVbneiK4), но запрос «cervical plexus» уже приводит зрителей, а Short-версии по серии plexus дают 885–984.
 Evidence: https://youtu.be/cg-IVbneiK4, https://youtu.be/tocgT7DGFZI
 
 ## 20261215-bookplume-3 · P2 · short
 **External Carotid Artery: 8 Branches, 1 Mnemonic #shorts**
 
-Why: Запросы зрителей «external carotid artery anatomy» 11 и «external carotid artery» 4; соседний формат «Superior Mesenteric Artery: 6 Branches» 458 просмотров (1,59).
+Why: Артерия + число ветвей = формат qSzi4gfBEtw 765 (2,25) и 186LQikvZmE 461.
 Evidence: https://youtu.be/186LQikvZmE, https://youtu.be/qSzi4gfBEtw
 
 ## 20261215-bookplume-4 · P2 · short
 **Circle of Willis: 9 Arteries, 1 Mnemonic #shorts**
 
-Why: Запросы «circle of willis anatomy» 14, «circle of willis diagram easy» 5, «circle of willis» 6; наш Short 5SpFT0W_nkw в вопросительном формате дал 173 (0,6) — переупаковать в рабочий шаблон.
+Why: Запрос «circle of willis anatomy» уже есть у зрителей; старое видео 5SpFT0W_nkw названо слабо — отдельный Short с числом в заголовке.
 Evidence: https://youtu.be/5SpFT0W_nkw, https://youtu.be/eOOCtwtsk1w
 
-## 20261215-bookplume-5 · P3 · long
-**Cranial Nerve Exam: What Every Test Checks (Step by Step)**
+## 20261216-bookplume-5 · P3 · long
+**The Menstrual Cycle in the Uterus, Day by Day: What New Research Changes (Anatomy Review)**
 
-Why: Топ-запрос аудитории «asmr cranial nerve exam» — 35; соседи канала — медицинские лекторы; наш Cranial Nerves Quiz TsnL6GqgpXY дал 4 просмотра (1,33) — нужен формат «что проверяет каждый тест».
-Evidence: https://youtu.be/TsnL6GqgpXY
+Why: Новость ≤72 ч: ScienceAlert (38 ч) — «Rewrite the textbooks: uterine lining replaces itself during menstruation»; формат WHAT HAPPENS «по секундам/дням», поисковый спрос на анатомию (YT_SEARCH 3 624 за 28 дн.).
+Evidence: —
 
 ## What works on this channel now
-- tocgT7DGFZI «Sacral Plexus: 5 Nerves, 1 Mnemonic» — 978 просмотров, score 3,4, avg view 45%, +5 подписчиков; eOOCtwtsk1w «Lumbar Plexus» — 881 (3,06), avg 52%, +4.
-- zGpsRUncrDM «Posterior Mediastinum: 5 Contents, 1 Word — DATES» 787 (2,73) и mSkK1JBqRJI «Femoral Triangle … NAVEL» 634 (2,2): запоминаемое слово-мнемоника в заголовке.
-- Закономерность: структура из поисковых запросов (plexus, mediastinum, triangle) + «N items, 1 Mnemonic»; Shorts дают 12 725 просмотров и YT_SEARCH 3 680 за 28 дней.
+- Серия «plexus»: tocgT7DGFZI Sacral Plexus 984 (2,89), eOOCtwtsk1w Lumbar Plexus 885 (2,6) — названия структур как в поисковых запросах.
+- Артерии/ветви с числом: qSzi4gfBEtw Internal Iliac 765 (2,25), 186LQikvZmE SMA 461 (1,35), hhFwL4buJYI Abdominal Aorta 485 (1,42).
+- Короткая «одно слово» мнемоника: zGpsRUncrDM Posterior Mediastinum «DATES» 790 (2,32), mSkK1JBqRJI Femoral Triangle «NAVEL» 636 (1,87).
 
 ## What does not work
-- BQwILtIcBWk «Tarsal Tunnel: 6 Structures, 1 Mnemonic» — 13 просмотров (score 0,05): тема без поискового спроса.
-- Заголовки-вопросы «Can You Name All…»: 5SpFT0W_nkw Circle of Willis 173 (0,6), 18XZ6zkbttg Scalp Layers 160 (0,56) — слабее шаблона «N items, 1 Mnemonic».
-- Лонги: cg-IVbneiK4 0, g4gFPpm80Vc 0, WKLdPy4r5v4 2, O04hUGPnQTw 2 просмотра.
+- Лонги QUIZ/WHAT HAPPENS: cg-IVbneiK4 Cervical Plexus Quiz 1 (0,29), WKLdPy4r5v4 Pelvis Quiz 2 (0,57), g4gFPpm80Vc «Arm Falls Asleep» 0.
+- Узкие/редкие структуры без запроса: BQwILtIcBWk Tarsal Tunnel 14 (0,04), OwsPabErrjc Thenar+Hypothenar 132 (0,39).
 
 ## Fix
-Переименовать 5SpFT0W_nkw в «Circle of Willis: 9 Arteries, 1 Mnemonic #shorts» (запрос «circle of willis anatomy» 14).
+Переименовать 5SpFT0W_nkw в «Circle of Willis: 9 Arteries, 1 Mnemonic #shorts» (идёт отдельным Short-идеей).

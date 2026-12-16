@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-15)
+# FIX FIRST — automatic health check of this channel (2026-12-16)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,285,128 | 13 min | Food Facts (11,600 subs, 2 mo) | This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY | HrJxSpMYjBs
-- 747,000 | 13 min | FINAL SENSATION (791 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 504,660 | 14 min | Longevity & Wellness (39,500 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
-- 475,999 | 45 min | Noxa (1,810 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
-- 474,984 | 51 min | mercy grace (4,730 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
-- 451,340 | 28 min | The Ben Azadi Show (4,480 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 439,005 | 11 min | Dr Danny Ash | Well-Read, Eventually. (17,800 subs, 4 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 435,215 | 20 min | English with Ralph (18,200 subs, 3 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
-- 405,330 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 307,271 | 14 min | ConChaser (40,600 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 293,265 | 127 min | Heartthrob Dramas (91,700 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
-- 289,074 | 64 min | The Book Club (93,500 subs, 10 mo) | Anatomy of a Betrayal: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 278,552 | 8 min | Closed Stacks (88,500 subs, 14 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 261,253 | 55 min | Mattis (32,000 subs, 16 mo) | Ich lese alle Bücher eines Bücherschranks | BcMavjFL0mk
-- 236,709 | 51 min | Book DeepDive Podcast (1,980 subs, 10 mo) | Influencing the Masses by Klaus Brenner | Book Podcast | fiWEq2ZvZKk
+- 773,622 | 13 min | FINAL SENSATION (816 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 505,501 | 14 min | Longevity & Wellness (40,500 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
+- 490,431 | 45 min | Noxa (1,870 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
+- 459,738 | 11 min | Dr Danny Ash | Well-Read, Eventually. (18,100 subs, 4 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 459,270 | 28 min | The Ben Azadi Show (4,560 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 405,395 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 311,918 | 14 min | ConChaser (40,800 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 302,321 | 127 min | Heartthrob Dramas (91,800 subs, 13 mo) | Two Best Friends Entered a Novel as Doomed Villainesses, but Rewrote Their Fates and Found Love! | p4pgykn52U8
+- 293,439 | 64 min | The Book Club (93,800 subs, 10 mo) | Anatomy of a Betrayal: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 281,160 | 8 min | Closed Stacks (88,600 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 246,982 | 17 min | Climax Books (7,820 subs, 18 mo) | Under the Cover with Lorde | Wd-gmHFO61E
+- 216,603 | 11 min | peace pickle (20,300 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 185,756 | 21 min | Deep Time Files (1,060 subs, 4 mo) | Why the Weakest Humans Won the Ice Age | hWtwpZ_mUXM
+- 160,913 | 10 min | Medico Sakshi (11,400 subs, 4 mo) | How I Saved My NEET in Just 5 Months 🔥 | AIR 192 | AIIMS Delhi | NEET 2027 Preparation Strategy | ul6zSN2NlRg
+- 154,388 | 20 min | Chill008 (9,570 subs, 6 mo) | What Happens To Your Body If You Only Eat White Rice for 365 Days? | jpYcjTFn6GQ
