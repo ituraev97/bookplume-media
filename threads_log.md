@@ -238,3 +238,8 @@
 2026-12-15 | Apr 7 1853 Queen Victoria chloroform from John Snow for Prince Leopold's birth, royal example eased acceptance (UCLA Snow site; PMC1325279)
 2026-12-15 | Guinea Pig Club founded 20 Jul 1941 East Grinstead by burned RAF airmen, started as drinking club, McIndoe plastic surgery, became mutual support fund (RAF Museum; QVH)
 2026-12-15 | goosebumps: arrector pili muscle links sympathetic nerves to hair-follicle stem cells, cold -> new hair in <2 wks in mice (Shwartz et al., Cell 2020; NIH Research Matters)
+2026-12-16 | swimming after eating: Red Cross Scientific Advisory Council 2024, within 1 hr does not raise drowning risk, no major org recommends wait (redcross.org "eating-before-swimming-myth")
+2026-12-16 | Hounsfield first CT scan Oct 1 1971 Atkinson Morley Hospital, 30 min scan + 2.5 h compute, plum-sized cyst left frontal lobe, EMI better known for Beatles (Fast Company "beatles-engineer-ct-scan-invention-50-anniversary")
+2026-12-16 | Drinker iron lung Oct 12 1928, 8-yr-old girl Children's Hospital near death from respiratory paralysis, breathing normally in seconds, "damn machine" (Harvard T.H. Chan "Philip Drinker, polio, and that damn machine")
+2026-12-16 | Ramazzini 1700 De Morbis Artificum, added "what occupation does he follow?" (Hektoen Intl "Ramazzini and the birth of occupational medicine")
+2026-12-16 | earwax self-cleaning, migrates outward, swabs push in/injure, AAO-HNSF discourages swabs (Harvard Health "3 reasons to leave earwax alone"; AAO-HNSF guideline 2017)
