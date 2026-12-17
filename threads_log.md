@@ -243,3 +243,8 @@
 2026-12-16 | Drinker iron lung Oct 12 1928, 8-yr-old girl Children's Hospital near death from respiratory paralysis, breathing normally in seconds, "damn machine" (Harvard T.H. Chan "Philip Drinker, polio, and that damn machine")
 2026-12-16 | Ramazzini 1700 De Morbis Artificum, added "what occupation does he follow?" (Hektoen Intl "Ramazzini and the birth of occupational medicine")
 2026-12-16 | earwax self-cleaning, migrates outward, swabs push in/injure, AAO-HNSF discourages swabs (Harvard Health "3 reasons to leave earwax alone"; AAO-HNSF guideline 2017)
+2026-12-17 | crossing your eyes won't make them stay crossed; AAO lists it as myth, persistent crossing = vision/muscle/nerve causes (AAO "Five vision myths", aao.org/eye-health/tips-prevention/five-vision-myths)
+2026-12-17 | warfarin: 1930s Wisconsin farmer brought cow blood to Karl Link's lab, spoiled sweet clover -> dicoumarol -> warfarin rat poison, Eisenhower 1955 (NPR 2017, npr.org/sections/health-shots/2017/08/29/531749974)
+2026-12-17 | sildenafil trialed early 1990s for angina (Pfizer), unexpected side effect, volunteers kept pills, FDA approved Viagra 1998 (ScienceAlert "What is Viagra", sciencealert.com/what-is-viagra)
+2026-12-17 | pancreas = Greek "all flesh"; earliest known use Rufus of Ephesus (1st c.), Herophilus credited ~300 BCE (PMC4477063, pmc.ncbi.nlm.nih.gov/articles/PMC4477063)
+2026-12-17 | Demodex mites live in follicles of almost everyone, 0.15-0.4 mm, usually harmless, emerge at night to mate (Cleveland Clinic, my.clevelandclinic.org/health/diseases/22775-demodex-face-mites)
