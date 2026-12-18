@@ -248,3 +248,8 @@
 2026-12-17 | sildenafil trialed early 1990s for angina (Pfizer), unexpected side effect, volunteers kept pills, FDA approved Viagra 1998 (ScienceAlert "What is Viagra", sciencealert.com/what-is-viagra)
 2026-12-17 | pancreas = Greek "all flesh"; earliest known use Rufus of Ephesus (1st c.), Herophilus credited ~300 BCE (PMC4477063, pmc.ncbi.nlm.nih.gov/articles/PMC4477063)
 2026-12-17 | Demodex mites live in follicles of almost everyone, 0.15-0.4 mm, usually harmless, emerge at night to mate (Cleveland Clinic, my.clevelandclinic.org/health/diseases/22775-demodex-face-mites)
+2026-12-18 | tongue rolling not a single dominant gene: Sturtevant 1940, Matlock 1952 7 of 33 identical twins differ, Sturtevant embarrassed 1965 (PBS NewsHour "genetic myth textbooks get wrong", pbs.org/newshour/science/genetic-myth-textbooks-get-wrong)
+2026-12-18 | Daniel Carrion 1885 self-inoculation with verruga blood, fever, died Oct 5 1885, linked verruga peruana and Oroya fever (CDC EID 16(6) 09-1937, wwwnc.cdc.gov/eid/article/16/6/09-1937_article)
+2026-12-18 | Hogben frog pregnancy test: urine into female Xenopus, eggs overnight = hCG, 1930s-50s exports, kits replaced 1960s (Smithsonian Magazine, smithsonianmag.com/smart-news/doctors-used-to-use-live-african-frogs-as-pregnancy-tests-64279275/)
+2026-12-18 | Fowler's solution 1786 Thomas Fowler 1% potassium arsenite, malaria/syphilis/tonic, toxic and carcinogenic, arsenic trioxide FDA 2001 for APL (Wikipedia "Fowler's solution")
+2026-12-18 | thymus shrinks after puberty replaced by fat; Kooshesh et al NEJM Aug 2023: 1,146 thymectomy adults, 5-yr death 8.1% vs 2.8%, observational (Science News "thymus withers away after puberty", sciencenews.org/article/thymus-puberty-important-adults-cancer)
