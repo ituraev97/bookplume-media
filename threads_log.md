@@ -253,3 +253,8 @@
 2026-12-18 | Hogben frog pregnancy test: urine into female Xenopus, eggs overnight = hCG, 1930s-50s exports, kits replaced 1960s (Smithsonian Magazine, smithsonianmag.com/smart-news/doctors-used-to-use-live-african-frogs-as-pregnancy-tests-64279275/)
 2026-12-18 | Fowler's solution 1786 Thomas Fowler 1% potassium arsenite, malaria/syphilis/tonic, toxic and carcinogenic, arsenic trioxide FDA 2001 for APL (Wikipedia "Fowler's solution")
 2026-12-18 | thymus shrinks after puberty replaced by fat; Kooshesh et al NEJM Aug 2023: 1,146 thymectomy adults, 5-yr death 8.1% vs 2.8%, observational (Science News "thymus withers away after puberty", sciencenews.org/article/thymus-puberty-important-adults-cancer)
+2026-12-19 | MSG "Chinese restaurant syndrome" began with Kwok's April 1968 NEJM letter; later blinded studies mostly failed to confirm MSG reaction (Science History Institute; PubMed 10736382)
+2026-12-19 | Henry Hill Hickman 1824 CO2 "suspended animation" painless surgery on animals, letter to T.A. Knight/Humphry Davy, ignored; ether 22 yrs later (Association of Anaesthetists)
+2026-12-19 | Onesimus told Cotton Mather of inoculation 1721; Boylston 242 inoculated, 6 died (~2.5%) vs ~1 in 7 infected citywide (Harvard Houghton Library)
+2026-12-19 | Radium Girls: dial painters told to lip-point radium brushes, not warned, anemia/radium jaw, 1928 NJ settlement, later cases shaped occupational safety (Library of Congress)
+2026-12-19 | fastest motor nerve signals ~268 mph vs unmyelinated skin sensors ~1 mph (Discover Magazine)
