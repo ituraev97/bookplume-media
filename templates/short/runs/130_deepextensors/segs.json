@@ -1,0 +1,67 @@
+[
+ {
+  "text": "Can you name all five deep extensors of the forearm?",
+  "s": 0,
+  "e": 2.5365
+ },
+ {
+  "text": "If it has a P, it's deep.",
+  "s": 2.6865,
+  "e": 3.9385000000000003
+ },
+ {
+  "text": "Supinator. Turns the palm up.",
+  "s": 4.2385,
+  "e": 5.894166666666667
+ },
+ {
+  "text": "A P L. Abductor pollicis longus. Thumb out.",
+  "s": 6.014166666666667,
+  "e": 8.625375
+ },
+ {
+  "text": "E P B. Extensor pollicis brevis. Short thumb extensor.",
+  "s": 8.745375,
+  "e": 12.505666666666666
+ },
+ {
+  "text": "E P L. Extensor pollicis longus. Long thumb extensor.",
+  "s": 12.625666666666666,
+  "e": 16.317875
+ },
+ {
+  "text": "E I P. Extensor indicis proprius. Index finger.",
+  "s": 16.437875000000002,
+  "e": 19.795958333333335
+ },
+ {
+  "text": "Quick test. Which one extends only the index finger?",
+  "s": 20.095958333333336,
+  "e": 22.926833333333335
+ },
+ {
+  "text": "Three.",
+  "s": 23.176833333333335,
+  "e": 23.632625
+ },
+ {
+  "text": "Two.",
+  "s": 23.832625,
+  "e": 24.264875
+ },
+ {
+  "text": "One.",
+  "s": 24.464875,
+  "e": 24.852625
+ },
+ {
+  "text": "Extensor indicis proprius.",
+  "s": 25.152625,
+  "e": 26.713916666666666
+ },
+ {
+  "text": "Save this for your next anatomy exam.",
+  "s": 27.013916666666667,
+  "e": 28.910416666666666
+ }
+]
