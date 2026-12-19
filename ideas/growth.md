@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-18)
+# FIX FIRST — automatic health check of this channel (2026-12-19)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,372,020 | 33 min | Othram Studios (86,000 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 1,729,912 | 19 min | Reality Glitch (29,400 subs, 6 mo) | What If You Swapped Bodies With An Abusive Father? | 8yOYDvUPW60
-- 820,978 | 13 min | FINAL SENSATION (853 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 663,997 | 12 min | Ancient Humans (2,790 subs, 4 mo) | Born the Same Year. At 38, One Body Measured 28 and Another 61 | CVzz0HZC4d0
-- 645,663 | 29 min | AFRO KOREAN STORIES BY ARIES (5,710 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
-- 514,753 | 11 min | Dr Danny Ash | Well-Read, Eventually. (18,600 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 514,098 | 45 min | Noxa (1,940 subs, 1 mo) | What Radiation Does to a Human Body | NG-xCghaN18
-- 506,592 | 14 min | Longevity & Wellness (42,100 subs, 2 mo) | PEANUTS: What Happens to Your KIDNEYS When You Eat Them | yxdA_yv1cso
-- 469,862 | 28 min | The Ben Azadi Show (4,650 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 437,079 | 19 min | Niko (10,200 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 405,476 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 335,758 | 59 min | Ali Explica (73,000 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 320,536 | 14 min | ConChaser (41,300 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 302,811 | 64 min | The Book Club (94,300 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 285,365 | 8 min | Closed Stacks (88,800 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 2,402,415 | 33 min | Othram Studios (86,500 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 1,823,468 | 19 min | Reality Glitch (33,200 subs, 6 mo) | What If You Swapped Bodies With An Abusive Father? | 8yOYDvUPW60
+- 836,097 | 13 min | FINAL SENSATION (877 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 668,056 | 12 min | Ancient Humans (2,790 subs, 4 mo) | Born the Same Year. At 38, One Body Measured 28 and Another 61 | CVzz0HZC4d0
+- 652,394 | 29 min | AFRO KOREAN STORIES BY ARIES (5,730 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
+- 540,706 | 11 min | Dr Danny Ash | Well-Read, Eventually. (18,800 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 532,594 | 51 min | mercy grace (5,240 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
+- 498,723 | 19 min | Niko (12,600 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 476,590 | 20 min | English with Ralph (20,800 subs, 3 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
+- 475,183 | 28 min | The Ben Azadi Show (4,720 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 411,269 | 59 min | Ali Explica (73,500 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 405,525 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 352,047 | 17 min | Hypo Room (74,200 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 334,528 | 17 min | Len Pocock (7,800 subs, 2 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
+- 324,962 | 14 min | ConChaser (41,600 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
