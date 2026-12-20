@@ -258,3 +258,8 @@
 2026-12-19 | Onesimus told Cotton Mather of inoculation 1721; Boylston 242 inoculated, 6 died (~2.5%) vs ~1 in 7 infected citywide (Harvard Houghton Library)
 2026-12-19 | Radium Girls: dial painters told to lip-point radium brushes, not warned, anemia/radium jaw, 1928 NJ settlement, later cases shaped occupational safety (Library of Congress)
 2026-12-19 | fastest motor nerve signals ~268 mph vs unmyelinated skin sensors ~1 mph (Discover Magazine)
+2026-12-20 | base tan = about SPF 3-4, skin damage, one blistering sunburn can nearly double melanoma risk (Harvard Health "The problem with tanning (and the myth of the base tan)", health.harvard.edu/blog/problem-tanning-myth-base-tan-2017041211528)
+2026-12-20 | Takuo Aoyagi 1974 pulse oximetry principle from removing pulse noise in earlobe dye cardiac-output measurement, Nihon Kohden, patent 29 Mar 1974 (APSF, apsf.org/article/pulse-oximeters-the-invention-that-changed-the-paradigm-of-patient-safety-around-the-world-a-japanese-perspective)
+2026-12-20 | Salk 1952 injected himself, wife, 3 sons in kitchen after boiling needles, also children at two Pittsburgh institutions, radio announcement 26 Mar 1953 (History.com "8 things you may not know about Jonas Salk")
+2026-12-20 | fingertip detects ~13 nm tall wrinkle pattern, 20 blindfolded participants, fingerprint ridges may convert texture to vibration (Skedung et al., Sci Rep 3:2617, 2013, PMC3771396)
+2026-12-20 | heart has intrinsic nervous system "little brain", thought to fine-tune rhythm, mapped in rat hearts, roles unclear (Science News "new 3-D map illuminates little brain within the heart")
