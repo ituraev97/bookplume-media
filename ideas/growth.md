@@ -251,9 +251,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 - MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
-## Last video — measured automatically (2026-12-13)
-"Your Hip Bone Is Really 3 Bones: Pelvis & Hip Bones Quiz": FIX in the next episode:
-- served at 1080p max (955 kbit/s) — upload the 1440p master (deliver.py)
+## Last video — measured automatically (2026-12-20)
+"Your Arm Nerves Form a Letter M: Brachial Plexus Quiz": FIX in the next episode:
+- served at 1080p max (870 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - VARIETY FIX (audit 2026-11-28): all 37 images in recent longs are Gray's Anatomy 1918 plates, 5–7 plates for 22–27 questions (one plate = 8 questions) → max 4 questions per plate, no figure used in the last 3 long videos, ≥ 30% non-Gray visuals (own SVG / templates/r3d models). The seahorse/hippocampus video (A6npycSe7yU) put its title topic at question 17 of 22 (~5:00) and not on the thumbnail → the structure named in the title comes first (≤ 60 s) and is on the thumbnail. All 4 long thumbnails = the same sunburst + red circle + "0/N?" sticker (Quiz.tsx) → rotate layouts, explainers get their own. Music: templates/long/audio_example.py and quiz/audio_quiz.py use fixed BPM/chords → tools/cinema library per episode. YouTube Shorts: 13 of 13 = the same "Can you name all N…?" template (YouTube median 66 views vs Instagram 1,815) → the mnemonic template stays mandatory on INSTAGRAM only; on YouTube max 1 of 3 daily slots per template and vary the title opener.
