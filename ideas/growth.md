@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-19)
+# FIX FIRST — automatic health check of this channel (2026-12-20)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,402,415 | 33 min | Othram Studios (86,500 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 1,823,468 | 19 min | Reality Glitch (33,200 subs, 6 mo) | What If You Swapped Bodies With An Abusive Father? | 8yOYDvUPW60
-- 836,097 | 13 min | FINAL SENSATION (877 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 668,056 | 12 min | Ancient Humans (2,790 subs, 4 mo) | Born the Same Year. At 38, One Body Measured 28 and Another 61 | CVzz0HZC4d0
-- 652,394 | 29 min | AFRO KOREAN STORIES BY ARIES (5,730 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
-- 540,706 | 11 min | Dr Danny Ash | Well-Read, Eventually. (18,800 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 532,594 | 51 min | mercy grace (5,240 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
-- 498,723 | 19 min | Niko (12,600 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 476,590 | 20 min | English with Ralph (20,800 subs, 3 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
-- 475,183 | 28 min | The Ben Azadi Show (4,720 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 411,269 | 59 min | Ali Explica (73,500 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 405,525 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 352,047 | 17 min | Hypo Room (74,200 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 334,528 | 17 min | Len Pocock (7,800 subs, 2 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
-- 324,962 | 14 min | ConChaser (41,600 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 2,427,561 | 33 min | Othram Studios (87,100 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 855,371 | 13 min | FINAL SENSATION (894 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 668,763 | 12 min | Ancient Humans (2,800 subs, 4 mo) | Born the Same Year. At 38, One Body Measured 28 and Another 61 | CVzz0HZC4d0
+- 658,625 | 29 min | AFRO KOREAN STORIES BY ARIES (5,770 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
+- 555,509 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,100 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 544,279 | 51 min | mercy grace (5,330 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
+- 533,227 | 19 min | Niko (14,500 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 486,194 | 20 min | English with Ralph (21,600 subs, 3 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
+- 481,758 | 28 min | The Ben Azadi Show (4,820 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 464,573 | 17 min | Hypo Room (75,700 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 452,029 | 59 min | Ali Explica (74,100 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 405,585 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
+- 339,458 | 17 min | Len Pocock (7,880 subs, 2 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
+- 328,089 | 14 min | ConChaser (41,700 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 311,670 | 64 min | The Book Club (94,600 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw

@@ -1,46 +1,45 @@
-# Ideas for today — 2026-12-19
+# Ideas for today — 2026-12-20
 
-Written automatically by the analytics dashboard. Verdict: Вся тяга — Shorts (13 696 просмотров из ленты Shorts, 3 536 из поиска за 28 дней, медиана Short 378), а 10 последних лонгов дали 0–8 просмотров при медиане 3.
+Written automatically by the analytics dashboard. Verdict: Тянут только Shorts (медиана 409; лучшие tocgT7DGFZI Sacral Plexus 998 и eOOCtwtsk1w Lumbar Plexus 895), а лонги стабильно 0–5 просмотров при медиане 3 (MgkbIcbqonk 1, cg-IVbneiK4 1).
 
-## 20261215-bookplume-2 · P1 · short
-**Cervical Plexus: 4 Sensory Branches, 1 Mnemonic #shorts**
+## 20261220-bookplume-1 · P1 · short
+**Brachial Plexus: 5 Roots to 5 Branches, 1 Mnemonic #shorts**
 
-Why: В поиске зрителей «cervical plexus» (22) и «cervical plexus anatomy» (17) — самый частый анатомический запрос канала; нервные сплетения с мнемоникой — рабочий тип (Posterior Cord 445).
-Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/cg-IVbneiK4
+Why: Топ-Shorts канала — плексусы (Sacral 998, Lumbar 895), а плечевое сплетение есть только в лонге MgkbIcbqonk (1 просм.).
+Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/eOOCtwtsk1w, https://youtu.be/MgkbIcbqonk
 
-## 20261219-bookplume-2 · P1 · short
-**Lumbar Plexus: 5 Nerves, 1 Mnemonic #shorts**
+## 20261220-bookplume-2 · P1 · short
+**Rotator Cuff: 4 Muscles, 1 Word — SITS #shorts**
 
-Why: Запрос «lumbar plexus» (12) в поиске зрителей; брахиальное и шейное сплетения уже есть, поясничного нет; Posterior Cord дал 445.
-Evidence: https://youtu.be/kgT2wxiKu7o
+Why: Тип «N структур, одно слово» (DATES zGpsRUncrDM 797, 1.95) работает лучше длинных списков.
+Evidence: https://youtu.be/zGpsRUncrDM, https://youtu.be/qSzi4gfBEtw
 
-## 20261219-bookplume-3 · P1 · short
-**External Carotid Artery: 8 Branches, 1 Mnemonic #shorts**
+## 20261220-bookplume-3 · P2 · short
+**12 Cranial Nerves: Sensory, Motor or Both? 1 Mnemonic #shorts**
 
-Why: Запрос «external carotid artery anat…» в поиске зрителей; ветви артерий — лучший тип (Subclavian 491, Abdominal Aorta 504).
-Evidence: https://youtu.be/7v2qMx_1U_8, https://youtu.be/hhFwL4buJYI
+Why: Trigeminal f4cv28fa-GU 347 (0.85), лонг Cranial Nerves TsnL6GqgpXY 4 — тема в поиске, формат мнемоники подходит.
+Evidence: https://youtu.be/f4cv28fa-GU, https://youtu.be/TsnL6GqgpXY
 
-## 20261218-bookplume-3 · P2 · short
-**Circle of Willis: 9 Arteries, 1 Mnemonic #shorts**
+## 20261220-bookplume-4 · P2 · short
+**8 Carpal Bones, 1 Mnemonic #shorts**
 
-Why: Circle of Willis ищут в поиске («circle of willis anatomy»); старый квиз-лонг 5SpFT0W_nkw собрал 175 — тема интересна, формат Short ещё не пробовали.
-Evidence: https://youtu.be/5SpFT0W_nkw
+Why: Кости руки — тема студентов; gbIRgrYTkSk «T8, T10, T12 - I Ate 10 Eggs at 12» 403 (0.99): мнемоника-фраза даёт около медианы.
+Evidence: https://youtu.be/gbIRgrYTkSk, https://youtu.be/WKLdPy4r5v4
 
-## 20261219-bookplume-5 · P3 · long
-**3 Plexuses, 3 Mnemonics: Cervical, Brachial, Lumbar (Nursing Exam Review)**
+## 20261220-bookplume-5 · P3 · long
+**What Happens When a Kidney Stone Gets Stuck? Second by Second**
 
-Why: Лонги 0–8 просмотров, но запросы «cervical plexus»/«lumbar plexus» дают 3 536 просмотров из поиска; сборник мнемоник-Shorts — по плану роста канала.
-Evidence: https://youtu.be/gbIRgrYTkSk, https://youtu.be/kgT2wxiKu7o
+Why: Радар: Human experience cEn3eaYSSBk «What happens when a kidney stone gets stuck?» выброс 3.09× (56 просм. за 32 ч); единственный лонг, т.к. три последних лонга ниже медианы.
+Evidence: https://youtu.be/cEn3eaYSSBk, https://youtu.be/RZa2xxYr4U0
 
 ## What works on this channel now
-- hhFwL4buJYI «Abdominal Aorta: 6 Branches, 1 Mnemonic» — 504 (score 1.33); kgT2wxiKu7o «Posterior Cord» — 445 (1.18); 7v2qMx_1U_8 «Subclavian Artery» — 491 (1.3).
-- gbIRgrYTkSk «Diaphragm Openings: T8, T10, T12 — I Ate 10 Eggs at 12» — 401 (1.06): мнемоника-фраза в заголовке.
-- Паттерн: артерии/нервы/ветви с числом ветвей и готовой фразой-мнемоникой; удержание топ-Shorts 46–52% (tocgT7DGFZI, eOOCtwtsk1w).
+- Shorts «Plexus: N Nerves, 1 Mnemonic»: tocgT7DGFZI 998 (2.44, удержание 46%), eOOCtwtsk1w 895 (2.19, удержание 52%).
+- zGpsRUncrDM «Posterior Mediastinum: 5 Contents, 1 Word — DATES» 797 (1.95), qSzi4gfBEtw Internal Iliac Artery 770 (1.88): одно слово-мнемоника в заголовке.
+- Паттерн: Shorts идут из ленты Shorts (13 508 просм. за 28 дн.) и поиска (3 540) — мнемоника по названию структуры.
 
 ## What does not work
-- Мышечные группы: 1FCzfd632TE Erector Spinae — 71 (0.19), TjSuNUrrV8g Mastication — 57 (0.15), OwsPabErrjc Thenar — 219 (0.58): последние три ниже медианы 378 — тип не рычаг, не больше одной идеи.
-- Лонги: MgkbIcbqonk, RZa2xxYr4U0, cg-IVbneiK4, vvCcsv2iwXY, WKLdPy4r5v4 — 0–5 просмотров каждый (≈9 мин): формат не находит зрителя.
-- Дубль шаблона «Can you name all N»: на YouTube он слабее мнемоник.
+- Последние Shorts 19 дек ниже медианы 409: jy8A6ZFQimg Celiac Trunk 62 (0.15), 9RS03Ozr5Y8 Levator Ani 287, vr57pBabT94 Coronary Arteries 235 — тип «артерии/мышцы без слова-мнемоники» не рычаг.
+- Лонги quiz и what-happens: MgkbIcbqonk 1, cg-IVbneiK4 1, g4gFPpm80Vc 0 — последние три лонга ниже/равны медиане 3.
 
 ## Fix
-Остановить лонги формата «What happens» (0–5 просмотров) до появления сборника мнемоник; усилить поисковые темы в Shorts.
+Не делать лонги QUIZ/WHAT HAPPENS каждые 2 дня, пока они дают 0–5 просмотров; ресурс — мнемоники-Shorts.
