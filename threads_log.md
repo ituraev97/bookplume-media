@@ -263,3 +263,8 @@
 2026-12-20 | Salk 1952 injected himself, wife, 3 sons in kitchen after boiling needles, also children at two Pittsburgh institutions, radio announcement 26 Mar 1953 (History.com "8 things you may not know about Jonas Salk")
 2026-12-20 | fingertip detects ~13 nm tall wrinkle pattern, 20 blindfolded participants, fingerprint ridges may convert texture to vibration (Skedung et al., Sci Rep 3:2617, 2013, PMC3771396)
 2026-12-20 | heart has intrinsic nervous system "little brain", thought to fine-tune rhythm, mapped in rat hearts, roles unclear (Science News "new 3-D map illuminates little brain within the heart")
+2026-12-21 | "never wake a sleepwalker" is a myth: not dangerous, harsh waking can confuse/scare, guide back to bed quietly (Cleveland Clinic "what to do if you or someone else is a sleepwalker")
+2026-12-21 | Charles Drew June 1940 doctorate "Banked Blood"; Blood for Britain Aug 1940-Jan 1941: 14,556 donations, 5,000+ liters plasma solution shipped (NLM profiles.nlm.nih.gov/spotlight/bg/feature/blood)
+2026-12-21 | Ötzi ~5,300 yrs old, 61 tattoos (knees, ankles, wrists, back), possible pain treatment/acupuncture-point match is a hypothesis (Smithsonian 2015)
+2026-12-21 | Al-Zahrawi (936-1013) Córdoba, 30-volume Al-Tasrif, 200+ surgical tools, ligature + internal catgut stitching, centuries before Paré (Annals of Saudi Medicine 2007, PMC6077085)
+2026-12-21 | olfactory sensory neurons replaced throughout life from basal cells, each lives ~30-60 days (Yale Guided Anatomy glossary)
