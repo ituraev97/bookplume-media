@@ -1,0 +1,34 @@
+{
+ "a378.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+  "content": "FIG. 378:  (recoloured color)"
+ },
+ "a382.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n385",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+  "content": "FIG. 382: The Temporalis; the zygomatic arch and Masseter have been removed (recoloured color)"
+ },
+ "a383.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n386",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+  "content": "FIG. 383: The Pterygoidei; the zygomatic arch and a portion of the ramus of the mandible have been removed (recoloured color)"
+ },
+ "a380.png": {
+  "source_page": "https://archive.org/details/anatomyofhumanbo00grayrich/page/n383",
+  "author": "Henry Gray; illustrations by Henry Vandyke Carter and others (Gray's Anatomy, 20th US edition, 1918, Lea & Febiger)",
+  "license": "Public domain (published 1918; Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT)",
+  "content": "FIG. 380: Muscles of the pharynx and cheek (recoloured color)"
+ },
+ "chew.png": {
+  "license": "own work, Book Plume (SVG)",
+  "source": "gen_schematic.py"
+ },
+ "face.png": {
+  "license": "own work, Book Plume (SVG)",
+  "source": "gen_schematic.py"
+ }
+}

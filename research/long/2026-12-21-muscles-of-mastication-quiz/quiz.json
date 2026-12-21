@@ -1,0 +1,1851 @@
+{
+ "title": "Muscles of Mastication Quiz: Can You Name All 24?",
+ "series": "Anatomy Quiz",
+ "count": 5,
+ "total": 24,
+ "intro": {
+  "s": 0,
+  "e": 18.97
+ },
+ "levels": [
+  {
+   "n": 1,
+   "name": "Chewing muscles",
+   "s": 19.49
+  },
+  {
+   "n": 2,
+   "name": "Face muscles",
+   "s": 153.84
+  },
+  {
+   "n": 3,
+   "name": "Jaw and small muscles",
+   "s": 292.75
+  },
+  {
+   "n": 4,
+   "name": "Expert",
+   "s": 423.82
+  }
+ ],
+ "items": [
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.9,
+    0.45,
+    0.41
+   ],
+   "pin": [
+    0.46,
+    0.405
+   ],
+   "hide": [
+    [
+     0.4,
+     0.32,
+     0.065,
+     0.07
+    ],
+    [
+     0.405,
+     0.37,
+     0.075,
+     0.08
+    ],
+    [
+     0.47,
+     0.335,
+     0.06,
+     0.06
+    ],
+    [
+     0.355,
+     0.405,
+     0.05,
+     0.045
+    ],
+    [
+     0.445,
+     0.61,
+     0.23,
+     0.04
+    ],
+    [
+     0.35,
+     0.325,
+     0.07,
+     0.115
+    ],
+    [
+     0.165,
+     0.475,
+     0.085,
+     0.03
+    ]
+   ],
+   "open": [
+    0,
+    1,
+    2
+   ],
+   "q": "Name this powerful chewing muscle on the side of the cheek.",
+   "options": [
+    "Masseter",
+    "Temporalis",
+    "Buccinator",
+    "Platysma"
+   ],
+   "a": 0,
+   "label": "Masseter",
+   "ask": "Number one. Name this powerful chewing muscle on the side of the cheek.",
+   "say": [
+    "It's the masseter.",
+    "It runs from the cheekbone down to the angle of the jaw, and it closes the mouth with great force."
+   ],
+   "n": 1,
+   "tQ": 22.31,
+   "tCount": 26.44,
+   "tReveal": 31.44,
+   "tEnd": 38.5
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a382.png",
+    "aspect": 1.2776898734177216
+   },
+   "zoom": [
+    1.3,
+    0.62,
+    0.4
+   ],
+   "pin": [
+    0.62,
+    0.33
+   ],
+   "hide": [
+    [
+     0.32,
+     0.55,
+     0.15,
+     0.085
+    ],
+    [
+     0.47,
+     0.455,
+     0.17,
+     0.095
+    ],
+    [
+     0.64,
+     0.4,
+     0.2,
+     0.095
+    ],
+    [
+     0.6,
+     0.72,
+     0.15,
+     0.08
+    ]
+   ],
+   "open": [
+    0,
+    1,
+    2
+   ],
+   "q": "Name this fan-shaped muscle on the side of the skull.",
+   "options": [
+    "Temporalis",
+    "Masseter",
+    "Frontalis",
+    "Medial pterygoid"
+   ],
+   "a": 0,
+   "label": "Temporalis",
+   "ask": "Number two. Name this fan-shaped muscle on the side of the skull.",
+   "say": [
+    "It's the temporalis.",
+    "Its fibres converge under the cheekbone and attach to the coronoid process of the jaw."
+   ],
+   "n": 2,
+   "tQ": 38.48,
+   "tCount": 42.27,
+   "tReveal": 47.27,
+   "tEnd": 53.99
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a383.png",
+    "aspect": 1.2876712328767124
+   },
+   "zoom": [
+    1.7,
+    0.6,
+    0.45
+   ],
+   "pin": [
+    0.585,
+    0.37
+   ],
+   "hide": [
+    [
+     0.47,
+     0.31,
+     0.09,
+     0.08
+    ],
+    [
+     0.61,
+     0.395,
+     0.08,
+     0.07
+    ],
+    [
+     0.5,
+     0.5,
+     0.12,
+     0.09
+    ],
+    [
+     0.51,
+     0.62,
+     0.09,
+     0.08
+    ],
+    [
+     0.6,
+     0.72,
+     0.07,
+     0.08
+    ]
+   ],
+   "open": [
+    0,
+    1,
+    2
+   ],
+   "old": "pterygoideus externus",
+   "q": "This muscle runs sideways to the jaw joint. Which chewing muscle is it?",
+   "options": [
+    "Lateral pterygoid",
+    "Medial pterygoid",
+    "Masseter",
+    "Temporalis"
+   ],
+   "a": 0,
+   "label": "Lateral pterygoid",
+   "ask": "Number three. This muscle runs sideways to the jaw joint. Which chewing muscle is it?",
+   "say": [
+    "It's the lateral pterygoid.",
+    "This atlas calls it the pterygoideus externus.",
+    "It's the one chewing muscle that helps open the mouth, and it pulls the jaw forward."
+   ],
+   "n": 3,
+   "tQ": 53.94,
+   "tCount": 58.98,
+   "tReveal": 63.98,
+   "tEnd": 73.44
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a383.png",
+    "aspect": 1.2876712328767124
+   },
+   "zoom": [
+    1.7,
+    0.6,
+    0.7
+   ],
+   "pin": [
+    0.56,
+    0.82
+   ],
+   "hide": [
+    [
+     0.47,
+     0.31,
+     0.09,
+     0.08
+    ],
+    [
+     0.61,
+     0.395,
+     0.08,
+     0.07
+    ],
+    [
+     0.5,
+     0.5,
+     0.12,
+     0.09
+    ],
+    [
+     0.51,
+     0.62,
+     0.09,
+     0.08
+    ],
+    [
+     0.6,
+     0.72,
+     0.07,
+     0.08
+    ]
+   ],
+   "open": [
+    3,
+    4
+   ],
+   "old": "pterygoideus internus",
+   "q": "This muscle sits on the inner surface of the jaw. Name it.",
+   "options": [
+    "Medial pterygoid",
+    "Lateral pterygoid",
+    "Masseter",
+    "Buccinator"
+   ],
+   "a": 0,
+   "label": "Medial pterygoid",
+   "ask": "Number four. This muscle sits on the inner surface of the jaw. Name it.",
+   "say": [
+    "It's the medial pterygoid.",
+    "This atlas calls it the pterygoideus internus.",
+    "It closes the jaw, and it teams up with the masseter to form a sling around the angle of the mandible."
+   ],
+   "n": 4,
+   "tQ": 73.41,
+   "tCount": 77.58,
+   "tReveal": 82.58,
+   "tEnd": 92.72
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a382.png",
+    "aspect": 1.2776898734177216
+   },
+   "zoom": [
+    1.3,
+    0.62,
+    0.4
+   ],
+   "pin": [
+    0.62,
+    0.33
+   ],
+   "hide": [
+    [
+     0.32,
+     0.55,
+     0.15,
+     0.085
+    ],
+    [
+     0.47,
+     0.455,
+     0.17,
+     0.095
+    ],
+    [
+     0.64,
+     0.4,
+     0.2,
+     0.095
+    ],
+    [
+     0.6,
+     0.72,
+     0.15,
+     0.08
+    ]
+   ],
+   "open": [
+    0,
+    1,
+    2
+   ],
+   "q": "One nerve supplies all four chewing muscles. Which one?",
+   "options": [
+    "Mandibular nerve (V3)",
+    "Facial nerve (VII)",
+    "Maxillary nerve (V2)",
+    "Hypoglossal nerve (XII)"
+   ],
+   "a": 0,
+   "label": "Mandibular nerve (V3)",
+   "ask": "Number five. One nerve supplies all four chewing muscles. Which one?",
+   "say": [
+    "The mandibular nerve, V three.",
+    "It's the third branch of the trigeminal nerve. The facial nerve does the face, and the trigeminal nerve does the chewing."
+   ],
+   "n": 5,
+   "tQ": 92.69,
+   "tCount": 97.1,
+   "tReveal": 102.1,
+   "tEnd": 111.33
+  },
+  {
+   "level": 0,
+   "plate": {
+    "src": "plates/a382.png",
+    "aspect": 1.2776898734177216
+   },
+   "zoom": [
+    2.0,
+    0.33,
+    0.78
+   ],
+   "pin": [
+    0.325,
+    0.755
+   ],
+   "hide": [
+    [
+     0.29,
+     0.78,
+     0.14,
+     0.1
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "The temporalis tendon attaches to this part of the jaw. Name it.",
+   "options": [
+    "Coronoid process",
+    "Mandibular condyle",
+    "Angle of the mandible",
+    "Mental protuberance"
+   ],
+   "a": 0,
+   "label": "Coronoid process",
+   "ask": "Number six. The temporalis tendon attaches to this part of the jaw. Name it.",
+   "say": [
+    "The coronoid process.",
+    "It's the pointed part at the front of the ramus. The condyle is the one behind it, in the joint."
+   ],
+   "n": 6,
+   "tQ": 111.3,
+   "tCount": 116.17,
+   "tReveal": 121.17,
+   "tEnd": 128.45
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.7,
+    0.42,
+    0.15
+   ],
+   "pin": [
+    0.43,
+    0.115
+   ],
+   "hide": [
+    [
+     0.33,
+     0.105,
+     0.11,
+     0.065
+    ],
+    [
+     0.69,
+     0.27,
+     0.1,
+     0.09
+    ],
+    [
+     0.215,
+     0.245,
+     0.06,
+     0.09
+    ],
+    [
+     0.15,
+     0.183,
+     0.13,
+     0.03
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This muscle raises your eyebrows and wrinkles your forehead. Name it.",
+   "options": [
+    "Frontalis",
+    "Occipitalis",
+    "Procerus",
+    "Corrugator"
+   ],
+   "a": 0,
+   "label": "Frontalis",
+   "ask": "Number seven. This muscle raises your eyebrows and wrinkles your forehead. Name it.",
+   "say": [
+    "It's the frontalis.",
+    "It gives your face a look of surprise, and it's supplied by the temporal branch of the facial nerve."
+   ],
+   "n": 7,
+   "tQ": 156.69,
+   "tCount": 161.69,
+   "tReveal": 166.69,
+   "tEnd": 173.6
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.9,
+    0.36,
+    0.25
+   ],
+   "pin": [
+    0.44,
+    0.255
+   ],
+   "hide": [
+    [
+     0.385,
+     0.2,
+     0.05,
+     0.055
+    ],
+    [
+     0.3,
+     0.245,
+     0.115,
+     0.05
+    ],
+    [
+     0.24,
+     0.395,
+     0.075,
+     0.045
+    ],
+    [
+     0.27,
+     0.435,
+     0.045,
+     0.025
+    ],
+    [
+     0.15,
+     0.183,
+     0.13,
+     0.03
+    ],
+    [
+     0.215,
+     0.245,
+     0.06,
+     0.09
+    ]
+   ],
+   "open": [
+    0,
+    1
+   ],
+   "q": "This ring of muscle closes your eyelids. Name it.",
+   "options": [
+    "Orbicularis oculi",
+    "Orbicularis oris",
+    "Corrugator",
+    "Procerus"
+   ],
+   "a": 0,
+   "label": "Orbicularis oculi",
+   "ask": "Number eight. This ring of muscle closes your eyelids. Name it.",
+   "say": [
+    "It's the orbicularis oculi.",
+    "Oculi means of the eye. It closes the eyelids, and it's the muscle behind squinting and blinking."
+   ],
+   "n": 8,
+   "tQ": 173.63,
+   "tCount": 177.36,
+   "tReveal": 182.36,
+   "tEnd": 190.41
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    2.0,
+    0.33,
+    0.42
+   ],
+   "pin": [
+    0.325,
+    0.415
+   ],
+   "hide": [
+    [
+     0.24,
+     0.395,
+     0.075,
+     0.045
+    ],
+    [
+     0.27,
+     0.435,
+     0.045,
+     0.025
+    ],
+    [
+     0.385,
+     0.2,
+     0.05,
+     0.055
+    ],
+    [
+     0.3,
+     0.245,
+     0.115,
+     0.05
+    ],
+    [
+     0.355,
+     0.405,
+     0.05,
+     0.045
+    ],
+    [
+     0.165,
+     0.475,
+     0.085,
+     0.03
+    ],
+    [
+     0.36,
+     0.42,
+     0.065,
+     0.025
+    ]
+   ],
+   "open": [
+    2,
+    3
+   ],
+   "q": "Kissing and whistling use this muscle around the mouth. Name it.",
+   "options": [
+    "Orbicularis oris",
+    "Buccinator",
+    "Mentalis",
+    "Risorius"
+   ],
+   "a": 0,
+   "label": "Orbicularis oris",
+   "ask": "Number nine. Kissing and whistling use this muscle around the mouth. Name it.",
+   "say": [
+    "It's the orbicularis oris.",
+    "Oris means of the mouth. It's a sphincter that closes and puckers the lips."
+   ],
+   "n": 9,
+   "tQ": 190.38,
+   "tCount": 194.85,
+   "tReveal": 199.85,
+   "tEnd": 206.58
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    2.0,
+    0.38,
+    0.4
+   ],
+   "pin": [
+    0.42,
+    0.34
+   ],
+   "hide": [
+    [
+     0.35,
+     0.325,
+     0.07,
+     0.115
+    ],
+    [
+     0.36,
+     0.42,
+     0.065,
+     0.025
+    ],
+    [
+     0.165,
+     0.475,
+     0.085,
+     0.03
+    ],
+    [
+     0.445,
+     0.61,
+     0.23,
+     0.04
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Which muscle lifts the corner of your mouth when you smile?",
+   "options": [
+    "Zygomaticus",
+    "Risorius",
+    "Mentalis",
+    "Platysma"
+   ],
+   "a": 0,
+   "label": "Zygomaticus",
+   "ask": "Number ten. Which muscle lifts the corner of your mouth when you smile?",
+   "say": [
+    "The zygomaticus.",
+    "It runs from the cheekbone to the corner of the mouth, and it pulls the corner up and back."
+   ],
+   "n": 10,
+   "tQ": 206.52,
+   "tCount": 210.42,
+   "tReveal": 215.42,
+   "tEnd": 221.84
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a380.png",
+    "aspect": 0.6172922252010724
+   },
+   "zoom": [
+    1.6,
+    0.55,
+    0.42
+   ],
+   "pin": [
+    0.5,
+    0.43
+   ],
+   "hide": [
+    [
+     0.455,
+     0.355,
+     0.2,
+     0.07
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This cheek muscle keeps food between your teeth while you chew. Name it.",
+   "options": [
+    "Buccinator",
+    "Masseter",
+    "Zygomaticus",
+    "Risorius"
+   ],
+   "a": 0,
+   "label": "Buccinator",
+   "ask": "Number eleven. This cheek muscle keeps food between your teeth while you chew. Name it.",
+   "say": [
+    "It's the buccinator.",
+    "It also helps when you blow, which is why it's called the trumpeter's muscle."
+   ],
+   "n": 11,
+   "tQ": 221.82,
+   "tCount": 226.73,
+   "tReveal": 231.73,
+   "tEnd": 237.65
+  },
+  {
+   "level": 1,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.9,
+    0.36,
+    0.25
+   ],
+   "pin": [
+    0.44,
+    0.255
+   ],
+   "hide": [
+    [
+     0.385,
+     0.2,
+     0.05,
+     0.055
+    ],
+    [
+     0.3,
+     0.245,
+     0.115,
+     0.05
+    ],
+    [
+     0.24,
+     0.395,
+     0.075,
+     0.045
+    ],
+    [
+     0.27,
+     0.435,
+     0.045,
+     0.025
+    ],
+    [
+     0.33,
+     0.105,
+     0.11,
+     0.065
+    ],
+    [
+     0.35,
+     0.325,
+     0.07,
+     0.115
+    ]
+   ],
+   "open": [
+    0,
+    1
+   ],
+   "q": "One nerve supplies all the muscles of facial expression. Which one?",
+   "options": [
+    "Facial nerve (VII)",
+    "Trigeminal nerve (V)",
+    "Glossopharyngeal nerve (IX)",
+    "Accessory nerve (XI)"
+   ],
+   "a": 0,
+   "label": "Facial nerve (VII)",
+   "ask": "Number twelve. One nerve supplies all the muscles of facial expression. Which one?",
+   "say": [
+    "The facial nerve, number seven.",
+    "Remember it this way. V three chews, and seven makes faces."
+   ],
+   "n": 12,
+   "tQ": 237.6,
+   "tCount": 242.8,
+   "tReveal": 247.8,
+   "tEnd": 253.78
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a383.png",
+    "aspect": 1.2876712328767124
+   },
+   "zoom": [
+    2.2,
+    0.76,
+    0.46
+   ],
+   "pin": [
+    0.745,
+    0.445
+   ],
+   "hide": [
+    [
+     0.7,
+     0.395,
+     0.075,
+     0.04
+    ],
+    [
+     0.645,
+     0.625,
+     0.045,
+     0.17
+    ],
+    [
+     0.58,
+     0.86,
+     0.11,
+     0.09
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "Name this knob at the top of the jaw. It sits in the jaw joint.",
+   "options": [
+    "Condyle",
+    "Coronoid process",
+    "Angle",
+    "Ramus"
+   ],
+   "a": 0,
+   "label": "Condyle",
+   "ask": "Number thirteen. Name this knob at the top of the jaw. It sits in the jaw joint.",
+   "say": [
+    "The condyle.",
+    "It fits into the mandibular fossa of the temporal bone, and together they make the temporomandibular joint."
+   ],
+   "n": 13,
+   "tQ": 297.66,
+   "tCount": 302.58,
+   "tReveal": 307.58,
+   "tEnd": 315.06
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a383.png",
+    "aspect": 1.2876712328767124
+   },
+   "zoom": [
+    2.0,
+    0.67,
+    0.72
+   ],
+   "pin": [
+    0.667,
+    0.6
+   ],
+   "hide": [
+    [
+     0.7,
+     0.395,
+     0.075,
+     0.04
+    ],
+    [
+     0.645,
+     0.625,
+     0.045,
+     0.17
+    ],
+    [
+     0.58,
+     0.86,
+     0.11,
+     0.09
+    ]
+   ],
+   "open": [
+    1
+   ],
+   "q": "Masseter and medial pterygoid both attach to this vertical part of the jaw. Name it.",
+   "options": [
+    "Ramus",
+    "Body",
+    "Angle",
+    "Condyle"
+   ],
+   "a": 0,
+   "label": "Ramus",
+   "ask": "Number fourteen. The masseter and medial pterygoid both attach to this vertical part of the jaw. Name it.",
+   "say": [
+    "The ramus.",
+    "The masseter attaches to its outer surface, and the medial pterygoid to its inner surface."
+   ],
+   "n": 14,
+   "tQ": 315.09,
+   "tCount": 321.49,
+   "tReveal": 326.49,
+   "tEnd": 333.14
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a383.png",
+    "aspect": 1.2876712328767124
+   },
+   "zoom": [
+    2.3,
+    0.74,
+    0.4
+   ],
+   "pin": [
+    0.69,
+    0.418
+   ],
+   "hide": [
+    [
+     0.66,
+     0.36,
+     0.1,
+     0.05
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This pad of cartilage sits between the condyle and the skull. Name it.",
+   "options": [
+    "Articular disc",
+    "Meniscus of the knee",
+    "Mandibular fossa",
+    "Coronoid process"
+   ],
+   "a": 0,
+   "label": "Articular disc",
+   "ask": "Number fifteen. This pad of cartilage sits between the condyle and the skull. Name it.",
+   "say": [
+    "The articular disc.",
+    "It splits the jaw joint into an upper and a lower compartment. The lateral pterygoid attaches to it, and pulls it forward when you open wide."
+   ],
+   "n": 15,
+   "tQ": 333.13,
+   "tCount": 338.21,
+   "tReveal": 343.21,
+   "tEnd": 353.17
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    2.0,
+    0.3,
+    0.47
+   ],
+   "pin": [
+    0.275,
+    0.49
+   ],
+   "hide": [
+    [
+     0.165,
+     0.475,
+     0.085,
+     0.03
+    ],
+    [
+     0.36,
+     0.42,
+     0.065,
+     0.025
+    ],
+    [
+     0.35,
+     0.325,
+     0.07,
+     0.115
+    ],
+    [
+     0.24,
+     0.395,
+     0.075,
+     0.045
+    ],
+    [
+     0.27,
+     0.435,
+     0.045,
+     0.025
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This small muscle pushes up the skin of your chin. Name it.",
+   "options": [
+    "Mentalis",
+    "Risorius",
+    "Zygomaticus",
+    "Orbicularis oris"
+   ],
+   "a": 0,
+   "label": "Mentalis",
+   "ask": "Number sixteen. This small muscle pushes up the skin of your chin. Name it.",
+   "say": [
+    "The mentalis.",
+    "It raises the chin skin and pushes out the lower lip, the pouting muscle."
+   ],
+   "n": 16,
+   "tQ": 353.15,
+   "tCount": 357.59,
+   "tReveal": 362.59,
+   "tEnd": 368.4
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    2.0,
+    0.43,
+    0.45
+   ],
+   "pin": [
+    0.455,
+    0.435
+   ],
+   "hide": [
+    [
+     0.36,
+     0.42,
+     0.065,
+     0.025
+    ],
+    [
+     0.35,
+     0.325,
+     0.07,
+     0.115
+    ],
+    [
+     0.355,
+     0.405,
+     0.05,
+     0.045
+    ],
+    [
+     0.165,
+     0.475,
+     0.085,
+     0.03
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This muscle pulls the corner of the mouth sideways, like a grin. Name it.",
+   "options": [
+    "Risorius",
+    "Zygomaticus",
+    "Buccinator",
+    "Mentalis"
+   ],
+   "a": 0,
+   "label": "Risorius",
+   "ask": "Number seventeen. This muscle pulls the corner of the mouth sideways, like a grin. Name it.",
+   "say": [
+    "The risorius.",
+    "It comes from Latin for laughter. The zygomaticus pulls the corner up, and the risorius pulls it straight back."
+   ],
+   "n": 17,
+   "tQ": 368.39,
+   "tCount": 373.82,
+   "tReveal": 378.82,
+   "tEnd": 386.75
+  },
+  {
+   "level": 2,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    2.2,
+    0.3,
+    0.22
+   ],
+   "pin": [
+    0.3,
+    0.205
+   ],
+   "hide": [
+    [
+     0.15,
+     0.183,
+     0.13,
+     0.03
+    ],
+    [
+     0.215,
+     0.245,
+     0.06,
+     0.09
+    ],
+    [
+     0.33,
+     0.105,
+     0.11,
+     0.065
+    ],
+    [
+     0.385,
+     0.2,
+     0.05,
+     0.055
+    ],
+    [
+     0.3,
+     0.245,
+     0.115,
+     0.05
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This small muscle pulls your eyebrows together when you frown. Name it.",
+   "options": [
+    "Corrugator",
+    "Procerus",
+    "Frontalis",
+    "Orbicularis oculi"
+   ],
+   "a": 0,
+   "label": "Corrugator supercilii",
+   "ask": "Number eighteen. This small muscle pulls your eyebrows together when you frown. Name it.",
+   "say": [
+    "The corrugator supercilii.",
+    "It draws the eyebrows together and down. The procerus is next to it, and it wrinkles the bridge of the nose."
+   ],
+   "n": 18,
+   "tQ": 386.73,
+   "tCount": 391.83,
+   "tReveal": 396.83,
+   "tEnd": 405.25
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.6,
+    0.55,
+    0.68
+   ],
+   "pin": [
+    0.47,
+    0.69
+   ],
+   "hide": [
+    [
+     0.445,
+     0.61,
+     0.23,
+     0.04
+    ],
+    [
+     0.55,
+     0.405,
+     0.1,
+     0.07
+    ],
+    [
+     0.67,
+     0.565,
+     0.14,
+     0.175
+    ],
+    [
+     0.4,
+     0.32,
+     0.065,
+     0.07
+    ],
+    [
+     0.405,
+     0.37,
+     0.075,
+     0.08
+    ],
+    [
+     0.47,
+     0.335,
+     0.06,
+     0.06
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This thin sheet tenses the skin of your neck. Name it.",
+   "options": [
+    "Platysma",
+    "Sternocleidomastoid",
+    "Trapezius",
+    "Masseter"
+   ],
+   "a": 0,
+   "label": "Platysma",
+   "ask": "Number nineteen. Expert level. This thin sheet tenses the skin of your neck. Name it.",
+   "say": [
+    "The platysma.",
+    "It's a muscle of facial expression, even though it covers the neck. It's supplied by the cervical branch of the facial nerve."
+   ],
+   "n": 19,
+   "tQ": 427.72,
+   "tCount": 432.79,
+   "tReveal": 437.79,
+   "tEnd": 446.33
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.6,
+    0.68,
+    0.5
+   ],
+   "pin": [
+    0.665,
+    0.47
+   ],
+   "hide": [
+    [
+     0.55,
+     0.405,
+     0.1,
+     0.07
+    ],
+    [
+     0.67,
+     0.565,
+     0.14,
+     0.175
+    ],
+    [
+     0.445,
+     0.61,
+     0.23,
+     0.04
+    ],
+    [
+     0.69,
+     0.27,
+     0.1,
+     0.09
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This muscle turns your head to the opposite side. Which nerve supplies it?",
+   "options": [
+    "Accessory nerve (XI)",
+    "Facial nerve (VII)",
+    "Vagus nerve (X)",
+    "Hypoglossal nerve (XII)"
+   ],
+   "a": 0,
+   "label": "Accessory nerve (XI)",
+   "ask": "Number twenty. This muscle turns your head to the opposite side. Which nerve supplies it?",
+   "say": [
+    "The accessory nerve, number eleven.",
+    "That's the sternocleidomastoid. The trapezius gets the same nerve, so a weak shoulder shrug and a weak head turn go together."
+   ],
+   "n": 20,
+   "tQ": 446.39,
+   "tCount": 451.58,
+   "tReveal": 456.58,
+   "tEnd": 466.28
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a380.png",
+    "aspect": 0.6172922252010724
+   },
+   "zoom": [
+    1.6,
+    0.55,
+    0.42
+   ],
+   "pin": [
+    0.5,
+    0.43
+   ],
+   "hide": [
+    [
+     0.455,
+     0.355,
+     0.2,
+     0.07
+    ]
+   ],
+   "open": [],
+   "q": "The buccinator sits in the cheek and you use it to chew. Which nerve moves it?",
+   "options": [
+    "Facial nerve (VII)",
+    "Mandibular nerve (V3)",
+    "Maxillary nerve (V2)",
+    "Hypoglossal nerve (XII)"
+   ],
+   "a": 0,
+   "label": "Facial nerve (VII)",
+   "ask": "Number twenty one. The buccinator sits in the cheek and you use it to chew. Which nerve moves it?",
+   "say": [
+    "The facial nerve, number seven.",
+    "It's a trap. The buccinator is a facial expression muscle. The buccal nerve from V three only gives it feeling, not movement."
+   ],
+   "n": 21,
+   "tQ": 466.28,
+   "tCount": 471.75,
+   "tReveal": 476.75,
+   "tEnd": 486.63
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.6,
+    0.55,
+    0.68
+   ],
+   "pin": [
+    0.47,
+    0.69
+   ],
+   "hide": [
+    [
+     0.445,
+     0.61,
+     0.23,
+     0.04
+    ],
+    [
+     0.55,
+     0.405,
+     0.1,
+     0.07
+    ],
+    [
+     0.67,
+     0.565,
+     0.14,
+     0.175
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "The platysma is supplied by which branch of the facial nerve?",
+   "options": [
+    "Cervical branch",
+    "Buccal branch",
+    "Zygomatic branch",
+    "Temporal branch"
+   ],
+   "a": 0,
+   "label": "Cervical branch",
+   "ask": "Number twenty two. The platysma is supplied by which branch of the facial nerve?",
+   "say": [
+    "The cervical branch.",
+    "It's the lowest of the five branches. We'll meet all five in the memory trick."
+   ],
+   "n": 22,
+   "tQ": 486.6,
+   "tCount": 491.2,
+   "tReveal": 496.2,
+   "tEnd": 502.29
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a378.png",
+    "aspect": 0.8920286798819064
+   },
+   "zoom": [
+    1.7,
+    0.76,
+    0.4
+   ],
+   "pin": [
+    0.775,
+    0.405
+   ],
+   "hide": [
+    [
+     0.69,
+     0.27,
+     0.1,
+     0.09
+    ],
+    [
+     0.57,
+     0.2,
+     0.09,
+     0.04
+    ],
+    [
+     0.33,
+     0.105,
+     0.11,
+     0.065
+    ]
+   ],
+   "open": [
+    0
+   ],
+   "q": "This muscle pulls the scalp backward. Name it.",
+   "options": [
+    "Occipitalis",
+    "Frontalis",
+    "Auricularis superior",
+    "Temporalis"
+   ],
+   "a": 0,
+   "label": "Occipitalis",
+   "ask": "Number twenty three. This muscle pulls the scalp backward. Name it.",
+   "say": [
+    "The occipitalis.",
+    "It works with the frontalis, and a flat tendon between them, the galea aponeurotica, joins the two."
+   ],
+   "n": 23,
+   "tQ": 502.27,
+   "tCount": 506.14,
+   "tReveal": 511.14,
+   "tEnd": 518.99
+  },
+  {
+   "level": 3,
+   "plate": {
+    "src": "plates/a382.png",
+    "aspect": 1.2776898734177216
+   },
+   "zoom": [
+    1.5,
+    0.72,
+    0.55
+   ],
+   "pin": [
+    0.76,
+    0.6
+   ],
+   "hide": [],
+   "open": [],
+   "q": "The temporalis retracts the jaw. Which fibres do that job?",
+   "options": [
+    "Posterior fibres",
+    "Anterior fibres",
+    "Deep fibres",
+    "None of them"
+   ],
+   "a": 0,
+   "label": "Posterior fibres",
+   "ask": "Number twenty four. Last one. The temporalis retracts the jaw. Which fibres do that job?",
+   "say": [
+    "The posterior fibres.",
+    "They run almost horizontally, so they pull the jaw back. The anterior fibres run more vertically, and they lift the jaw."
+   ],
+   "n": 24,
+   "tQ": 518.98,
+   "tCount": 524.95,
+   "tReveal": 529.95,
+   "tEnd": 539.04
+  }
+ ],
+ "mnemos": [
+  {
+   "kicker": "MEMORY TRICK \u00b7 NAME ALL 4",
+   "title": "Chewing: MTML",
+   "plate": {
+    "src": "plates/chew.png",
+    "aspect": 1
+   },
+   "line": "My Teeth Mash Lunch",
+   "rows": [
+    {
+     "tag": "M",
+     "name": "Masseter",
+     "cue": "M \u00b7 closes the jaw",
+     "pin": [
+      0.52,
+      0.65
+     ],
+     "dir": "l",
+     "off": [
+      -30,
+      -60
+     ],
+     "t": 133.34
+    },
+    {
+     "tag": "T",
+     "name": "Temporalis",
+     "cue": "T \u00b7 closes + retracts",
+     "pin": [
+      0.64,
+      0.3
+     ],
+     "dir": "l",
+     "off": [
+      -30,
+      -70
+     ],
+     "t": 135.67
+    },
+    {
+     "tag": "M",
+     "name": "Medial pterygoid",
+     "cue": "M \u00b7 closes, inner side",
+     "pin": [
+      0.655,
+      0.72
+     ],
+     "dir": "l",
+     "off": [
+      -20,
+      90
+     ],
+     "t": 139.9
+    },
+    {
+     "tag": "L",
+     "name": "Lateral pterygoid",
+     "cue": "L \u00b7 opens the mouth",
+     "pin": [
+      0.61,
+      0.535
+     ],
+     "dir": "r",
+     "off": [
+      40,
+      -40
+     ],
+     "t": 143.86
+    }
+   ],
+   "s": 128.38,
+   "lineT": 147.55,
+   "e": 153.6
+  },
+  {
+   "kicker": "MEMORY TRICK \u00b7 NAME ALL 5",
+   "title": "Facial nerve: Two Zebras Bit My Cousin",
+   "plate": {
+    "src": "plates/face.png",
+    "aspect": 1
+   },
+   "line": "Two Zebras Bit My Cousin",
+   "rows": [
+    {
+     "tag": "T",
+     "name": "Temporal",
+     "cue": "T \u00b7 forehead and eyebrow",
+     "pin": [
+      0.562,
+      0.225
+     ],
+     "dir": "r",
+     "off": [
+      40,
+      -20
+     ],
+     "t": 259.44
+    },
+    {
+     "tag": "Z",
+     "name": "Zygomatic",
+     "cue": "Z \u00b7 cheekbone and eye",
+     "pin": [
+      0.455,
+      0.352
+     ],
+     "dir": "l",
+     "off": [
+      -40,
+      -40
+     ],
+     "t": 262.26
+    },
+    {
+     "tag": "B",
+     "name": "Buccal",
+     "cue": "B \u00b7 cheek and mouth",
+     "pin": [
+      0.385,
+      0.519
+     ],
+     "dir": "l",
+     "off": [
+      -40,
+      20
+     ],
+     "t": 266.02
+    },
+    {
+     "tag": "M",
+     "name": "Marginal mandibular",
+     "cue": "M \u00b7 lower lip and chin",
+     "pin": [
+      0.41,
+      0.654
+     ],
+     "dir": "r",
+     "off": [
+      60,
+      0
+     ],
+     "t": 269.02
+    },
+    {
+     "tag": "C",
+     "name": "Cervical",
+     "cue": "C \u00b7 the platysma",
+     "pin": [
+      0.603,
+      0.78
+     ],
+     "dir": "r",
+     "off": [
+      40,
+      60
+     ],
+     "t": 273.13
+    }
+   ],
+   "s": 253.72,
+   "lineT": 276.18,
+   "e": 282.56
+  },
+  {
+   "kicker": "MEMORY TRICK \u00b7 3 CLOSE, 1 OPENS",
+   "title": "Lateral Lowers",
+   "plate": {
+    "src": "plates/chew.png",
+    "aspect": 1
+   },
+   "line": "Three close the jaw. Lateral lowers it.",
+   "rows": [
+    {
+     "tag": "C",
+     "name": "Masseter",
+     "cue": "closes",
+     "pin": [
+      0.52,
+      0.65
+     ],
+     "dir": "l",
+     "off": [
+      -30,
+      -60
+     ],
+     "t": 410.81
+    },
+    {
+     "tag": "C",
+     "name": "Temporalis",
+     "cue": "closes",
+     "pin": [
+      0.64,
+      0.3
+     ],
+     "dir": "l",
+     "off": [
+      -30,
+      -70
+     ],
+     "t": 412.35
+    },
+    {
+     "tag": "C",
+     "name": "Medial pterygoid",
+     "cue": "closes",
+     "pin": [
+      0.655,
+      0.72
+     ],
+     "dir": "l",
+     "off": [
+      -20,
+      90
+     ],
+     "t": 414.24
+    },
+    {
+     "tag": "O",
+     "name": "Lateral pterygoid",
+     "cue": "lowers = opens",
+     "pin": [
+      0.61,
+      0.535
+     ],
+     "dir": "r",
+     "off": [
+      40,
+      -40
+     ],
+     "t": 416.38
+    }
+   ],
+   "s": 405.2,
+   "lineT": 420.2,
+   "e": 423.59
+  }
+ ],
+ "cta": {
+  "s": 282.4,
+  "e": 292.16
+ },
+ "outro": {
+  "s": 539.46,
+  "e": 558.69
+ },
+ "hook": [
+  {
+   "t": 1.77,
+   "a": "3 CLOSE",
+   "b": "the jaw"
+  },
+  {
+   "t": 3.76,
+   "a": "1 OPENS",
+   "b": "the mouth"
+  }
+ ],
+ "rulesT": 5.79,
+ "next": "What happens when you hold your breath",
+ "bands": [
+  [
+   "0\u20138",
+   "Keep practising"
+  ],
+  [
+   "9\u201315",
+   "Solid"
+  ],
+  [
+   "16\u201323",
+   "Strong"
+  ],
+  [
+   "24/24",
+   "Jaw pro"
+  ]
+ ],
+ "thumb": {
+  "big": "WHICH ONE OPENS?",
+  "sub": "MUSCLES OF MASTICATION QUIZ",
+  "q": 4,
+  "zoom": 1.6,
+  "hl": 0,
+  "bg": "yellow"
+ },
+ "rules": [
+  "5 seconds each",
+  "Keep score",
+  "It gets harder"
+ ],
+ "end": 558.69,
+ "introImg": "plates/chew.png"
+}
