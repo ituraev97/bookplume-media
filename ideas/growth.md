@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-20)
+# FIX FIRST — automatic health check of this channel (2026-12-21)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,427,561 | 33 min | Othram Studios (87,100 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 855,371 | 13 min | FINAL SENSATION (894 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 668,763 | 12 min | Ancient Humans (2,800 subs, 4 mo) | Born the Same Year. At 38, One Body Measured 28 and Another 61 | CVzz0HZC4d0
-- 658,625 | 29 min | AFRO KOREAN STORIES BY ARIES (5,770 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
-- 555,509 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,100 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 544,279 | 51 min | mercy grace (5,330 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
-- 533,227 | 19 min | Niko (14,500 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 486,194 | 20 min | English with Ralph (21,600 subs, 3 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
-- 481,758 | 28 min | The Ben Azadi Show (4,820 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 464,573 | 17 min | Hypo Room (75,700 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 452,029 | 59 min | Ali Explica (74,100 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 405,585 | 14 min | Dr. Edward Mitchell (3,230 subs, 2 mo) | 99% of People Don’t Know This. Even 2 Eggs Every Day will start IRREVERSIBLE processes in your BODY! | BI214rypHJ4
-- 339,458 | 17 min | Len Pocock (7,880 subs, 2 mo) | What's Left of Jimmy Savile's Body After 15 Years Under Concrete? East End Undertaker Explains | sWB78XZSKyk
-- 328,089 | 14 min | ConChaser (41,700 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 311,670 | 64 min | The Book Club (94,600 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 2,452,067 | 33 min | Othram Studios (87,400 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 898,224 | 13 min | FINAL SENSATION (934 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 667,975 | 29 min | AFRO KOREAN STORIES BY ARIES (6,220 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
+- 572,084 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,300 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 562,255 | 19 min | Niko (15,700 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 537,293 | 17 min | Hypo Room (77,400 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 493,416 | 28 min | The Ben Azadi Show (4,950 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 334,183 | 14 min | ConChaser (41,900 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 317,416 | 64 min | The Book Club (94,900 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 289,369 | 8 min | Closed Stacks (89,100 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 262,223 | 27 min | Dr. Devin Senior Health (25,900 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 241,987 | 11 min | peace pickle (20,500 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 188,129 | 8 min | Body Decoded  (3,850 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
+- 182,115 | 19 min | Noé (7,730 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 180,985 | 8 min | Girls Anatomy Explain (1,720 subs, 11 mo) | What Happens Inside the Vagina During S**x? The Science Explained | 3q4o_7iLk1o
