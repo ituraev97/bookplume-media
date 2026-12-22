@@ -268,3 +268,8 @@
 2026-12-21 | Ötzi ~5,300 yrs old, 61 tattoos (knees, ankles, wrists, back), possible pain treatment/acupuncture-point match is a hypothesis (Smithsonian 2015)
 2026-12-21 | Al-Zahrawi (936-1013) Córdoba, 30-volume Al-Tasrif, 200+ surgical tools, ligature + internal catgut stitching, centuries before Paré (Annals of Saudi Medicine 2007, PMC6077085)
 2026-12-21 | olfactory sensory neurons replaced throughout life from basal cells, each lives ~30-60 days (Yale Guided Anatomy glossary)
+2026-12-22 | blinking: ~15-20/min, eyes closed ~10% of waking hours, small fMRI study (10 people) blinks boost default network, "far from conclusive" (Smithsonian Magazine, smithsonianmag.com/science-nature/why-do-we-blink-so-frequently-172334883/)
+2026-12-22 | Filippo Pacini 1854 Florence saw cholera vibrio, ignored (miasma), Koch 1884, Pacini d. 1883, name Vibrio cholerae Pacini 1854 adopted 1965 (Wikipedia "Filippo Pacini", en.wikipedia.org/wiki/Filippo_Pacini)
+2026-12-22 | Billroth Jan 29 1881 first successful gastrectomy for antral cancer, Therese Heller lived almost 4 months, died of liver metastases (Wikipedia "Theodor Billroth", en.wikipedia.org/wiki/Theodor_Billroth)
+2026-12-22 | couching for cataract: Sushruta Samhita describes needle pushing lens back (dating uncertain), reported 20th c. Tibet, Nigeria, Sudan (PMC7729313, pmc.ncbi.nlm.nih.gov/articles/PMC7729313)
+2026-12-22 | Mozart effect: Rauscher 1993 Nature, 36 students, spatial task boost ~10-15 min, later review "Mozart Effect, Schmozart Effect" found no effect (NPR 2010, npr.org/2010/06/28/128104580/mozart-effect-was-just-what-we-wanted-to-hear)
