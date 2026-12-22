@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-21)
+# FIX FIRST — automatic health check of this channel (2026-12-22)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,452,067 | 33 min | Othram Studios (87,400 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 898,224 | 13 min | FINAL SENSATION (934 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 667,975 | 29 min | AFRO KOREAN STORIES BY ARIES (6,220 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
-- 572,084 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,300 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 562,255 | 19 min | Niko (15,700 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 537,293 | 17 min | Hypo Room (77,400 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 493,416 | 28 min | The Ben Azadi Show (4,950 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 334,183 | 14 min | ConChaser (41,900 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 317,416 | 64 min | The Book Club (94,900 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 289,369 | 8 min | Closed Stacks (89,100 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 262,223 | 27 min | Dr. Devin Senior Health (25,900 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
-- 241,987 | 11 min | peace pickle (20,500 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
-- 188,129 | 8 min | Body Decoded  (3,850 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
-- 182,115 | 19 min | Noé (7,730 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
-- 180,985 | 8 min | Girls Anatomy Explain (1,720 subs, 11 mo) | What Happens Inside the Vagina During S**x? The Science Explained | 3q4o_7iLk1o
+- 2,469,869 | 33 min | Othram Studios (87,800 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 938,212 | 13 min | FINAL SENSATION (965 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 676,994 | 29 min | AFRO KOREAN STORIES BY ARIES (6,590 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
+- 595,336 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,600 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 591,012 | 17 min | Hypo Room (79,000 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 582,030 | 19 min | Niko (16,800 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 545,083 | 59 min | Ali Explica (75,300 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 507,771 | 28 min | The Ben Azadi Show (5,080 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 338,585 | 14 min | ConChaser (42,100 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
+- 323,191 | 64 min | The Book Club (95,600 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 290,760 | 8 min | Closed Stacks (89,200 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 279,568 | 27 min | Dr. Devin Senior Health (27,100 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 246,263 | 11 min | peace pickle (20,500 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 221,648 | 19 min | Noé (7,980 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 192,969 | 8 min | Body Decoded  (3,860 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
