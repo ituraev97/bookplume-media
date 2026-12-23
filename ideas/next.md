@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-22
+# Ideas for today — 2026-12-23
 
 Written automatically by the analytics dashboard. Verdict: Канал живёт на мнемонических Shorts (13 342 из ~17 тыс. просмотров за 28 дней; лучшие tocgT7DGFZI 998 / eOOCtwtsk1w 897 / 9RS03Ozr5Y8 881 при медиане 420), а 11 лонгов подряд собрали 0–8 просмотров (медиана 2.5).
 
