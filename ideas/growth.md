@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-23)
+# FIX FIRST — automatic health check of this channel (2026-12-24)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -267,18 +267,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,490,450 | 33 min | Othram Studios (88,100 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 958,888 | 13 min | FINAL SENSATION (986 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 690,104 | 29 min | AFRO KOREAN STORIES BY ARIES (6,770 subs, 15 mo) | Dumped at the Airport, Then a Korean Stranger Changed Her Life | Afro-Korean Love Story  | n1vslb5QRK4
-- 625,557 | 11 min | Dr Danny Ash | Well-Read, Eventually. (19,800 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 620,437 | 17 min | Hypo Room (80,800 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 603,696 | 19 min | Niko (19,100 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 584,099 | 59 min | Ali Explica (75,900 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 519,993 | 28 min | The Ben Azadi Show (5,190 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 341,251 | 14 min | ConChaser (42,300 subs, 2 mo) | What If Everyone Could See Your Body Fat Percentage? | jKSU5CPxRn8
-- 331,332 | 64 min | The Book Club (96,300 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 299,206 | 27 min | Dr. Devin Senior Health (28,500 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
-- 292,135 | 8 min | Closed Stacks (89,300 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 259,072 | 19 min | Noé (8,230 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
-- 250,358 | 11 min | peace pickle (20,600 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
-- 197,934 | 8 min | Body Decoded  (3,870 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
+- 2,516,034 | 33 min | Othram Studios (88,700 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 975,699 | 13 min | FINAL SENSATION (994 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 652,717 | 11 min | Dr Danny Ash | Well-Read, Eventually. (20,200 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 636,039 | 17 min | Hypo Room (82,700 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 625,046 | 19 min | Niko (26,100 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 624,645 | 59 min | Ali Explica (76,500 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 531,299 | 28 min | The Ben Azadi Show (5,330 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 340,776 | 64 min | The Book Club (96,800 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 318,315 | 27 min | Dr. Devin Senior Health (29,400 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 294,137 | 19 min | Noé (8,450 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 293,516 | 8 min | Closed Stacks (89,400 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 253,613 | 11 min | peace pickle (20,600 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 202,867 | 8 min | Body Decoded  (3,880 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
+- 188,808 | 8 min | Girls Anatomy Explain (1,880 subs, 11 mo) | What Happens Inside the Vagina During S**x? The Science Explained | 3q4o_7iLk1o
+- 186,635 | 43 min | All Emergency (19,800 subs, 10 mo) | The Mystery of a Man Who Never Grew Up | Medical Anomalies | sqafJpdnqWk
