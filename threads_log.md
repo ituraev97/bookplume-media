@@ -278,3 +278,8 @@
 2026-12-23 | Cade 1949 lithium: patients' urine injected in guinea pigs died, lithium urate protected, lithium alone sedated them, manic patients responded, FDA approved 1970 (Carlat Report "The Lithium Story", thecarlatreport.com/the-carlat-psychiatry-report/the-lithium-story; PMC3712976)
 2026-12-23 | Kerner 1817-1822 described botulism from sausages, suggested therapeutic use; Scott & Schantz early 1970s type A toxin for strabismus (PubMed 17458494 "From poison to remedy")
 2026-12-23 | otoacoustic emissions: David Kemp 1978 first recorded sound from human inner ear with mic in ear canal; outer hair cells amplify, used as ear-health indicator (McMaster Synopsis "Your Ears Are Whispering", synopsis.mcmaster.ca/your-ears-are-whispering-copy/)
+2026-12-24 | cold weather & colds: Yale 2015 rhinovirus replicates better at 33C than 37C in mouse airway cells, weaker innate immunity, lab study only (news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures)
+2026-12-24 | Chamberlen family kept obstetric forceps secret ~a century, originals found under floorboards 1813 (imss.org Chamberlen family secret)
+2026-12-24 | al-Razi (Rhazes) c.900 AD Treatise on Smallpox and Measles, distinguished the two, printed in Europe 15th-19th c. (PMC3752886)
+2026-12-24 | Kocher 1883 admitted cachexia strumipriva after total thyroidectomy, girl operated 1874 "cretinoid", 18 patients examined only 2 unchanged/improved, Nobel 1909 (nobelprize.org Kocher article; James Lind Library)
+2026-12-24 | skin largest organ, new skin ~every 30 days, ~40,000 skin cells shed daily (Cleveland Clinic my.clevelandclinic.org/health/body/10978-skin)
