@@ -1,0 +1,20 @@
+[
+ {
+  "file": "edu_adrenal_cortex_zones.png",
+  "tag": "CHEAT SHEET",
+  "headline": "Adrenal cortex: 3 zones, outside in",
+  "stat": "3 zones",
+  "stat_note": "glomerulosa, fasciculata, reticularis, then the medulla inside",
+  "body": "Glomerulosa: mineralocorticoids\nFasciculata: glucocorticoids\nReticularis: androgens\nMedulla: epinephrine, norepinephrine",
+  "source": "Source: OpenStax A&P 2e, 17.6 Adrenal Glands"
+ },
+ {
+  "file": "edu_pituitary_anterior_posterior.png",
+  "tag": "STUDY CHART",
+  "headline": "Anterior vs posterior pituitary",
+  "stat": "2 lobes",
+  "stat_note": "anterior makes hormones, posterior stores and releases them",
+  "body": "Anterior (adenohypophysis): glandular,\nmakes GH, TSH, ACTH, FSH, LH, prolactin\nPosterior (neurohypophysis): neural,\nstores oxytocin + ADH made in hypothalamus",
+  "source": "Source: OpenStax A&P, 17.3 Pituitary Gland"
+ }
+]
