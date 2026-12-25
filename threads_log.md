@@ -283,3 +283,8 @@
 2026-12-24 | al-Razi (Rhazes) c.900 AD Treatise on Smallpox and Measles, distinguished the two, printed in Europe 15th-19th c. (PMC3752886)
 2026-12-24 | Kocher 1883 admitted cachexia strumipriva after total thyroidectomy, girl operated 1874 "cretinoid", 18 patients examined only 2 unchanged/improved, Nobel 1909 (nobelprize.org Kocher article; James Lind Library)
 2026-12-24 | skin largest organ, new skin ~every 30 days, ~40,000 skin cells shed daily (Cleveland Clinic my.clevelandclinic.org/health/body/10978-skin)
+2026-12-25 | men and women both have 24 ribs (12 pairs); one-fewer-rib is a myth; cervical rib can occur in any sex (Healthline "How many ribs do men have", healthline.com/health/bone-health/how-many-ribs-do-men-have)
+2026-12-25 | Pavlov 1904 Nobel "work on the physiology of digestion"; dogs, gastric juice triggered by hunger/psychic factors (nobelprize.org/prizes/medicine/1904/pavlov/facts/)
+2026-12-25 | Yersin reached Hong Kong 5 Jun 1894, isolated plague bacillus 20 Jun 1894, ~100,000 deaths in Canton, Japanese rival team (Institut Pasteur, pasteur.fr/en/research-journal/news/alexandre-yersin-man-who-discovered-bacterium-responsible-plague)
+2026-12-25 | Gram 1884 wanted bacteria visible; crystal violet + ethanol wash splits purple/pink, still first-pass hospital test (Linda Hall Library "Hans Christian Gram", lindahall.org/about/news/scientist-of-the-day/hans-christian-gram/)
+2026-12-25 | taste buds 2,000-10,000, regenerate ~every 10 days, also roof of mouth and throat (Cleveland Clinic, my.clevelandclinic.org/health/body/24684-taste-buds)
