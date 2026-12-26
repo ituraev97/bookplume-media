@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-25)
+# FIX FIRST — automatic health check of this channel (2026-12-26)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -268,18 +268,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,543,123 | 33 min | Othram Studios (89,200 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 983,979 | 13 min | FINAL SENSATION (1,010 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
-- 673,637 | 11 min | Dr Danny Ash | Well-Read, Eventually. (20,500 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 648,721 | 17 min | Hypo Room (84,100 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 648,077 | 19 min | Niko (35,300 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 628,873 | 18 min | Chill008 (10,400 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
-- 540,900 | 28 min | The Ben Azadi Show (5,440 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 450,520 | 13 min | CITY OF CORNER (13,600 subs, 14 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
-- 349,159 | 64 min | The Book Club (97,200 subs, 10 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 333,253 | 27 min | Dr. Devin Senior Health (30,100 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
-- 316,187 | 19 min | Noé (8,590 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
-- 294,554 | 8 min | Closed Stacks (89,500 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
-- 256,237 | 11 min | peace pickle (20,600 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
-- 233,067 | 13 min | Especie Curiosa (1,450 subs, 3 mo) | ¿Qué le pasa a tu cuerpo si te comes la vena negra del camarón? | T9DMhzsaZIM
-- 206,510 | 8 min | Body Decoded  (3,900 subs, 2 mo) | How Urine Is Made Inside Your Body (3D Animation) | J08LvDucRUM
+- 2,566,140 | 33 min | Othram Studios (89,600 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 990,920 | 13 min | FINAL SENSATION (1,020 subs, 1 mo) | What Happens to Your Body After 1 Year Buried? | gNFyz_0JPsQ
+- 780,453 | 59 min | Ali Explica (78,700 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 696,369 | 11 min | Dr Danny Ash | Well-Read, Eventually. (20,800 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 661,038 | 19 min | Niko (40,400 subs, 7 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 656,642 | 17 min | Hypo Room (86,000 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
+- 635,516 | 18 min | Chill008 (10,500 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
+- 548,833 | 28 min | The Ben Azadi Show (5,530 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
+- 482,508 | 13 min | CITY OF CORNER (13,700 subs, 14 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
+- 356,757 | 64 min | The Book Club (97,600 subs, 11 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 348,778 | 27 min | Dr. Devin Senior Health (30,700 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 338,741 | 19 min | Noé (8,720 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 295,433 | 8 min | Closed Stacks (89,600 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 259,048 | 11 min | peace pickle (20,600 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 245,173 | 15 min | Ancient Eyes (1,110 subs, 5 mo) | Why Did Evolution Give Women Big Butts? | dqOLov07-6o
