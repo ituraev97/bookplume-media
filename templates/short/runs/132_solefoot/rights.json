@@ -1,0 +1,47 @@
+[
+ {
+  "plate": "Gray's Anatomy 1918, Fig. 443",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Gray443.png",
+  "licence_line_as_returned_by_Commons_API": "Public domain",
+  "scan": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "used_for": "layer 1",
+  "date_checked": "2026-12-26",
+  "note": "cropped, paper-toned, printed captions removed; no credit on screen"
+ },
+ {
+  "plate": "Gray's Anatomy 1918, Fig. 444",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Gray444.png",
+  "licence_line_as_returned_by_Commons_API": "Public domain",
+  "scan": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "used_for": "layer 2 (left of page)",
+  "date_checked": "2026-12-26",
+  "note": "cropped, paper-toned, printed captions removed; no credit on screen"
+ },
+ {
+  "plate": "Gray's Anatomy 1918, Fig. 445",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Gray445.png",
+  "licence_line_as_returned_by_Commons_API": "Public domain",
+  "scan": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "used_for": "layer 3",
+  "date_checked": "2026-12-26",
+  "note": "cropped, paper-toned, printed captions removed; no credit on screen"
+ },
+ {
+  "plate": "Gray's Anatomy 1918, Fig. 446",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Gray446.png",
+  "licence_line_as_returned_by_Commons_API": "Public domain",
+  "scan": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "used_for": "layer 4 dorsal interossei",
+  "date_checked": "2026-12-26",
+  "note": "cropped, paper-toned, printed captions removed; no credit on screen"
+ },
+ {
+  "plate": "Gray's Anatomy 1918, Fig. 447",
+  "commons_page": "https://commons.wikimedia.org/wiki/File:Gray447.png",
+  "licence_line_as_returned_by_Commons_API": "Public domain",
+  "scan": "https://archive.org/details/anatomyofhumanbo00grayrich",
+  "used_for": "layer 4 plantar interossei",
+  "date_checked": "2026-12-26",
+  "note": "cropped, paper-toned, printed captions removed; no credit on screen"
+ }
+]
