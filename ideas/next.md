@@ -1,44 +1,45 @@
-# Ideas for today — 2026-12-26
+# Ideas for today — 2026-12-27
 
-Written automatically by the analytics dashboard. Verdict: Shorts дают ~81% просмотров (медиана 445, лучший 9RS03Ozr5Y8 «Levator Ani…PIP» 1 031, score 2.32), лонги — 0–9 просм. (Ul7jhW5tGP8 0, s56Mh5g9TkM 2); из трёх последних Shorts старше суток (anre6p-VR74 161, 1l8zp6pldcs 142, Ub0rQFA0w-I 661) два ниже медианы — шаблон «N, 1 Mnemonic» нестабилен.
+Written automatically by the analytics dashboard. Verdict: 281 подписчик, медиана Shorts 428 (мнемоники до 1 038), лонги 0–10 просм.; три самых свежих Shorts (8, 34, 71) моложе суток, а за 21–25.12 мнемоники колеблются от 62 до 663.
+
+## 20261227-bookplume-1 · P1 · short
+**How to Test the 12 Cranial Nerves in 50 Seconds (Nursing Exam) #shorts**
+
+Why: Самый частый поисковый запрос аудитории — «asmr cranial nerve exam» (35); у конкурента Inside Us прорыв по запросу для студентов-медсестёр (PGrmeT-CgiA, outlier 10.33, 5 дней назад).
+Evidence: https://youtu.be/PGrmeT-CgiA, https://youtu.be/0V9XAiLuKKQ
 
 ## 20261221-bookplume-1 · P1 · short
 **Cervical Plexus: 4 Nerves, 1 Mnemonic #shorts**
 
-Why: В поиске audience «cervical plexus» 22 и «cervical plexus anatomy» 17 — самый частый анатомический запрос канала (данные 08.12); Shorts-аналоги с плексусами: tocgT7DGFZI 1 002, eOOCtwtsk1w 900, 7aK-TVRp1-M 505.
-Evidence: https://youtu.be/cg-IVbneiK4, https://youtu.be/tocgT7DGFZI, https://youtu.be/eOOCtwtsk1w
+Why: Поисковые запросы «cervical plexus» 22 и «cervical plexus anatomy» 17; соседние мнемоники по сплетениям — Sacral Plexus 1 005, Lumbar Plexus 511.
+Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/7aK-TVRp1-M
 
-## 20261225-bookplume-1 · P1 · short
-**Circle of Willis: 9 Arteries, 1 Mnemonic #shorts**
+## 20261225-bookplume-1 · P2 · short
+**Circle of Willis: 1 Ring, 1 Mnemonic #shorts**
 
-Why: Поисковая фраза «circle of willis anatomy» в audience; наш прошлый Short в формате вопроса (5SpFT0W_nkw) 175 просм., формат «N, 1 Mnemonic» даёт 500–1 000.
-Evidence: https://youtu.be/5SpFT0W_nkw, https://youtu.be/9RS03Ozr5Y8
-
-## 20261225-bookplume-2 · P2 · short
-**External Carotid Artery: 8 Branches, 1 Mnemonic #shorts**
-
-Why: Запрос «external carotid artery anatomy» в audience; Coronary Arteries (vr57pBabT94) 430, Celiac Trunk (jy8A6ZFQimg) 464 — артерии с мнемоникой стабильно около медианы.
+Why: Поисковый запрос «circle of willis anatomy» (14); мнемонические Shorts по сосудам — Coronary Arteries vr57pBabT94 432, Celiac Trunk jy8A6ZFQimg 468.
 Evidence: https://youtu.be/vr57pBabT94, https://youtu.be/jy8A6ZFQimg
 
-## 20261226-bookplume-4 · P2 · short
-**Scalp: 5 Layers, 1 Word — SCALP #shorts**
-
-Why: Поиск «scalp anatomy» 10 (audience 08.12); шаблон «N, 1 Word» с реальным словом-мнемоникой работает: Levator Ani — PIP 1 031, Posterior Mediastinum — DATES 202.
-Evidence: https://youtu.be/9RS03Ozr5Y8, https://youtu.be/4SPaeYWXHS8
-
-## 20261226-bookplume-5 · P3 · short
+## 20261226-bookplume-5 · P2 · short
 **Why Does a Heart Attack Lift the ECG Line? #shorts**
 
-Why: Радар: Inside Us «In a Heart Attack, Dying Muscle Moves the ECG Line. How?» 1 078 просм., outlier 2.51 (61 ч); лонг-вариант отменён правилом «только Shorts».
-Evidence: https://youtu.be/lM1FRztnhFw
+Why: Другой тип (WHAT HAPPENS) для разнообразия: шаблон «N structures, 1 mnemonic» даёт разброс 62–1 038, нужен второй тип.
+Evidence: https://youtu.be/9RS03Ozr5Y8
+
+## 20261227-bookplume-5 · P3 · short
+**Why Does Your Hand Go Limp After Sleeping on Your Arm? The Radial Nerve #shorts**
+
+Why: В новостях дня обзор в Cureus «Proximal Radial Nerve Compression Disorders in Athletes»; тема близка к запросам по нервам.
+Evidence: https://youtu.be/VtrfduKkcmY
 
 ## What works on this channel now
-- Названия структур, которые ищут: Levator Ani 1 031 (45.6% удержания), Pancreas Ub0rQFA0w-I 661, Lumbar Plexus 7aK-TVRp1-M 505, Celiac Trunk jy8A6ZFQimg 467; YT_SEARCH даёт 3 589 из ~19.9 тыс. просмотров за 28 дн.
-- Подписчики идут с Shorts: Sacral Plexus tocgT7DGFZI +5, Lumbar Plexus eOOCtwtsk1w +4, Posterior Mediastinum zGpsRUncrDM +4 (analytics).
+- 9RS03Ozr5Y8 «Levator Ani: 3 Muscles, 1 Mnemonic — PIP» — 1 038 просм., score 2.43, удержание 46%; tocgT7DGFZI «Sacral Plexus» 1 005; zGpsRUncrDM «Posterior Mediastinum — DATES» 803.
+- Ub0rQFA0w-I «Pancreas: 5 Parts, 1 Mnemonic — HUNBT» 663 (1.55); 7aK-TVRp1-M «Lumbar Plexus» 511 (1.19). Паттерн: узкая структура + слово-мнемоника, около 20 с.
+- Поиск — второй источник (YT_SEARCH 3 610 просм. за период): запросы «cervical plexus», «circle of willis», «lumbar plexus», «external carotid artery anatomy».
 
 ## What does not work
-- Лонги: Ul7jhW5tGP8 0, MgkbIcbqonk 1, s56Mh5g9TkM 2, y0UaNJz_1OA 3 (медиана лонгов 3) — запрещены владельцем с 24.12.
-- «Contents»-списки и мелкие мышцы: 4SPaeYWXHS8 202 (0.45), 1FCzfd632TE 89 (0.2), TjSuNUrrV8g 97 (0.22).
+- Лонги: Ul7jhW5tGP8 (0), MgkbIcbqonk (1), s56Mh5g9TkM (2), y0UaNJz_1OA (4) — медиана 3 просм.; по решению владельца 24.12 лонгов быть не должно.
+- Мнемоники без поискового запроса: 1FCzfd632TE (Erector Spinae, 90, 0.21), bQMfgqEswcU (Posterior Cord, 62, 0.14) — разброс шаблона 62–1 038, поэтому в списке не больше двух мнемоник.
 
 ## Fix
-Остановить лонги на relay: Ul7jhW5tGP8 вышел 25.12 с 0 просм. при запрете от 24.12; не более 1 из 3 слотов на шаблон «N, 1 Mnemonic».
+Не публиковать лонги (решение 24.12): остановить очередь; узкие мнемоники без поискового спроса (Erector Spinae, Posterior Cord) заменить поисковыми структурами.
