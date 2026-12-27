@@ -1,0 +1,2 @@
+export const CHAPTERS = [{"n": 0, "title": "Intro", "s": 0.6}, {"n": 1, "title": "Second Zero: The Tap Is On", "s": 29.85}, {"n": 2, "title": "Seconds 0 to 2: The Trigger", "s": 103.74}, {"n": 3, "title": "Seconds 2 to 5: The Factory", "s": 183.37}, {"n": 4, "title": "Seconds 3 to 8: The Wire", "s": 249.57}, {"n": 5, "title": "Seconds 5 to 20: The Drain", "s": 337.11}, {"n": 6, "title": "Minutes Later: The Body Joins In", "s": 420.97}, {"n": 7, "title": "Exam Mix-Ups", "s": 472.83}, {"n": 8, "title": "Quick Quiz", "s": 529.72}];
+export const END = 580.86;
