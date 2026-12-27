@@ -251,9 +251,9 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 - MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
-## Last video — measured automatically (2026-12-20)
-"Your Arm Nerves Form a Letter M: Brachial Plexus Quiz": FIX in the next episode:
-- served at 1080p max (870 kbit/s) — upload the 1440p master (deliver.py)
+## Last video — measured automatically (2026-12-27)
+"Your Thigh Nerves Hide Inside One Muscle: Lumbar Plexus Quiz": FIX in the next episode:
+- served at 1080p max (739 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - OWNER DECISION 2026-12-24 (full channel audit) — NO LONG VIDEOS, SHORTS ONLY until the owner says otherwise. Numbers: long videos of this channel get a 14-day median of 2 views, its Shorts 416. Do not write, voice, render or request any long video; the upload relay refuses long uploads for this channel (long_per_7d = 0). Put the whole run into Shorts: keep the Shorts cadence, take topics from this channel's own best Shorts, one concrete promise in the first second. This line overrides every older line about long videos.
