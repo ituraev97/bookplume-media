@@ -293,3 +293,8 @@
 2026-12-26 | Ménière 1861 French Academy of Medicine: vertigo blamed on brain ("apoplectiform congestion", bleeding), he proposed inner ear; little recognition, Charcot named disease 1874 (litfl.com/prosper-meniere/)
 2026-12-26 | Falloppio linen sheath soaked in medicine tested on 1,100 men, "none infected" (self-reported), De morbo Gallico published posthumously (litfl.com/gabriele-falloppio/)
 2026-12-26 | sleep and brain waste clearance: interstitial space +60% in sleeping mice, amyloid-beta cleared ~2x faster, mouse data only (Xie et al., Science 2013; PMC3867735 commentary)
+2026-12-27 | peptic ulcers: stress and spicy food do not cause them; H. pylori and NSAIDs are the most common causes (Mayo Clinic, mayoclinic.org/diseases-conditions/peptic-ulcer/symptoms-causes/syc-20354223)
+2026-12-27 | first chemotherapy: Yale, 27 Aug 1942 nitrogen mustard ("Substance X") given to lymphoma patient J.D., tumors regressed, relapsed, died 1 Dec 1942; WWI mustard gas damaged marrow/lymph tissue (Yale School of Medicine "The birth of chemotherapy at Yale", medicine.yale.edu/news-article/the-birth-of-chemotherapy-at-yale-from-wartime-secrecy-to-modern-cancer-care/)
+2026-12-27 | Santorio Santorio weighing chair: De statica medicina Venice 1614, ~30 yrs weighing self/food/excreta, insensible perspiration (PMC5993855, pmc.ncbi.nlm.nih.gov/articles/PMC5993855)
+2026-12-27 | Koch Aug 1890 announced tuberculin as TB cure, secret formula, not a cure and harmed advanced patients, later became diagnostic skin test (PubMed 8356842; The Scientist "Tuberculin, 1890", the-scientist.com/tuberculin-1890-46535)
+2026-12-27 | heart ~100,000 beats/day, 2.6 billion+ lifetime, ~1.5 gal/min, 7-15 oz (Cleveland Clinic, health.clevelandclinic.org/facts-about-the-heart)
