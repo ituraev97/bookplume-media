@@ -298,3 +298,8 @@
 2026-12-27 | Santorio Santorio weighing chair: De statica medicina Venice 1614, ~30 yrs weighing self/food/excreta, insensible perspiration (PMC5993855, pmc.ncbi.nlm.nih.gov/articles/PMC5993855)
 2026-12-27 | Koch Aug 1890 announced tuberculin as TB cure, secret formula, not a cure and harmed advanced patients, later became diagnostic skin test (PubMed 8356842; The Scientist "Tuberculin, 1890", the-scientist.com/tuberculin-1890-46535)
 2026-12-27 | heart ~100,000 beats/day, 2.6 billion+ lifetime, ~1.5 gal/min, 7-15 oz (Cleveland Clinic, health.clevelandclinic.org/facts-about-the-heart)
+2026-12-28 | trimming hair doesn't speed growth, removes split ends, UCLA Health dermatologist Delila Foulad (dailyherald.com/20250926/health-and-fitness/a-pluck-here-a-trim-there-what-happens-to-your-hair-when-you-cut-it/)
+2026-12-28 | Alexander Wood 1853 subcutaneous morphine for neuralgia; wife-overdose story is a myth, Rebecca Massey d. 1895, outlived him (litfl.com/alexander-wood/)
+2026-12-28 | Mellanby 1919 puppies rachitic diets, cod liver oil + butter prevented rickets, orange juice didn't (The Hospital 1919, pmc.ncbi.nlm.nih.gov/articles/PMC5252332/)
+2026-12-28 | Penfield 1952 Montreal procedure, awake epilepsy surgery, cortical stimulation, burnt-toast patient (mcgill.ca/neuro/about/wilder-graves-penfield)
+2026-12-28 | gluteus maximus biggest muscle in body (Cleveland Clinic, my.clevelandclinic.org/health/body/gluteal-muscles-glutes)
