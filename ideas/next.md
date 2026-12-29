@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-28
+# Ideas for today — 2026-12-29
 
-Written automatically by the analytics dashboard. Verdict: 281 подписчик, медиана Shorts 420 (лонги 2 просм.): три последних мнемоники (hxCvfjG64rA 69, g-wSqfMVg7A 71, JBeWipq7KqM 101) ниже медианы, хотя им 1–2 дня; за 19–21.12 такие же давали 664–1 046, поэтому шлю не более одной мнемоники.
+Written automatically by the analytics dashboard. Verdict: 282 подписчика, медиана Shorts 368: три последних мнемоники (Nn1aeAXRgPI 352, 3xjf1-NxTxQ 51, 6wNXu7rPBHM 4) ниже медианы, лонги дают 0–10 просмотров (медиана 2) — шлю одну мнемонику.
 
-## 20261227-bookplume-1 · P1 · short
-**How to Test the 12 Cranial Nerves in 50 Seconds (Nursing Exam) #shorts**
+## 20261229-bookplume-1 · P1 · short
+**12 Cranial Nerves Exam: 12 Tests, 1 Mnemonic #shorts**
 
-Why: Самый частый поисковый запрос аудитории — «asmr cranial nerve exam» (35, данные 08.12); у конкурента Inside Us прорыв по запросу для студентов-медсестёр (PGrmeT-CgiA, outlier 10.33 пять дней назад).
-Evidence: https://youtu.be/PGrmeT-CgiA, https://youtu.be/0V9XAiLuKKQ
+Why: Самый частый поисковый запрос канала — «asmr cranial nerve exam» (35) и «12 cranial nerves» (7); новая структура, не повтор; рекомендуемая единственная мнемоника, так как последние три ниже медианы 368.
+Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/f4cv28fa-GU
 
-## 20261221-bookplume-1 · P2 · short
-**Cervical Plexus: 4 Nerves, 1 Mnemonic #shorts**
+## 20261229-bookplume-2 · P2 · long
+**Circle of Willis Quiz: Which Arteries Close the Loop?**
 
-Why: Поисковые запросы «cervical plexus» (22) и «cervical plexus anatomy» (17); соседние мнемоники по сплетениям: Sacral Plexus 1 008, Lumbar Plexus 511 — единственная мнемоника этого запуска.
-Evidence: https://youtu.be/tocgT7DGFZI, https://youtu.be/7aK-TVRp1-M
+Why: Запрос «circle of willis anatomy» (14) и нет ни одного нашего видео по теме; квиз-лонг по плексусу cg-IVbneiK4 дал 6 просм. (score 3.0), поэтому один квиз.
+Evidence: https://youtu.be/cg-IVbneiK4
 
-## 20261226-bookplume-5 · P2 · short
-**Why Does a Heart Attack Lift the ECG Line? #shorts**
+## 20261229-bookplume-3 · P2 · long
+**What Happens in Your Body When You Hiccup? Your Diaphragm Is Wired to Your Neck**
 
-Why: Другой тип (WHAT HAPPENS) вместо мнемоник: нужен второй тип, пока три свежие мнемоники ниже медианы 420; опора — 9RS03Ozr5Y8 (1 046).
-Evidence: https://youtu.be/9RS03Ozr5Y8
+Why: Лучший лонг канала — WHAT HAPPENS «Yawn» X83jKfVSS-0 (10 просм., score 5.0); связка с «cervical plexus» (22+17 запросов) и лонгом cg-IVbneiK4.
+Evidence: https://youtu.be/X83jKfVSS-0, https://youtu.be/cg-IVbneiK4
 
-## 20261227-bookplume-5 · P2 · short
-**Why Does Your Hand Go Limp After Sleeping on Your Arm? The Radial Nerve #shorts**
+## 20261229-bookplume-4 · P3 · long
+**Why Is a Giraffe's Laryngeal Nerve 15 Feet Long? What Happens in Your Neck Instead**
 
-Why: В новостях дня обзор Cureus «Proximal Radial Nerve Compression Disorders in Athletes» (46 ч); тема рядом с запросами по нервам руки; похожий ролик VtrfduKkcmY — 343.
-Evidence: https://youtu.be/VtrfduKkcmY
+Why: Dandelion Medical Animation «Why Is a Dog's Uterus So Different From Yours?» — 86 627 просм. за 30 дней (408 с, 3D): сравнительная анатомия «почему у X иначе, чем у вас» — формат WHAT HAPPENS нашей длины.
+Evidence: https://youtu.be/MzSZQY7lFYI, https://youtu.be/X83jKfVSS-0
 
-## 20261228-bookplume-5 · P3 · short
-**Why Does Hitting Your Funny Bone Feel Like Electricity? The Ulnar Nerve #shorts**
+## 20261229-bookplume-5 · P3 · long
+**Where Diseases Strike the Body: A 3D Map From Brain to Kidney (Nursing Review)**
 
-Why: Тип «реакция тела + нерв» как radial; Google Trends «MCAT» spike 1.21 (студенческий спрос растёт).
-Evidence: https://youtu.be/VtrfduKkcmY
+Why: Radar: Inside Us «Where Diseases Strike the Body | 3D Disease Map LIVE» outlier 6.35 (4.5 ч, 49.5 vph) и «How Diseases Damage Your Organs» 3.51 — спрос на связку орган → болезнь.
+Evidence: https://youtu.be/qttkl0fL46g, https://youtu.be/Y5OniDrXps4
 
 ## What works on this channel now
-- 9RS03Ozr5Y8 «Levator Ani: 3 Muscles, 1 Mnemonic — PIP» 1 046 просм. (score 2.49, удержание 46.5%) и tocgT7DGFZI «Sacral Plexus» 1 008: число структур + одно слово в заголовке.
-- Ub0rQFA0w-I «Pancreas: 5 Parts, 1 Mnemonic — HUNBT» 664 (1.58).
-- Поиск даёт 3 595 просм. за 28 дн (~18%) — спрос на конкретные нервы, сплетения, сосуды.
+- Мнемоники по новым структурам: 9RS03Ozr5Y8 Levator Ani 1 057 (score 2.87), tocgT7DGFZI Sacral Plexus 1 010 (2.74), zGpsRUncrDM Posterior Mediastinum 805 (2.19); удержание 47–51% при 20–25 с.
+- Поиск работает: YT_SEARCH 3 553 просм. за 28 дней; запросы «asmr cranial nerve exam» 35, «cervical plexus» 22, «circle of willis anatomy» 14 (audience от 08.12).
+- Лонги WHAT HAPPENS лучше квизов: X83jKfVSS-0 «Yawn» 10 просм. (score 5.0), y0UaNJz_1OA 4 против квизов 0–2.
 
 ## What does not work
-- Лонги pPSTGZhV0uw (1), Ul7jhW5tGP8 (0), s56Mh5g9TkM (2 просм.) — при медиане лонгов 2; они продолжают выходить после стопа 24.12.
-- Мнемоники редких структур: bQMfgqEswcU Posterior Cord 71, hxCvfjG64rA Thyrocervical Trunk 69 — нет поискового спроса.
+- Повторы тех же структур: Thyrocervical Trunk 46twZnZi_Hk 205 → hxCvfjG64rA 86, Cavernous Sinus iTeef-UaaG0 424 → JBeWipq7KqM 110, Posterior Cord kgT2wxiKu7o 453 → bQMfgqEswcU 72, Heart Conduction FcqejEEUpjM 420 → 3xjf1-NxTxQ 51 — второй заход теряет 50–85%.
+- Лонги-квизы BsSOjpiEWZM 0, Ul7jhW5tGP8 0, s56Mh5g9TkM 2 — на лонги нет трафика (19.9 ч просмотра за год).
 
 ## Fix
-Остановить длинные «What Happens» ролики (0–10 просм.) — проверить, почему relay пропускает лонги при long_per_7d = 0.
+Остановить повторную публикацию уже вышедших мнемоник (Thyrocervical, Cavernous Sinus, Posterior Cord, Heart Conduction) — брать только структуры, которых нет в последних 50 видео.

@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-28)
+# FIX FIRST — automatic health check of this channel (2026-12-29)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -268,18 +268,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,616,730 | 33 min | Othram Studios (90,400 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 809,226 | 59 min | Ali Explica (79,900 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 772,039 | 11 min | Dr Danny Ash | Well-Read, Eventually. (21,700 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
-- 748,687 | 13 min | StickyAnomalies (1,740 subs, 1 mo) | What If Humans Were the Most Feared Species in the Universe? | 7WR9rQKFQxw
-- 744,650 | 9 min | Incrívora (1,770 subs, 2 mo) | O QUE ACONTECE COM O SEU CORPO NO PRIMEIRO MÊS DEPOIS DO ENTERRO? | KDzZpqs7o9s
-- 690,544 | 19 min | Niko (50,100 subs, 8 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 674,757 | 17 min | Hypo Room (97,600 subs, 2 mo) | What If You Got Stuck INSIDE Your Crush's Body? | E_rVsbryeoM
-- 662,884 | 51 min | mercy grace (5,960 subs, 3 mo) | disney princess bedtime stories [asmr] | tPgCZHd8eUo
-- 651,202 | 18 min | Chill008 (10,800 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
-- 576,476 | 20 min | English with Ralph (32,300 subs, 4 mo) | Learn English with a Novel | The Little Prince | Deep Reading | Part 1 | HuX9aZOsMrQ
-- 569,462 | 28 min | The Ben Azadi Show (5,810 subs, 6 mo) | I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality | N1evd3I0x8s
-- 539,479 | 13 min | CITY OF CORNER (13,900 subs, 14 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
-- 494,372 | 59 min | English with Ralph (32,300 subs, 4 mo) | Become Fluent in English with a Novel | 1 Hour Deep Reading | The Little Prince | Chapter 10 | KqqU3GNPbz0
-- 489,940 | 10 min | Dr. Tim Scott | Before The ER (4,810 subs, 2 mo) | What GLP-1s Are REALLY Doing to YOUR Body (ER Doctor Explains) | Hek2CrOH7zY
-- 401,449 | 27 min | Dr. Devin Senior Health (33,400 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 2,649,177 | 33 min | Othram Studios (90,900 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 894,626 | 9 min | Incrívora (2,000 subs, 2 mo) | O QUE ACONTECE COM O SEU CORPO NO PRIMEIRO MÊS DEPOIS DO ENTERRO? | KDzZpqs7o9s
+- 807,830 | 11 min | Dr Danny Ash | Well-Read, Eventually. (22,200 subs, 5 mo) | These People Read More Than Humanly Possible | rL9hR1il-w8
+- 752,543 | 13 min | StickyAnomalies (1,750 subs, 1 mo) | What If Humans Were the Most Feared Species in the Universe? | 7WR9rQKFQxw
+- 708,439 | 19 min | Niko (53,000 subs, 8 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 708,209 | 28 min | Yndrix (31,800 subs, 18 mo) | I Cracked the Plot of Avengers: Secret Wars (Leaks & Theories) | ap0UcA3wOxE
+- 658,739 | 18 min | Chill008 (10,900 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
+- 562,177 | 13 min | CITY OF CORNER (14,000 subs, 14 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
+- 507,898 | 10 min | Dr. Tim Scott | Before The ER (4,940 subs, 2 mo) | What GLP-1s Are REALLY Doing to YOUR Body (ER Doctor Explains) | Hek2CrOH7zY
+- 425,843 | 27 min | Dr. Devin Senior Health (34,500 subs, 2 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 424,909 | 19 min | Noé (9,190 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 384,176 | 64 min | The Book Club (98,600 subs, 11 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 350,735 | 20 min | MuscleMysteries (1,980 subs, 2 mo) | What Happens to Your Body When You Cycle Every Day | BzvFVMDSoA0
+- 301,581 | 8 min | Closed Stacks (90,000 subs, 15 mo) | You're Not Supposed to Read Every Book You Own | tTF8HydR_pI
+- 296,501 | 8 min | BrainZap (4,930 subs, 4 mo) | Why Aliens Would Be Terrified of Your Body | DU429jro7Bw
