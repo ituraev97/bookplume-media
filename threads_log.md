@@ -303,3 +303,8 @@
 2026-12-28 | Mellanby 1919 puppies rachitic diets, cod liver oil + butter prevented rickets, orange juice didn't (The Hospital 1919, pmc.ncbi.nlm.nih.gov/articles/PMC5252332/)
 2026-12-28 | Penfield 1952 Montreal procedure, awake epilepsy surgery, cortical stimulation, burnt-toast patient (mcgill.ca/neuro/about/wilder-graves-penfield)
 2026-12-28 | gluteus maximus biggest muscle in body (Cleveland Clinic, my.clevelandclinic.org/health/body/gluteal-muscles-glutes)
+2026-12-29 | seizure first aid: can't swallow your tongue, don't put anything in mouth, turn on side, 911 if >5 min (CDC cdc.gov/epilepsy/first-aid-for-seizures; PubMed 33080482)
+2026-12-29 | calomel (mercury) teething powders caused pink disease/acrodynia until toxicity recognized in 1940s, virtually disappeared after withdrawal (CMAJ cmaj.ca/content/168/2/201.full; Curtis 1987 PMC1778295)
+2026-12-29 | Ernest Codman End Result Idea, follow every patient to judge treatment, left MGH 1914 over seniority promotion (ACS facs.org/about-acs/archives/past-highlights/codmanhighlight/)
+2026-12-29 | Gruentzig 1977 Zurich first human coronary angioplasty, first patient's LAD still open at 10 and 23 yrs (PCRonline pcronline.com/About-PCR/40-years-angioplasty/Timeline/First-PTCA)
+2026-12-29 | palmaris longus absent in at least one arm in 16.3% of 516 US patients, Schaeffer's test, graft donor (PMC3503284; meta-analysis PubMed 28917934)
