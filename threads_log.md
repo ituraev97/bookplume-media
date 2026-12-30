@@ -308,3 +308,8 @@
 2026-12-29 | Ernest Codman End Result Idea, follow every patient to judge treatment, left MGH 1914 over seniority promotion (ACS facs.org/about-acs/archives/past-highlights/codmanhighlight/)
 2026-12-29 | Gruentzig 1977 Zurich first human coronary angioplasty, first patient's LAD still open at 10 and 23 yrs (PCRonline pcronline.com/About-PCR/40-years-angioplasty/Timeline/First-PTCA)
 2026-12-29 | palmaris longus absent in at least one arm in 16.3% of 516 US patients, Schaeffer's test, graft donor (PMC3503284; meta-analysis PubMed 28917934)
+2026-12-30 | concussion: must stay awake is a myth, sleep important for recovery, emergency signs (LOC, vision change, limb weakness, prolonged forgetfulness) (Cleveland Clinic, health.clevelandclinic.org/is-it-safe-to-sleep-after-a-concussion)
+2026-12-30 | Brown-Séquard 1889 age 72 self-injected dog/guinea pig testicular extracts, claimed rejuvenation; re-creation had testosterone ~10,000x too low, placebo (PubMed 12463999, pubmed.ncbi.nlm.nih.gov/12463999/)
+2026-12-30 | Virginia Apgar Sept 1952 score, 5 signs 0-2 at 1 minute, 1,021 infants Sloane Hospital, advised non-obstetrician scorer since they rated own infants higher (NLM profiles.nlm.nih.gov/spotlight/cp/feature/obstetric)
+2026-12-30 | Serge Voronoff July 1920 first monkey-testicle graft, 1927 claimed 1,000+ ops up to 10,000 francs, benefits faded 3-5 yrs, died 1951 discredited (Atlas Obscura, atlasobscura.com/articles/the-true-story-of-dr-voronoffs-plan-to-use-monkey-testicles-to-make-us-immortal)
+2026-12-30 | tooth enamel ~95% mineral, hardest substance in body, harder than bone, doesn't regrow, fluoride helps light damage (Cleveland Clinic, my.clevelandclinic.org/health/body/24798-tooth-enamel)
