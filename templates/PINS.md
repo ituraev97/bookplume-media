@@ -7,6 +7,8 @@
 
 # Daily static Pinterest pins (Book Plume) — cadence now set by the section above
 
+- 2026-12-30 (rules of 11-21 re-confirmed in the scheduled prompt, they win over the 12-07 section): 3 static pins/day = 2 educational (02:17, 06:17) + 1 PRODUCT (21:17); one pin per topic; titles = specific search queries, assert len<=90, no repeated tail, and never reuse a title of another pin in the same week (incl. product pins); no 'Study with' line on edu pins; max 3 static/day.
+
 Owner wants 3 static 1000×1500 pins per day on Pinterest, scheduled via Metricool.
 Brand: Matcha #5C7A2F, Banana #F2D14E (fill only, never text on Paper), Forest #1F2A14, Paper #F7F6EC.
 Rules (content brief): education only, no medical promises/diagnosis/treatment, every number from a real
