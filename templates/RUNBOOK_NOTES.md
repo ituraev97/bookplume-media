@@ -120,3 +120,4 @@ encode_final.sh = MAX QUALITY for shorts and long videos: x264 CRF 17 preset slo
 
 - 2026-12-30 long (bleeding): Remotion render 18.4k frames ~20 min at --concurrency 2; encode two-pass ~25 min (CRF17=155 MB -> 92 MB). Conflict: ideas/growth.md 'no long videos' line vs scheduled prompt; prompt followed, flagged to owner.
 - 2026-12-31 (14:31 run): NO VIDEO BUILT/PUBLISHED, same conflict as 12-02..12-30. PIPELINE.md '3D SHORTS SWITCH 2026-11-30' forbids cloud-built shorts (server /opt/bp3d owns them); Kokoro retired (kokoro_onnx not installed; Chatterbox relay needs Drive creds, none here); wellcomecollection.org + canadiana.ca blocked by sandbox allowlist. Owner: update/disable the stored prompt.
+- 2026-12-31 note: owner rules of 11-21 followed again; product = Anatomy Coloring Workbook 4th ed (media 1, crop x=146..1296, make_product_pin.py cover.png - ...); facts via Kenhub (WebFetch); slots 2027-01-05 06:17, 01-06 02:17 + 21:17.
