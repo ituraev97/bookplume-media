@@ -313,3 +313,8 @@
 2026-12-30 | Virginia Apgar Sept 1952 score, 5 signs 0-2 at 1 minute, 1,021 infants Sloane Hospital, advised non-obstetrician scorer since they rated own infants higher (NLM profiles.nlm.nih.gov/spotlight/cp/feature/obstetric)
 2026-12-30 | Serge Voronoff July 1920 first monkey-testicle graft, 1927 claimed 1,000+ ops up to 10,000 francs, benefits faded 3-5 yrs, died 1951 discredited (Atlas Obscura, atlasobscura.com/articles/the-true-story-of-dr-voronoffs-plan-to-use-monkey-testicles-to-make-us-immortal)
 2026-12-30 | tooth enamel ~95% mineral, hardest substance in body, harder than bone, doesn't regrow, fluoride helps light damage (Cleveland Clinic, my.clevelandclinic.org/health/body/24798-tooth-enamel)
+2026-12-31 | sitting close to TV doesn't damage vision; may cause eye strain, may signal nearsightedness (AAO aao.org/eye-health/tips-prevention/five-vision-myths)
+2026-12-31 | Thomas Willis 1674 tasted diabetic urine "wonderfully sweet like sugar or honey", mellitus = honey-like, not first to taste urine (Science History Institute sciencehistory.org/stories/magazine/sickening-sweet/)
+2026-12-31 | Simpson 4 Nov 1847 chloroform in dining room with Duncan and Keith, elation then unconsciousness, first childbirth use 8 Nov (Univ. of Edinburgh ourhistory.is.ed.ac.uk James Young Simpson's Discovery of Anaesthetic Uses of Chloroform)
+2026-12-31 | Casimir Funk 1912 coined "vitamine" (vital + amine), final e dropped as not all are amines (National Geographic nationalgeographic.com/science/article/vitamin-names-vitamine-beriberi-nutrition)
+2026-12-31 | skull sutures: some fuse in infancy, others not until 60s; mandible only movable skull bone (Cleveland Clinic my.clevelandclinic.org/health/body/skull-anatomy)
