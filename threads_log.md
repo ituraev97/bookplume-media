@@ -318,3 +318,8 @@
 2026-12-31 | Simpson 4 Nov 1847 chloroform in dining room with Duncan and Keith, elation then unconsciousness, first childbirth use 8 Nov (Univ. of Edinburgh ourhistory.is.ed.ac.uk James Young Simpson's Discovery of Anaesthetic Uses of Chloroform)
 2026-12-31 | Casimir Funk 1912 coined "vitamine" (vital + amine), final e dropped as not all are amines (National Geographic nationalgeographic.com/science/article/vitamin-names-vitamine-beriberi-nutrition)
 2026-12-31 | skull sutures: some fuse in infancy, others not until 60s; mandible only movable skull bone (Cleveland Clinic my.clevelandclinic.org/health/body/skull-anatomy)
+2027-01-01 | ear candling doesn't remove wax, no proven benefit, risks burns/eardrum rupture/worse blockage (Cleveland Clinic, health.clevelandclinic.org/ear-candling)
+2027-01-01 | Szent-Györgyi fall 1932 Szeged ran out of adrenal glands, paprika rich source of vitamin C, Nobel 1937 (NLM Profiles, profiles.nlm.nih.gov/spotlight/wg/feature/szeged)
+2027-01-01 | Langenbuch 15 Jul 1882 Lazarus Hospital Berlin first cholecystectomy, recovered, slow uptake (LITFL, litfl.com/carl-langenbuch/)
+2027-01-01 | Malpighi 1661 discovered capillaries under microscope (frog lung), Harvey d. 1657 never saw them (PubMed 17851250, pubmed.ncbi.nlm.nih.gov/17851250/)
+2027-01-01 | saliva 0.5-1.5 L/day, amylase, lysozyme (Cleveland Clinic, my.clevelandclinic.org/health/body/saliva)
