@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-31)
+# FIX FIRST — automatic health check of this channel (2027-01-01)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
@@ -268,18 +268,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,708,338 | 33 min | Othram Studios (91,800 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
-- 1,018,578 | 9 min | Incrívora (2,180 subs, 2 mo) | O QUE ACONTECE COM O SEU CORPO NO PRIMEIRO MÊS DEPOIS DO ENTERRO? | KDzZpqs7o9s
-- 948,080 | 28 min | Yndrix (33,300 subs, 18 mo) | I Cracked the Plot of Avengers: Secret Wars (Leaks & Theories) | ap0UcA3wOxE
-- 819,186 | 59 min | Ali Explica (81,100 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
-- 735,015 | 19 min | Niko (60,200 subs, 8 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
-- 669,861 | 18 min | Chill008 (11,000 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
-- 591,605 | 13 min | CITY OF CORNER (14,100 subs, 15 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
-- 467,815 | 27 min | Dr. Devin Senior Health (36,600 subs, 3 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
-- 467,180 | 19 min | Noé (9,440 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
-- 451,422 | 20 min | MuscleMysteries (2,890 subs, 2 mo) | What Happens to Your Body When You Cycle Every Day | BzvFVMDSoA0
-- 400,806 | 64 min | The Book Club (100,000 subs, 11 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
-- 306,892 | 8 min | BrainZap (4,950 subs, 4 mo) | Why Aliens Would Be Terrified of Your Body | DU429jro7Bw
-- 278,059 | 11 min | peace pickle (20,900 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
-- 249,635 | 43 min | All Emergency (20,000 subs, 11 mo) | The Mystery of a Man Who Never Grew Up | Medical Anomalies | sqafJpdnqWk
-- 236,498 | 83 min | Reel As Dirt (37,000 subs, 13 mo) | The A-Word: The Future of Aging | Full Documentary | Lc5Z8pfADLg
+- 2,729,677 | 33 min | Othram Studios (92,500 subs, 10 mo) | A Fisherman Pulled Up Human Bones From 2,000 Feet Below the Surface. | x_-4VTFR5oU
+- 1,038,434 | 9 min | Incrívora (2,220 subs, 2 mo) | O QUE ACONTECE COM O SEU CORPO NO PRIMEIRO MÊS DEPOIS DO ENTERRO? | KDzZpqs7o9s
+- 1,004,272 | 28 min | Yndrix (33,700 subs, 18 mo) | I Cracked the Plot of Avengers: Secret Wars (Leaks & Theories) | ap0UcA3wOxE
+- 821,562 | 59 min | Ali Explica (81,400 subs, 11 mo) | How the Grinch Stole Christmas (1966) Full Film in English | Christmas Fantasy Film | Explain & Fact | ly93zHXIkbk
+- 741,985 | 19 min | Niko (62,400 subs, 8 mo) | What If You Only Trained Your BODY in MAGIC SCHOOL? | oSgkWVO6w-c
+- 674,545 | 18 min | Chill008 (11,100 subs, 7 mo) | What If You Did 100 Push-Ups Every Day For 365 Days? | GxIJYGZo4tg
+- 603,955 | 13 min | CITY OF CORNER (14,100 subs, 15 mo) | I Read The Book Leon Begged Franklin To Read | uV58ZzntHHA
+- 487,613 | 27 min | Dr. Devin Senior Health (37,500 subs, 3 mo) | Nobel Prize Winner REVEALED: Eating 2 Eggs a Day Starts IRREVERSIBLE Processes in Your Body | uL_mwI_TyH4
+- 486,953 | 20 min | MuscleMysteries (3,310 subs, 2 mo) | What Happens to Your Body When You Cycle Every Day | BzvFVMDSoA0
+- 477,830 | 19 min | Noé (9,500 subs, 10 mo) | J’ai remplacé mon téléphone par des livres (ça a changé ma vie) | FD6orPTqhuw
+- 409,855 | 64 min | The Book Club (100,000 subs, 11 mo) | The Lies That Made John Le Carré: Tinker Tailor Soldier Spy | hgxT4b6VNAw
+- 312,911 | 8 min | BrainZap (4,950 subs, 4 mo) | Why Aliens Would Be Terrified of Your Body | DU429jro7Bw
+- 281,113 | 11 min | peace pickle (20,900 subs, 15 mo) | The Most Important Book on Meditation I've Read | tBhBP3XLe5M
+- 257,060 | 83 min | Reel As Dirt (37,100 subs, 13 mo) | The A-Word: The Future of Aging | Full Documentary | Lc5Z8pfADLg
+- 251,859 | 43 min | All Emergency (20,100 subs, 11 mo) | The Mystery of a Man Who Never Grew Up | Medical Anomalies | sqafJpdnqWk
