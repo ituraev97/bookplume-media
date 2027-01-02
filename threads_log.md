@@ -323,3 +323,8 @@
 2027-01-01 | Langenbuch 15 Jul 1882 Lazarus Hospital Berlin first cholecystectomy, recovered, slow uptake (LITFL, litfl.com/carl-langenbuch/)
 2027-01-01 | Malpighi 1661 discovered capillaries under microscope (frog lung), Harvey d. 1657 never saw them (PubMed 17851250, pubmed.ncbi.nlm.nih.gov/17851250/)
 2027-01-01 | saliva 0.5-1.5 L/day, amylase, lysozyme (Cleveland Clinic, my.clevelandclinic.org/health/body/saliva)
+2027-01-02 | rust doesn't cause tetanus: C. tetani lives in soil/manure, rust only correlated; check tetanus shot after any puncture (McGill OSS, mcgill.ca/oss/article/did-you-know/rust-doesnt-cause-tetanus)
+2027-01-02 | Waller May 1887 first human ECG (Lippmann capillary electrometer, St Mary's London); 1909 bulldog Jimmy in salt-water jars, parliamentary question (LITFL, litfl.com/augustus-desire-waller/)
+2027-01-02 | Vivien Thomas (no degree) developed blue baby operation on dogs, Blalock first human op 1944 with Thomas talking him through it, later honorary degree (Johns Hopkins Magazine, magazine.jhu.edu/2011/08/31/vivien-thomas/)
+2027-01-02 | Korotkoff 1905 auscultatory blood pressure: listened below cuff to confirm artery closed, silence vs tapping (Ann Intern Med 1975, pubmed.ncbi.nlm.nih.gov/1101765)
+2027-01-02 | each foot 26 bones, 33 joints, ~quarter of body's bones (Arthritis Foundation, arthritis.org/health-wellness/about-arthritis/where-it-hurts/anatomy-of-the-foot)
