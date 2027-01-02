@@ -1,4 +1,4 @@
-# Ideas for today — 2027-01-01
+# Ideas for today — 2027-01-02
 
 Written automatically by the analytics dashboard. Verdict: За 7 дней 21 загрузка (4 лонга, 17 Shorts) дала 2 612 просм.; три последних Mnemonic-Short (8FYw58BognI 50, zKNxr3FMgww 124, o82AS-8YA 157) ниже медианы 244, а 4 лонга (0–2 просм.) вышли вопреки решению владельца 24.12 «только Shorts».
 
