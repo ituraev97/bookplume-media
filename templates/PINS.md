@@ -7,6 +7,7 @@
 
 # Daily static Pinterest pins (Book Plume) — cadence now set by the section above
 
+- 2027-01-02: rules of 11-21 again (2 edu 02:17/06:17 + 1 product 21:17, titles <=90 asserted, one pin per topic, no repeated tail); Physiology Coloring Book cover has a red corner banner + hand: crop x=200..1130,y=110..795 of the 1440px screenshot; fact-check pages via general-purpose subagent (WebSearch returns only titles).
 - 2026-12-31: rules of 11-21 unchanged (2 edu 02:17/06:17 + 1 product 21:17, one pin per topic, titles <=90 asserted, no repeated tail, product max once per 14 days); slots taken -> next free (01-05 06:17, 01-06 02:17 + 21:17).
 - 2026-12-30 (rules of 11-21 re-confirmed in the scheduled prompt, they win over the 12-07 section): 3 static pins/day = 2 educational (02:17, 06:17) + 1 PRODUCT (21:17); one pin per topic; titles = specific search queries, assert len<=90, no repeated tail, and never reuse a title of another pin in the same week (incl. product pins); no 'Study with' line on edu pins; max 3 static/day.
 
